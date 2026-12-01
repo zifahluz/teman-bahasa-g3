@@ -2,12 +2,12 @@ const components = {
   a1: {
     title: 'A1: Melengkapkan Teks',
     description: 'Pilih perkataan yang paling sesuai mengikut konteks.',
-    sets: a1Sets
+    sets: [18, 7, 19, 9, 24, 10, 16, 3, 13, 23, 6, 4, 1, 14, 2, 0, 20, 21, 22, 15, 8, 17, 12, 11, 5].map(index => a1Sets[index])
   },
   a2: {
     title: 'A2: Menyunting Teks',
     description: 'Gantikan perkataan yang kurang tepat dengan perkataan yang sesuai mengikut konteks.',
-    sets: a2Sets
+    sets: [20, 21, 5, 3, 11, 2, 23, 4, 18, 19, 16, 6, 8, 1, 9, 12, 17, 10, 7, 24, 15, 14, 22, 0, 13].map(index => a2Sets[index])
   }
 };
 const app = document.querySelector('main');
@@ -30,7 +30,7 @@ try {
 const escape = (value) => String(value).replace(/[&<>"']/g, character =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
 const normalise = (value) => value.normalize('NFC').trim().toLocaleLowerCase('ms').replace(/\s+/g, ' ');
-const numberOf = (set) => Number(set.id.split('-')[1]);
+const numberOf = (set) => components[set.component.toLowerCase()].sets.indexOf(set) + 1;
 const blankAnswers = () => Array(5).fill('');
 const path = (...parts) => '#' + parts.join('/');
 const button = (href, label, primary = false) =>
@@ -118,11 +118,9 @@ function statusFor(set) {
 }
 
 function bankPage(id, component) {
-  const themes = [...new Set(component.sets.map(set => set.theme))].sort((a, b) => a.localeCompare(b, 'ms'));
   const options = values => values.map(([value, label]) => `<option value="${value}">${label}</option>`).join('');
   return heading(path(id), component.title, 'Senarai Soalan', component.title) +
     `<form id="filters" class="panel card filters" aria-label="Tapis set">
-      <label>Tema<select name="theme">${options([['', 'Semua tema'], ...themes.map(theme => [theme, theme])])}</select></label>
       <label>Kemajuan<select name="status">${options([['', 'Semua status'], ...Object.entries(statuses).map(([value, [label]]) => [value, label])])}</select></label>
     </form>
     <div class="toolbar">
@@ -134,21 +132,19 @@ function bankPage(id, component) {
 
 function mountBank(id, component) {
   const form = document.querySelector('#filters');
-  form.theme.value = filters[id]?.theme ?? '';
   form.status.value = filters[id]?.status ?? '';
 
   function updateList() {
-    const { value: theme } = form.theme;
     const { value: status } = form.status;
-    filters[id] = { theme, status };
-    const shown = component.sets.filter(set => (!theme || set.theme === theme) && (!status || statusFor(set) === status));
+    filters[id] = { status };
+    const shown = component.sets.filter(set => !status || statusFor(set) === status);
     document.querySelector('#count').textContent = `${shown.length} daripada ${component.sets.length} set`;
     document.querySelector('#set-list').innerHTML = shown.map(set => {
       const state = statusFor(set);
       const [label, symbol] = statuses[state];
       return `<a class="card set-card" href="${path(id, 'latihan', set.id)}">
         <img src="${set.illustration}" width="68" height="68" loading="lazy" alt="">
-        <div><small>Set ${numberOf(set)} · ${set.theme}</small><h2>${set.title}</h2></div>
+        <div><h2>Latihan ${numberOf(set)}</h2></div>
         <span class="state ${state}" role="img" aria-label="${label}" title="${label}">${symbol}</span>
       </a>`;
     }).join('') || '<p>Tiada set yang sepadan dengan tapisan ini.</p>';
@@ -162,7 +158,7 @@ function mountBank(id, component) {
     save();
     event.currentTarget.hidden = true;
     updateList();
-    form.theme.focus();
+    form.status.focus();
   });
 }
 
@@ -177,7 +173,7 @@ function exercisePage(id, set, answers) {
       `<mark><a href="#q${index}" data-focus="q${index}">${number}. <u>${set.questions[index].original}</u></a></mark>`;
   });
   return `<div class="detail">
-    ${heading(path(id, 'latihan'), 'Senarai Soalan', set.title, `Set ${numberOf(set)} · ${set.source} · 10 markah`)}
+    ${heading(path(id, 'latihan'), 'Senarai Soalan', `Latihan ${numberOf(set)}`, '10 markah')}
     <form id="exercise" autocomplete="off">
       <section class="panel card" aria-label="Petikan">
         <p><strong>${isSelection ?
@@ -192,7 +188,8 @@ function exercisePage(id, set, answers) {
           <input id="q${index}" name="q${index}" value="${escape(answers[index])}" maxlength="50" spellcheck="false" autocapitalize="off">
           </li>`).join('')}</ol></section>`}
       <div class="actions"><button class="primary" type="submit">Semak Jawapan</button>
-      ${progress[set.id]?.latest ? button(path(id,'latihan',set.id,'maklum-balas'), 'Markah Terkini') : ''}</div>
+      </div>
+      <section id="inline-feedback" class="panel card" aria-label="Maklum balas" hidden></section>
     </form>
   </div>`;
 }
@@ -317,13 +314,42 @@ function mountWordBank(form, set, answers, persist) {
 
 function mountExercise(id, set, answers) {
   const form = document.querySelector('#exercise');
+  const feedback = form.querySelector('#inline-feedback');
   const draft = id === 'a1' ? answers.map(answer => set.words.includes(answer) ? answer : '') : answers.slice();
   form.querySelectorAll('[data-focus]').forEach(link => link.addEventListener('click', event => {
     event.preventDefault();
     document.getElementById(link.dataset.focus).focus();
   }));
   const read = () => id === 'a1' ? draft.slice() : set.questions.map((_, index) => form.elements[`q${index}`].value);
+  function clearFeedback() {
+    feedback.hidden = true;
+    form.querySelectorAll('.answer-correct, .answer-wrong').forEach(control => {
+      control.classList.remove('answer-correct', 'answer-wrong');
+      control.removeAttribute('aria-invalid');
+    });
+  }
+  function showFeedback(record, moveFocus) {
+    const results = mark(set, record.latest.answers);
+    const inputs = form.querySelectorAll(id === 'a1' ? '[data-slot]' : '.answers input');
+    const markedWords = form.querySelectorAll('.passage mark');
+    results.forEach(({ correct }, index) => {
+      inputs[index].classList.toggle('answer-correct', correct);
+      inputs[index].classList.toggle('answer-wrong', !correct);
+      inputs[index].setAttribute('aria-invalid', String(!correct));
+      markedWords[index]?.classList.toggle('answer-correct', correct);
+      markedWords[index]?.classList.toggle('answer-wrong', !correct);
+    });
+    feedback.innerHTML = inlineFeedback(id, set, record, results);
+    feedback.hidden = false;
+    feedback.querySelector('#repeat').addEventListener('click', () => {
+      record.draft = blankAnswers();
+      save();
+      render(true);
+    });
+    if (moveFocus) feedback.querySelector('h2').focus();
+  }
   function persist(values) {
+    clearFeedback();
     const record = progress[set.id] ?? {};
     progress[set.id] = { ...record, draft: values };
     save();
@@ -339,8 +365,10 @@ function mountExercise(id, set, answers) {
     const record = progress[set.id] ?? {};
     progress[set.id] = { latest: { answers: submitted, score }, best: Math.max(record.best ?? 0, score) };
     save();
-    location.hash = path(id, 'latihan', set.id, 'maklum-balas');
+    showFeedback(progress[set.id], true);
   });
+  const record = progress[set.id];
+  if (record?.latest && !record.draft) showFeedback(record, false);
 }
 
 function mark(set, answers) {
@@ -351,39 +379,32 @@ function mark(set, answers) {
   });
 }
 
-function feedbackPage(id, set, record) {
-  const isSelection = id === 'a1';
-  const first = isSelection ? 1 : 6;
+function inlineFeedback(id, set, record, results) {
+  const first = id === 'a1' ? 1 : 6;
   const next = components[id].sets[numberOf(set)];
-  const feedback = mark(set, record.latest.answers);
-  const currentScore = feedback.filter(item => item.correct).length * 2;
-  const bestScore = Math.max(record.best, currentScore);
-  return `<div class="detail">
-    ${heading(path(id, 'latihan'), 'Senarai Soalan', 'Maklum Balas', set.title)}
-    <section class="panel card">
-      <p class="result-score">${currentScore}/10 markah</p>
-      <p>Markah terbaik yang direkodkan: <strong>${bestScore}/10</strong></p>
-      ${currentScore !== record.latest.score ? `<p class="muted">Skema jawapan telah dikemas kini. Markah asal: ${record.latest.score}/10.</p>` : ''}
-      ${isSelection ? '' : '<p>Semakan automatik menggunakan senarai jawapan yang diterima. Minta guru menyemak jawapan lain yang mungkin tepat.</p>'}
-      <ol class="feedback" start="${first}">${feedback.map(({ question, correct, given, response }) => `
-        <li><strong>${correct ? 'Betul · 2 markah' : !given ? 'Belum dijawab · 0 markah' :
-          isSelection ? 'Kurang tepat · 0 markah' : 'Perlu semakan guru · 0 markah automatik'}</strong>
-          <div>Jawapan kamu: ${given ? escape(response.trim()) : '—'}</div>
-          <div>Jawapan cadangan: <strong>${question.answer}</strong>${question.wordClass ? ` · ${question.wordClass}` : ''}</div>
-          ${question.alternatives?.length ? `<div>Turut diterima: ${question.alternatives.join(', ')}</div>` : ''}
-          <div>${question.explanation}.</div></li>`).join('')}</ol>
-    </section>
+  const score = results.filter(result => result.correct).length * 2;
+  const missed = results.flatMap((result, index) => result.correct ? [] : [{ ...result, number: first + index }]);
+  return `<h2 tabindex="-1">Maklum Balas</h2>
+    <p>Hijau menunjukkan jawapan yang diterima. Merah menunjukkan jawapan yang perlu disemak.</p>
+    <p class="result-score">${score}/10 markah</p>
+    <p>Markah terbaik yang direkodkan: <strong>${Math.max(record.best, score)}/10</strong></p>
+    ${score !== record.latest.score ? `<p>Markah asal sebelum skema dikemas kini: ${record.latest.score}/10.</p>` : ''}
+    ${missed.length ? `<ul class="feedback">${missed.map(({ question, given, response, number }) => `
+      <li><strong>Soalan ${number} · ${!given ? 'Belum dijawab' : id === 'a1' ? 'Kurang tepat' : 'Belum diterima oleh sistem'}</strong>
+      <div>Jawapan kamu: ${given ? escape(response.trim()) : '—'}</div>
+      <div>Jawapan cadangan: <strong>${question.answer}</strong>${question.wordClass ? ` · ${question.wordClass}` : ''}</div>
+      ${question.alternatives?.length ? `<div>Turut diterima: ${question.alternatives.join(', ')}</div>` : ''}
+      <div>${question.explanation}.</div></li>`).join('')}</ul>` : '<p>Semua jawapan betul.</p>'}
+    ${id === 'a2' && missed.some(result => result.given) ? '<p>Jika jawapan lain juga sesuai dengan konteks, minta guru menyemaknya.</p>' : ''}
     <div class="actions"><button id="repeat" type="button">Ulang Latihan</button>
-    ${next ? button(path(id,'latihan',next.id), 'Set Seterusnya →', true) : button(path(id,'latihan'), 'Senarai Soalan →', true)}</div>
-  </div>`;
+    ${next ? button(path(id,'latihan',next.id), 'Latihan Seterusnya →', true) : button(path(id,'latihan'), 'Senarai Soalan →', true)}</div>`;
 }
 
 function render(moveFocus = false) {
-  const [id, page, setId, section] = location.hash.slice(1).split('/');
+  const [id, page, setId] = location.hash.slice(1).split('/');
   const component = Object.hasOwn(components, id) ? components[id] : undefined;
   const set = component?.sets.find(item => item.id === setId);
   const record = set && progress[set.id];
-  const isFeedback = set && section === 'maklum-balas' && record?.latest;
   const answers = record?.draft ?? record?.latest?.answers ?? blankAnswers();
   let content;
 
@@ -391,22 +412,13 @@ function render(moveFocus = false) {
   document.querySelector('.home-link').toggleAttribute('hidden', !component);
   if (!component) content = home();
   else if (page === 'nota') content = notesPage(id, component);
-  else if (isFeedback) content = feedbackPage(id, set, record);
   else if (set) content = exercisePage(id, set, answers);
   else if (page === 'latihan') content = bankPage(id, component);
   else content = componentPage(id, component);
 
   app.innerHTML = content + '<div id="save-notice" role="status"></div>';
   showSaveNotice();
-  if (isFeedback) {
-    document.querySelector('#repeat').addEventListener('click', () => {
-      if (record.draft?.some(answer => normalise(answer)) &&
-        !confirm('Mulakan percubaan baharu dan gantikan jawapan yang belum disemak?')) return;
-      record.draft = blankAnswers();
-      save();
-      location.hash = path(id,'latihan',set.id);
-    });
-  } else if (set) mountExercise(id, set, answers);
+  if (set) mountExercise(id, set, answers);
   else if (page === 'latihan' && component) mountBank(id, component);
 
   const title = app.querySelector('h1');

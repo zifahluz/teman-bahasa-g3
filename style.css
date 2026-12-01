@@ -159,3 +159,18 @@ details p { margin-top: .45rem; }
 .a1-tools p { margin: 0; font-size: .9rem; color: var(--muted); }
 .word-tile { user-select: none; }
 .word-tile:active { cursor: grabbing; }
+
+#inline-feedback { margin-top: 1rem; }
+#inline-feedback .feedback { list-style: none; padding-left: 0; }
+#inline-feedback .feedback li { border-left: 3px solid #b04444; padding-left: .8rem; }
+#exercise .answer-correct {
+  background: #def4e6;
+  border: 2px solid #267346;
+  color: #164c2e;
+}
+#exercise .answer-wrong {
+  background: #fce6e6;
+  border: 2px solid #ae3d3d;
+  color: #7d2222;
+}
+#exercise mark.answer-correct, #exercise mark.answer-wrong { border-width: 1px; }
