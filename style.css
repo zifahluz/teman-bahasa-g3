@@ -61,7 +61,7 @@ label select { display: block; margin-top: .3em; font-weight: 400; }
 .state { border: 1px solid #728e87; border-radius: 50%; color: #145540; width: 1.35rem; height: 1.35rem; display: grid; place-items: center; font-weight: 800; font-size: .84rem; }
 .state.started { background: #e3efec; }
 .state.done { background: #d3efde; border-color: #318564; }
-.passage { font-size: 1.1rem; line-height: 2.05; }
+.passage { font-size: 1.1rem; line-height: 2.05; text-align: justify; }
 .passage select { width: auto; max-width: 100%; margin: .14rem .12rem; font-size: 1rem; min-width: 126px; }
 .passage mark { background: var(--soft); color: var(--ink); border-radius: 4px; padding: .08em .24em; white-space: normal; }
 .passage mark a { font-weight: 700; }
