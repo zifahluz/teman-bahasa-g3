@@ -4,7 +4,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Menyemak Jawapan AI",
     "theme": "Teknologi",
-    "passage": "Apabila menggunakan alat kecerdasan buatan, murid perlu {1} maklumat dengan membandingkannya dengan sumber lain. Jika suatu {2} berbunyi meyakinkan, carilah bukti daripada sumber yang berwibawa. Petikan yang mencatat fakta lama mungkin sudah {3}. Ada kalanya, alat itu memberikan dua jawapan yang {4}. Murid harus {5} pertanyaan kepada guru jika penjelasan lanjut diperlukan. Langkah ini membantu mereka membina tabiat menyemak maklumat. Tabiat itu juga berguna ketika membaca berita atau menyediakan tugasan sekolah. Mereka boleh menyimpan senarai halaman yang dirujuk supaya guru dan rakan mudah meneliti bukti yang menyokong penjelasan mereka.",
+    "passage": "Apabila menggunakan alat kecerdasan buatan, murid perlu {1} maklumat dengan membandingkannya dengan maklumat daripada sumber lain. Jika suatu {2} tentang fakta kelihatan meyakinkan, carilah bukti daripada sumber yang berwibawa. Maklumat yang terkandung dalam petikan lama mungkin sudah {3}. Ada kalanya, alat itu memberikan dua jawapan yang {4}. Murid harus {5} pertanyaan kepada guru jika penjelasan lanjut diperlukan. Langkah ini membantu mereka membina tabiat menyemak maklumat. Tabiat itu juga berguna ketika membaca berita atau menyediakan tugasan sekolah. Mereka boleh menyimpan senarai halaman yang dirujuk supaya guru dan rakan mudah meneliti bukti yang menyokong penjelasan mereka.",
     "questions": [
       {
         "original": "memetik",
@@ -19,7 +19,8 @@ const a2Sets = [
         "original": "rayuan",
         "answer": "dakwaan",
         "alternatives": [
-          "pernyataan"
+          "pernyataan",
+          "kenyataan"
         ],
         "explanation": "Rayuan ialah permintaan bersungguh-sungguh. Dakwaan ialah kenyataan yang boleh disemak dengan bukti"
       },
@@ -43,10 +44,9 @@ const a2Sets = [
         "original": "menetapkan",
         "answer": "mengemukakan",
         "alternatives": [
-          "mengajukan",
-          "menanyakan"
+          "mengajukan"
         ],
-        "explanation": "Menetapkan sesuatu bermaksud membuat ketetapan. Mengemukakan pertanyaan bermaksud mengajukan perkara yang ingin diketahui"
+        "explanation": "“Menetapkan” bermaksud membuat ketetapan. “Mengemukakan pertanyaan kepada guru” bermaksud meminta penjelasan daripada guru"
       }
     ],
     "source": "Latihan asal",
@@ -57,7 +57,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Sisa Menjadi Kompos",
     "theme": "Alam sekitar",
-    "passage": "Sisa sayur dan kulit buah boleh {1} menjadi kompos untuk kebun sekolah. Sebelum memulakan proses itu, murid perlu {2} plastik daripada sisa makanan. Jika campuran terlalu {3}, daun kering boleh ditambahkan untuk mengurangkan kandungan air. Bekas kompos juga memerlukan {4} supaya udara dapat masuk dengan baik. Kompos yang telah matang boleh {5} di sekeliling pangkal tanaman. Kegiatan ini mengajar murid bahawa sebahagian sisa harian masih mempunyai nilai. Mereka boleh mencatat perubahan rupa bahan sepanjang proses itu untuk dibincangkan dalam kelas. Murid juga boleh membandingkan perubahan pada dua bekas yang menerima jumlah air berbeza untuk memahami pengaruh kelembapan.",
+    "passage": "Sisa sayur dan kulit buah boleh {1} menjadi kompos untuk kebun sekolah. Sebelum memulakan proses itu, murid perlu {2} plastik daripada sisa makanan. Jika campuran terlalu {3}, daun kering boleh ditambahkan untuk mengurangkan kandungan air. Bekas kompos juga memerlukan {4} supaya udara dapat masuk dengan baik. Kompos yang telah matang boleh {5} di sekeliling pangkal tanaman. Kegiatan ini mengajar murid bahawa sebahagian sisa harian masih mempunyai nilai. Mereka boleh mencatat perubahan rupa bahan sepanjang proses itu untuk dibincangkan dalam kelas. Murid juga boleh membandingkan perubahan pada dua bekas yang menerima jumlah air yang berbeza untuk memahami pengaruh kelembapan.",
     "questions": [
       {
         "original": "disusun",
@@ -93,9 +93,11 @@ const a2Sets = [
         "original": "disimpan",
         "answer": "ditabur",
         "alternatives": [
-          "ditebar"
+          "ditaburkan",
+          "ditebar",
+          "ditebarkan"
         ],
-        "explanation": "Disimpan bermaksud diletakkan untuk kegunaan kemudian. Ditabur bermaksud disebarkan di sekeliling tanaman"
+        "explanation": "“Disimpan” bermaksud diletakkan untuk kegunaan kemudian. “Ditabur” dan “ditaburkan” menunjukkan kompos disebarkan di sekeliling tanaman"
       }
     ],
     "source": "Latihan asal",
@@ -106,7 +108,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Sokongan Ketika Tertekan",
     "theme": "Kesihatan",
-    "passage": "Apabila tugasan bertimbun, murid mungkin berasa {1} dan sukar menumpukan perhatian. Memecahkan tugasan besar kepada beberapa langkah kecil boleh membantu mereka {2} tekanan. Murid juga boleh mendapatkan {3} daripada orang dewasa yang mereka percayai. Dalam perbualan, mereka boleh {4} perasaan tanpa perlu menceritakan semuanya serentak. Guru boleh membantu mencari {5} praktikal, seperti menyusun semula keutamaan tugasan. Dengan sokongan yang sesuai, murid dapat mencari cara meneruskan rutin sekolah sambil memberi ruang kepada diri sendiri untuk berehat. Rakan yang prihatin boleh menemani murid itu berjumpa guru dan memberinya masa untuk bercakap mengikut keselesaannya sendiri.",
+    "passage": "Apabila tugasan bertimbun, murid mungkin berasa {1} dan sukar menumpukan perhatian. Membahagikan tugasan besar kepada beberapa langkah kecil boleh membantu mereka {2} tekanan. Murid juga boleh mendapatkan {3} daripada orang dewasa yang mereka percayai. Dalam perbualan, mereka boleh {4} perasaan tanpa perlu menceritakan semuanya serentak. Guru boleh membantu murid menentukan {5} praktikal, seperti menyusun semula keutamaan tugasan. Dengan sokongan yang sesuai, murid dapat mencari cara untuk meneruskan rutin di sekolah dan meluangkan masa untuk berehat. Rakan yang prihatin boleh menemani murid itu ketika berjumpa dengan guru dan memberinya masa untuk bercakap apabila dia bersedia.",
     "questions": [
       {
         "original": "lega",
@@ -160,7 +162,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Resipi Nenek",
     "theme": "Keluarga",
-    "passage": "Setiap kali menyediakan hidangan keluarga, nenek {1} bahan mengikut kuantiti yang dikehendaki. Cucunya menulis {2} supaya cara menyediakan hidangan itu boleh dipelajari oleh ahli keluarga lain. Semasa mencuba resipi tersebut, dia mendapati kuah terlalu {3} dan menambah sedikit air supaya kuah menjadi lebih cair. Nenek kemudian {4} sebab setiap bahan perlu dimasukkan pada peringkat tertentu. Perbualan itu turut menghidupkan {5} keluarga tentang jamuan di rumah lama. Catatan tersebut akhirnya menjadi sumber rujukan apabila ahli keluarga ingin memasak bersama-sama bagi menyambut sesuatu perayaan pada masa hadapan. Keluarga juga boleh menambah gambar langkah yang rumit supaya orang yang pertama kali mencuba resipi itu mudah mengikutinya.",
+    "passage": "Setiap kali menyediakan hidangan keluarga, nenek {1} bahan mengikut kuantiti yang dikehendaki. Cucunya menulis {2} supaya cara menyediakan hidangan itu boleh dipelajari oleh ahli keluarga lain. Semasa mencuba resipi tersebut, dia mendapati kuah terlalu {3} dan menambah sedikit air supaya kuah menjadi lebih cair. Nenek kemudian {4} sebab setiap bahan perlu dimasukkan pada peringkat tertentu. Perbualan itu turut menghidupkan {5} keluarga tentang jamuan di rumah lama. Catatan tersebut akhirnya menjadi sumber rujukan apabila ahli keluarga ingin memasak bersama-sama bagi menyambut sesuatu perayaan pada masa hadapan. Keluarga juga boleh menambah gambar yang menunjukkan langkah yang rumit supaya orang yang pertama kali mencuba resipi itu mudah mengikutinya.",
     "questions": [
       {
         "original": "melukis",
@@ -208,7 +210,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Memulihkan Persahabatan",
     "theme": "Persahabatan",
-    "passage": "Perselisihan faham boleh {1} hubungan dua orang sahabat. Salah seorang boleh memulakan perbualan dengan {2} maaf atas kata-kata yang menyinggung perasaan. Permohonan yang {3} menunjukkan bahawa dia mengakui kesilapannya. Sahabatnya pula boleh menyatakan {4} dia tersinggung supaya perkara yang sama tidak berulang. Walaupun memerlukan masa, usaha itu dapat {5} kepercayaan antara mereka. Kedua-duanya boleh memulakan semula hubungan dengan tindakan kecil, seperti meminta penjelasan sebelum membuat andaian. Kebiasaan ini mengurangkan kemungkinan perselisihan kecil menjadi lebih rumit. Jika ada perkara yang masih belum selesai, mereka boleh bersetuju untuk menyambung perbualan tersebut apabila kedua-duanya lebih tenang.",
+    "passage": "Perselisihan faham boleh {1} hubungan antara dua orang sahabat. Salah seorang boleh memulakan perbualan dengan {2} maaf atas kata-kata yang menyinggung perasaan. Permohonan yang {3} menunjukkan bahawa dia mengakui kesilapannya. Sahabatnya pula boleh menyatakan {4} perasaannya tersinggung supaya perkara yang sama tidak berulang. Walaupun memerlukan masa, usaha itu dapat {5} kepercayaan antara mereka. Kedua-duanya boleh memulakan semula hubungan dengan tindakan kecil, seperti meminta penjelasan sebelum membuat andaian. Kebiasaan ini mengurangkan kemungkinan perselisihan kecil menjadi lebih rumit. Jika ada perkara yang masih belum selesai, mereka boleh bersetuju untuk menyambung perbualan tersebut apabila kedua-duanya lebih tenang.",
     "questions": [
       {
         "original": "membancuh",
@@ -262,7 +264,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Pulangkan Dulang",
     "theme": "Sivik",
-    "passage": "Selepas makan di pusat penjaja, pengunjung perlu {1} dulang ke rak yang disediakan. Tindakan itu membantu memastikan meja kekal {2} untuk pengunjung yang datang kemudian. Rak khas mengurangkan {3} petugas yang membersihkan ruang makan. Sebelum beredar, pengunjung juga perlu {4} sisa makanan yang tertinggal di meja. Amalan ini menunjukkan {5} terhadap orang lain yang berkongsi ruang awam. Apabila ramai pengunjung melakukan perkara yang sama, petugas mempunyai lebih banyak masa untuk membersihkan kawasan yang memerlukan perhatian khusus. Pengunjung yang membawa anak kecil juga boleh mengajak mereka memulangkan dulang sambil menunjukkan rak yang sesuai untuk pinggan dan cawan.",
+    "passage": "Selepas makan di pusat penjaja, pengunjung perlu {1} dulang ke rak yang disediakan. Tindakan itu membantu memastikan meja kekal {2} untuk pengunjung yang datang kemudian. Rak khas mengurangkan {3} petugas yang membersihkan ruang makan. Sebelum beredar, pengunjung juga perlu {4} sisa makanan yang tertinggal di atas meja. Amalan ini menunjukkan {5} terhadap orang lain yang berkongsi ruang awam. Apabila ramai pengunjung melakukan perkara yang sama, petugas mempunyai lebih banyak masa untuk membersihkan kawasan yang memerlukan perhatian khusus. Pengunjung yang membawa anak kecil juga boleh mengajak mereka memulangkan dulang sambil menunjukkan rak yang sesuai untuk pinggan dan cawan.",
     "questions": [
       {
         "original": "menuntut",
@@ -285,10 +287,9 @@ const a2Sets = [
         "original": "hutang",
         "answer": "beban",
         "alternatives": [
-          "tugas",
-          "kerja"
+          "tanggungjawab"
         ],
-        "explanation": "Hutang ialah sesuatu yang perlu dibayar. Beban petugas ialah kerja yang perlu ditanggung"
+        "explanation": "“Hutang” ialah sesuatu yang perlu dibayar. “Beban petugas” merujuk kerja yang perlu ditanggung oleh petugas"
       },
       {
         "original": "menyulam",
@@ -314,16 +315,15 @@ const a2Sets = [
     "component": "A2",
     "title": "Kata Laluan yang Kukuh",
     "theme": "Keselamatan siber",
-    "passage": "Menggunakan kata laluan yang sama untuk beberapa akaun boleh {1} risiko pencerobohan. Sebaik sahaja seorang penceroboh mendapat kata laluan itu, akaun lain mungkin turut {2}. Pengguna boleh {3} pengesahan tambahan untuk melindungi akaun penting. Mereka juga perlu menilai {4} permintaan sebelum memberikan sebarang butiran log masuk. Jika terdapat {5} log masuk yang tidak dikenali, pengguna harus menukar kata laluan melalui saluran rasmi. Amalan ini membantu mengehadkan kesan sekiranya satu akaun berjaya dicerobohi oleh pihak lain. Mereka juga boleh menggunakan kata laluan yang berbeza bagi setiap akaun supaya kebocoran pada satu perkhidmatan tidak menjejaskan kesemuanya.",
+    "passage": "Menggunakan kata laluan yang sama untuk beberapa akaun boleh {1} risiko pencerobohan. Sebaik sahaja seorang penceroboh mendapat kata laluan itu, akaun lain mungkin turut {2}. Pengguna boleh {3} ciri pengesahan tambahan untuk melindungi akaun penting. Mereka juga perlu menilai {4} permintaan sebelum memberikan sebarang butiran log masuk. Jika terdapat {5} log masuk oleh pihak yang tidak dikenali, pengguna harus menukar kata laluan melalui saluran rasmi. Amalan ini membantu mengehadkan kesan sekiranya satu akaun berjaya dicerobohi oleh pihak lain. Mereka juga boleh menggunakan kata laluan yang berbeza bagi setiap akaun supaya kebocoran pada satu perkhidmatan tidak menjejaskan akaun yang lain.",
     "questions": [
       {
         "original": "mengawal",
         "answer": "meningkatkan",
         "alternatives": [
-          "menambah",
-          "membesarkan"
+          "menambah"
         ],
-        "explanation": "Mengawal bermaksud mengurus atau menghadkan sesuatu. Meningkatkan risiko menjadikan bahaya lebih besar"
+        "explanation": "“Mengawal” bermaksud memastikan sesuatu berada dalam keadaan terkawal. “Meningkatkan risiko” bermaksud menjadikan pencerobohan lebih mungkin berlaku"
       },
       {
         "original": "terhidang",
@@ -343,12 +343,12 @@ const a2Sets = [
         "explanation": "Menyukat merujuk penentuan kuantiti. Pengesahan tambahan diaktifkan sebagai ciri keselamatan"
       },
       {
-        "original": "kekerapan",
+        "original": "susunan",
         "answer": "kesahihan",
         "alternatives": [
           "ketulenan"
         ],
-        "explanation": "Kekerapan merujuk berapa kali sesuatu berlaku. Kesahihan menunjukkan sama ada permintaan dapat dipercayai"
+        "explanation": "“Susunan” merujuk cara sesuatu diatur. “Kesahihan permintaan” merujuk sama ada permintaan itu benar-benar datang daripada pihak yang berkenaan"
       },
       {
         "original": "peruntukan",
@@ -367,7 +367,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Cerita di Sebalik Artifak",
     "theme": "Budaya dan warisan",
-    "passage": "Muzium menyimpan {1} bersejarah yang membantu orang ramai membayangkan kehidupan masyarakat lampau. Label pada setiap objek {2} cara objek itu digunakan dan sebab objek tersebut penting. Sesetengah objek terlalu {3} untuk dipegang oleh pengunjung. Oleh itu, kakitangan {4} objek di dalam bekas kaca. Pengunjung boleh meneliti {5} seperti kesan haus pada permukaan alat. Pemerhatian ini mendorong mereka membayangkan pekerjaan pemilik asalnya dan cara alat tersebut membantu menyiapkan tugasan. Lawatan menjadi lebih bermakna apabila mereka membandingkan alat lama dengan alat yang digunakan hari ini. Guru boleh meminta murid memilih satu objek untuk dilakar dan mencatat cara bentuknya mempengaruhi fungsi alat itu.",
+    "passage": "Muzium menyimpan {1} bersejarah yang membantu orang ramai membayangkan kehidupan masyarakat lampau. Label pada setiap objek {2} cara objek itu digunakan dan sebab objek tersebut penting. Sesetengah objek terlalu {3} untuk dipegang oleh pengunjung. Oleh itu, kakitangan {4} objek itu di dalam bekas kaca. Pengunjung boleh meneliti {5} seperti kesan haus pada permukaan alat. Pemerhatian ini mendorong mereka membayangkan pekerjaan pemilik asal alat itu dan cara alat tersebut digunakan. Lawatan menjadi lebih bermakna apabila mereka membandingkan alat lama dengan alat yang digunakan hari ini. Guru boleh meminta murid memilih satu objek untuk dilakar dan mencatat cara bentuknya mempengaruhi fungsi alat itu.",
     "questions": [
       {
         "original": "sekatan",
@@ -390,10 +390,8 @@ const a2Sets = [
       {
         "original": "nyaman",
         "answer": "rapuh",
-        "alternatives": [
-          "uzur"
-        ],
-        "explanation": "Nyaman menggambarkan keadaan yang menyenangkan. Rapuh merujuk objek yang mudah rosak atau pecah"
+        "alternatives": [],
+        "explanation": "“Nyaman” bermaksud menyenangkan. Objek yang “rapuh” mudah pecah atau patah apabila dipegang"
       },
       {
         "original": "menjala",
@@ -422,24 +420,21 @@ const a2Sets = [
     "component": "A2",
     "title": "Latihan Bola Keranjang",
     "theme": "Sukan",
-    "passage": "Sebelum perlawanan, pemain perlu {1} pergerakan kaki supaya lebih mudah menukar arah. Jurulatih menyusun latihan secara {2}, bermula dengan gerakan mudah sebelum beralih kepada gerakan yang lebih mencabar. Semasa menyerang, pemain perlu mencari {3} untuk menghampiri bakul. Pemain yang membawa bola juga perlu {4} bola kepada rakan yang berada dalam kedudukan lebih baik. Selepas berlatih, jurulatih memberikan {5} tentang keputusan yang dibuat di gelanggang. Pemain boleh menggunakan penerangan tersebut untuk memperbaik tindakan semasa perlawanan berikutnya. Mereka juga boleh berlatih secara berpasangan untuk menilai jarak hantaran dan masa yang diperlukan untuk bergerak selepas menerima bola.",
+    "passage": "Sebelum perlawanan, pemain perlu {1} pergerakan kaki secara berulang supaya lebih mudah menukar arah. Jurulatih menyusun latihan secara {2}, bermula dengan gerakan mudah sebelum beralih kepada gerakan yang lebih mencabar. Semasa menyerang, pemain perlu mencari {3} untuk menghampiri bakul. Pemain yang membawa bola juga perlu {4} bola kepada rakan yang berada dalam kedudukan lebih baik. Selepas berlatih, jurulatih memberikan {5} tentang keputusan yang dibuat di gelanggang. Pemain boleh menggunakan penerangan tersebut untuk memperbaik tindakan semasa perlawanan berikutnya. Mereka juga boleh berlatih secara berpasangan untuk menilai jarak hantaran dan masa yang diperlukan untuk bergerak selepas menerima bola.",
     "questions": [
       {
-        "original": "menghafal",
+        "original": "merekodkan",
         "answer": "melatih",
         "alternatives": [
-          "memahirkan"
+          "mengulangi"
         ],
-        "explanation": "Menghafal menumpukan ingatan. Melatih pergerakan bermaksud mengulanginya untuk memperbaik kemahiran"
+        "explanation": "“Merekodkan” bermaksud membuat catatan. “Melatih” pergerakan kaki bermaksud mengulang gerakan untuk meningkatkan kemahiran"
       },
       {
         "original": "songsang",
         "answer": "berperingkat",
-        "alternatives": [
-          "bertahap",
-          "beransur-ansur"
-        ],
-        "explanation": "Songsang menunjukkan susunan terbalik. Berperingkat menunjukkan latihan disusun daripada mudah kepada sukar"
+        "alternatives": [],
+        "explanation": "“Songsang” menunjukkan susunan terbalik. Latihan yang disusun “secara berperingkat” bermula dengan gerakan mudah sebelum beralih kepada gerakan yang lebih sukar"
       },
       {
         "original": "bancuhan",
@@ -453,19 +448,18 @@ const a2Sets = [
         "original": "melintasi",
         "answer": "menghantar",
         "alternatives": [
-          "menghulurkan",
-          "menyalurkan"
+          "mengoper"
         ],
-        "explanation": "Melintasi bermaksud melalui suatu tempat. Menghantar bola bermaksud memberikan bola kepada rakan"
+        "explanation": "“Melintasi” bermaksud melalui sesuatu tempat. “Menghantar bola” bermaksud memberikan bola kepada rakan sepasukan"
       },
       {
-        "original": "keputusan",
+        "original": "kelulusan",
         "answer": "maklum balas",
         "alternatives": [
           "ulasan",
           "teguran"
         ],
-        "explanation": "Keputusan ialah hasil pilihan atau ketetapan. Maklum balas ialah ulasan tentang tindakan yang dibuat"
+        "explanation": "“Kelulusan” menunjukkan persetujuan atau kebenaran. “Maklum balas” ialah ulasan yang membantu pemain menilai tindakan mereka"
       }
     ],
     "source": "Latihan asal",
@@ -476,7 +470,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Kumpulan Ulang Kaji",
     "theme": "Pendidikan",
-    "passage": "Dalam kumpulan ulang kaji, setiap murid boleh {1} satu topik kepada rakan yang lain. Murid yang keliru boleh {2} soalan untuk mendapatkan penjelasan lanjut. Agar perbincangan kekal {3}, seorang ahli boleh memilih topik berdasarkan sasaran sesi. Kumpulan juga perlu memeriksa {4} jawapan dengan merujuk buku teks. Pada akhir sesi, mereka {5} perkara yang dipelajari dalam beberapa ayat. Catatan tersebut dapat digunakan untuk mengulangi topik tertentu menjelang ujian tanpa perlu membaca semula semua bahan. Jika kumpulan masih belum memahami sesuatu topik, salah seorang ahli boleh membawa soalan yang belum terjawab kepada guru.",
+    "passage": "Dalam kumpulan ulang kaji, setiap murid boleh {1} satu topik kepada rakan yang lain. Murid yang keliru boleh {2} soalan untuk mendapatkan penjelasan lanjut. Agar perbincangan kekal {3}, seorang ahli boleh memilih topik yang selaras dengan matlamat sesi. Kumpulan juga perlu memeriksa {4} jawapan dengan merujuk buku teks. Pada akhir sesi, mereka {5} perkara yang dipelajari dalam beberapa ayat. Catatan tersebut dapat digunakan untuk mengulang kaji topik tertentu menjelang ujian tanpa perlu membaca semula semua bahan. Jika kumpulan masih belum memahami sesuatu topik, salah seorang ahli boleh membawa soalan yang belum terjawab kepada guru.",
     "questions": [
       {
         "original": "menamakan",
@@ -500,19 +494,18 @@ const a2Sets = [
         "original": "licin",
         "answer": "terarah",
         "alternatives": [
-          "terfokus",
-          "tertumpu"
+          "terfokus"
         ],
-        "explanation": "Licin menggambarkan permukaan. Terarah menunjukkan perbincangan mempunyai hala tuju"
+        "explanation": "“Licin” menggambarkan permukaan. Perbincangan yang “terarah” mempunyai hala tuju yang jelas"
       },
       {
-        "original": "keaslian",
+        "original": "ketebalan",
         "answer": "ketepatan",
         "alternatives": [
           "kesahihan",
           "kebenaran"
         ],
-        "explanation": "Keaslian berkaitan sifat tulen atau asal. Ketepatan menunjukkan jawapan bebas daripada kesilapan"
+        "explanation": "“Ketebalan” merujuk ukuran tebal. “Ketepatan jawapan” merujuk sejauh mana jawapan itu betul"
       },
       {
         "original": "mengunyah",
@@ -532,7 +525,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Membersihkan Pesisir",
     "theme": "Kesukarelawanan",
-    "passage": "Sebelum kegiatan pembersihan pantai bermula, penyelaras {1} para peserta kepada beberapa kumpulan. Setiap kumpulan mengutip {2} mengikut zon yang diperuntukkan. Peserta memakai sarung tangan kerana sesetengah serpihan mungkin {3}. Mereka turut {4} jenis sisa yang sering ditemukan. Data tersebut boleh membantu pihak sekolah merancang kempen {5} sisa. Selepas kegiatan itu, murid boleh membincangkan cara barang harian seperti pembungkus makanan sampai ke laut. Dengan memahami puncanya, mereka dapat memilih tindakan yang sesuai untuk mengurangkan pencemaran di sekolah dan di rumah. Mereka juga boleh memerhatikan jenis bahan yang kerap ditemukan lalu membandingkannya dengan jenis pembungkus yang digunakan di kantin.",
+    "passage": "Sebelum kegiatan pembersihan pantai bermula, penyelaras {1} para peserta kepada beberapa kumpulan. Setiap kumpulan mengutip {2} mengikut zon yang diperuntukkan. Peserta memakai sarung tangan kerana sesetengah serpihan mungkin {3}. Mereka turut {4} jenis sisa yang sering ditemukan. Data tersebut boleh membantu pihak sekolah merancang kempen untuk {5} sisa. Selepas kegiatan itu, murid boleh membincangkan cara barang harian seperti pembungkus makanan sampai ke laut. Dengan memahami puncanya, mereka dapat memilih tindakan yang sesuai untuk mengurangkan pencemaran di sekolah dan di rumah. Mereka juga boleh memerhatikan jenis bahan yang kerap ditemukan lalu membandingkannya dengan jenis pembungkus yang digunakan di kantin.",
     "questions": [
       {
         "original": "mengumpulkan",
@@ -566,12 +559,12 @@ const a2Sets = [
         "explanation": "Mengecat bermaksud menyapu cat. Merekodkan jenis sisa membolehkan maklumat dirujuk kemudian"
       },
       {
-        "original": "pertambahan",
-        "answer": "pengurangan",
+        "original": "menambah",
+        "answer": "mengurangkan",
         "alternatives": [
-          "pencegahan"
+          "meminimumkan"
         ],
-        "explanation": "Pertambahan bermaksud jumlah meningkat. Pengurangan sisa ialah usaha mengecilkan jumlah bahan yang dibuang"
+        "explanation": "“Menambah” bermaksud menjadikan jumlah lebih banyak. Kempen ini bertujuan mengurangkan jumlah sisa"
       }
     ],
     "source": "Latihan asal",
@@ -582,14 +575,15 @@ const a2Sets = [
     "component": "A2",
     "title": "Senarai Belian di Pasar",
     "theme": "Kewangan",
-    "passage": "Sebelum ke pasar, pengguna boleh {1} senarai barangan yang diperlukan. Senarai itu dapat mengurangkan {2} untuk membeli barang secara terburu-buru. Harga antara gerai boleh {3} untuk mendapatkan tawaran yang lebih baik. Jika harga sayur tertentu terlalu {4}, pembeli boleh memilih jenis sayur lain yang masih sesuai dengan hidangan. Pembeli juga wajar menyimpan {5} pembelian sehingga selesai menyemak perbelanjaan. Langkah tersebut memudahkan mereka melihat sama ada jumlah yang dibelanjakan menepati peruntukan dan merancang belian untuk minggu berikutnya. Pengguna boleh memilih waktu yang kurang sibuk supaya mereka mempunyai masa untuk membaca tanda harga dan meneliti kesegaran barang.",
+    "passage": "Sebelum ke pasar, pengguna boleh {1} senarai barangan yang diperlukan jika senarai itu belum ada. Senarai itu dapat mengurangkan {2} untuk membeli barang secara terburu-buru. Harga di beberapa gerai boleh {3} untuk mendapatkan tawaran yang lebih baik. Jika harga sayur tertentu terlalu {4}, pembeli boleh memilih jenis sayur lain yang masih sesuai dengan hidangan. Pembeli juga wajar menyimpan {5} pembelian sehingga selesai menyemak perbelanjaan. Langkah tersebut memudahkan mereka melihat sama ada jumlah yang dibelanjakan menepati peruntukan dan merancang belian untuk minggu berikutnya. Pengguna boleh memilih waktu yang kurang sibuk supaya mereka mempunyai masa untuk membaca tanda harga dan meneliti kesegaran barang.",
     "questions": [
       {
         "original": "menampal",
         "answer": "menyediakan",
         "alternatives": [
           "menulis",
-          "membuat"
+          "membuat",
+          "menyusun"
         ],
         "explanation": "Menampal bermaksud melekatkan. Menyediakan senarai bermaksud menyiapkannya sebelum keluar"
       },
@@ -613,18 +607,16 @@ const a2Sets = [
       {
         "original": "sempit",
         "answer": "tinggi",
-        "alternatives": [
-          "mahal"
-        ],
-        "explanation": "Sempit menerangkan lebar atau ruang. Tinggi menerangkan harga yang melebihi kebiasaan"
+        "alternatives": [],
+        "explanation": "“Sempit” menerangkan ruang atau ukuran lebar. Harga yang melebihi jangkaan dikatakan “tinggi”, manakala barang itu sendiri boleh dikatakan “mahal”"
       },
       {
-        "original": "senarai",
+        "original": "jadual",
         "answer": "resit",
         "alternatives": [
           "bukti"
         ],
-        "explanation": "Senarai belian disediakan sebelum ke pasar. Resit ialah bukti bayaran sebenar selepas belian"
+        "explanation": "“Jadual” menyusun maklumat atau waktu. “Resit” menunjukkan jumlah yang telah dibayar bagi sesuatu pembelian"
       }
     ],
     "source": "Latihan asal",
@@ -635,7 +627,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Gambar dalam Talian",
     "theme": "Media sosial",
-    "passage": "Sebelum memuat naik gambar rakan, murid patut {1} izin daripada individu yang dirakam. Gambar yang dikongsi secara {2} mungkin dilihat oleh orang yang tidak dikenali. Murid perlu mempertimbangkan {3} perkongsian itu terhadap privasi orang lain. Jika seorang rakan menarik balik persetujuannya, gambar tersebut wajar {4} daripada akaun. Tindakan tersebut menunjukkan {5} hormat terhadap kehendak rakan. Amalan meminta izin juga berguna apabila memuat naik rakaman kegiatan sekolah atau gambar orang ramai di tempat awam. Jika gambar sudah dihantar kepada orang lain, pemilik akaun boleh meminta mereka memadam salinan itu setakat yang termampu.",
+    "passage": "Sebelum memuat naik gambar rakan, murid patut {1} izin daripada individu yang dirakam. Gambar yang dikongsi secara {2} mungkin dilihat oleh orang yang tidak dikenali. Murid perlu mempertimbangkan {3} perkongsian itu terhadap privasi orang lain. Jika seorang rakan menarik balik persetujuannya, gambar tersebut wajar {4} daripada akaun. Tindakan tersebut menunjukkan {5} hormat terhadap kehendak rakan. Amalan meminta izin juga berguna apabila memuat naik rakaman kegiatan sekolah atau gambar orang ramai di tempat awam. Jika gambar sudah dihantar kepada orang lain, pemilik akaun boleh meminta mereka memadam salinan itu jika mereka masih menyimpannya.",
     "questions": [
       {
         "original": "memberikan",
@@ -665,12 +657,12 @@ const a2Sets = [
       },
       {
         "original": "dikunyah",
-        "answer": "dipadam",
+        "answer": "dipadamkan",
         "alternatives": [
-          "dialihkan",
+          "dipadam",
           "dikeluarkan"
         ],
-        "explanation": "Dikunyah ialah dihancurkan dengan gigi. Dipadam bermaksud dibuang daripada paparan atau simpanan digital"
+        "explanation": "“Dikunyah” bermaksud dihancurkan dengan gigi. “Dipadamkan” bermaksud dibuang daripada akaun atau simpanan digital"
       },
       {
         "original": "arahan",
@@ -689,7 +681,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Air Ketika Bersukan",
     "theme": "Pemakanan",
-    "passage": "Sebelum berbasikal, peserta harus {1} bekalan air minuman. Apabila cuaca sangat {2}, peserta boleh berhenti di tempat teduh untuk minum. Mereka perlu mengenali {3} seperti mulut kering atau rasa pening. Apabila tanda itu muncul, peserta hendaklah {4} kayuhan dan berehat. Ketua kumpulan boleh memilih laluan yang mempunyai {5} pengisian semula air. Perancangan ini membolehkan peserta membawa botol yang mudah diisi dan mengurangkan penggunaan bekas minuman pakai buang sepanjang kegiatan tersebut. Peserta yang baharu menyertai kumpulan juga perlu mengetahui lokasi hentian rehat sebelum bertolak supaya mereka dapat mengikuti kayuhan dengan tenang.",
+    "passage": "Sebelum berbasikal, peserta harus {1} bekalan air minuman. Apabila cuaca sangat {2}, peserta boleh berhenti di tempat teduh untuk minum. Mereka perlu mengenali {3} seperti mulut kering atau rasa pening. Apabila tanda itu muncul, peserta hendaklah {4} kayuhan sebelum berehat. Ketua kumpulan boleh memilih laluan yang mempunyai {5} pengisian semula air. Perancangan ini membolehkan peserta membawa botol yang mudah diisi dan mengurangkan penggunaan bekas minuman pakai buang sepanjang kegiatan tersebut. Peserta yang baharu menyertai kumpulan juga perlu mengetahui lokasi tempat berhenti rehat sebelum bertolak supaya mereka dapat mengikuti kayuhan dengan tenang.",
     "questions": [
       {
         "original": "memulangkan",
@@ -722,7 +714,7 @@ const a2Sets = [
         "alternatives": [
           "memberhentikan"
         ],
-        "explanation": "Meneruskan kayuhan bermaksud tetap berkayuh. Menghentikan kayuhan memberi peluang untuk berehat ketika tanda itu muncul"
+        "explanation": "“Meneruskan kayuhan” bermaksud tetap berkayuh. “Menghentikan kayuhan” bermaksud berhenti berkayuh supaya dapat berehat"
       },
       {
         "original": "pantulan",
@@ -742,7 +734,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Menghulurkan Bantuan",
     "theme": "Kejiranan",
-    "passage": "Seorang jiran yang baru menjalani pembedahan mungkin {1} bantuan untuk membeli barang dapur. Penduduk yang ingin membantunya boleh {2} tentang barang yang diperlukan pada minggu tersebut. Sebaiknya, barang tidak ditinggalkan tanpa {3} di pintu rumah kerana jiran mungkin tidak menyedarinya. Penduduk boleh memilih waktu yang {4} bagi kedua-dua pihak untuk membuat penghantaran. Tindakan kecil ini membantu {5} hubungan kejiranan. Pada masa yang sama, jiran tersebut dapat menyatakan bantuan yang diingininya. Penduduk juga lebih mudah bekerjasama jika situasi serupa berlaku. Mereka boleh menggilirkan tugas penghantaran agar bantuan dapat diberikan secara tetap walaupun salah seorang penduduk mempunyai jadual yang sibuk.",
+    "passage": "Seorang jiran yang baru menjalani pembedahan mungkin {1} bantuan untuk membeli barang dapur. Penduduk yang ingin membantunya boleh {2} kepada jiran itu tentang barang yang diperlukannya pada minggu tersebut. Sebaiknya, penduduk tidak sepatutnya meninggalkan barang di depan pintu tanpa memberikan {3} kepada jiran itu. Penduduk boleh memilih waktu yang {4} bagi kedua-dua pihak untuk menyerahkan dan menerima barang. Tindakan kecil ini membantu {5} hubungan kejiranan. Pada masa yang sama, jiran tersebut dapat menyatakan bantuan yang diingininya. Penduduk juga lebih mudah bekerjasama jika situasi serupa berlaku. Mereka boleh menggilirkan tugas penghantaran agar bantuan dapat diberikan secara tetap walaupun salah seorang penduduk mempunyai jadual yang sibuk.",
     "questions": [
       {
         "original": "menggoreng",
@@ -755,10 +747,8 @@ const a2Sets = [
       {
         "original": "menegur",
         "answer": "bertanya",
-        "alternatives": [
-          "menanyakan"
-        ],
-        "explanation": "Menegur bermaksud menyapa atau membetulkan. Bertanya tentang barang ialah mendapatkan maklumat tentang keperluannya"
+        "alternatives": [],
+        "explanation": "“Menegur” boleh bermaksud menyapa atau membetulkan. “Bertanya kepada jiran tentang barang” bermaksud meminta maklumat mengenai barang yang diperlukan"
       },
       {
         "original": "kelulusan",
@@ -795,7 +785,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Tempat Duduk di Dalam Bas",
     "theme": "Pengangkutan",
-    "passage": "Ketika bas penuh, penumpang yang sihat boleh {1} tempat duduk kepada orang yang sukar berdiri. Mereka boleh membuat tawaran dengan nada yang {2}. Sekiranya orang itu menolak, penumpang perlu menghormati {3}. Penumpang yang tidak dapat duduk wajar {4} pada palang supaya tidak terjatuh apabila bas berhenti secara mengejut. Ruang di pintu juga perlu {5} bagi memudahkan orang turun dan naik. Sikap bertimbang rasa menjadikan perjalanan lebih selesa untuk semua penumpang, terutama ketika bas membawa ramai orang pada waktu pulang sekolah. Beg atau barang yang dibawa juga boleh diletakkan rapat dengan tubuh supaya laluan di tengah bas tidak terhalang.",
+    "passage": "Ketika bas penuh, penumpang yang sihat boleh {1} tempat duduk kepada orang yang sukar berdiri. Mereka boleh membuat tawaran dengan nada yang {2}. Sekiranya orang itu menolak, penumpang perlu menghormati {3}. Penumpang yang tidak dapat duduk wajar {4} pada palang supaya tidak terjatuh apabila bas berhenti dengan tiba-tiba. Ruang di pintu juga perlu {5} bagi memudahkan penumpang turun dari bas dan naik ke dalam bas. Sikap bertimbang rasa menjadikan perjalanan lebih selesa untuk semua penumpang, terutama ketika bas membawa ramai orang pada waktu murid pulang dari sekolah. Beg atau barang yang dibawa juga boleh diletakkan rapat dengan tubuh supaya laluan di tengah bas tidak terhalang.",
     "questions": [
       {
         "original": "menyewa",
@@ -849,7 +839,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Mengurus Waktu Belajar",
     "theme": "Disiplin diri",
-    "passage": "Murid boleh {1} masa yang tetap untuk menyiapkan kerja sekolah. Penggera boleh dijadikan {2} agar mereka memulakan tugasan tepat pada waktunya. Telefon pula boleh {3} di dalam laci untuk mengurangkan gangguan. Apabila kaedah ini dilakukan secara {4}, tumpuan murid mungkin bertambah baik. Murid juga boleh menyemak {5} pada penghujung minggu. Jika terlalu banyak tugasan belum selesai, mereka dapat menukar jadual dengan memberi masa tambahan kepada tugasan yang lebih mencabar dan mengehadkan masa untuk kegiatan sampingan. Pada hari yang sibuk, murid boleh menyiapkan kerja yang perlu dihantar terlebih dahulu sebelum beralih kepada tugasan yang kurang mendesak.",
+    "passage": "Murid boleh {1} masa yang tetap untuk menyiapkan kerja sekolah. Penggera boleh dijadikan {2} agar mereka memulakan tugasan tepat pada waktunya. Telefon pula boleh {3} di dalam laci untuk mengurangkan gangguan. Apabila amalan ini diteruskan secara {4}, tumpuan murid mungkin bertambah baik. Murid juga boleh menyemak {5} pada penghujung minggu. Jika terlalu banyak tugasan belum selesai, mereka dapat menukar jadual dengan memberi masa tambahan kepada tugasan yang lebih mencabar dan mengehadkan masa untuk kegiatan sampingan. Pada hari yang sibuk, murid boleh menyiapkan kerja yang perlu dihantar terlebih dahulu sebelum beralih kepada tugasan yang kurang mendesak.",
     "questions": [
       {
         "original": "melanjutkan",
@@ -872,10 +862,9 @@ const a2Sets = [
         "original": "dipamerkan",
         "answer": "disimpan",
         "alternatives": [
-          "dijauhkan",
-          "diasingkan"
+          "diletakkan"
         ],
-        "explanation": "Dipamerkan bermaksud ditunjukkan. Telefon disimpan supaya tidak mudah dicapai"
+        "explanation": "“Dipamerkan” bermaksud ditunjukkan supaya dapat dilihat. Telefon disimpan di dalam laci supaya tidak mudah dicapai"
       },
       {
         "original": "harum",
@@ -903,7 +892,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Belajar Membentuk Tembikar",
     "theme": "Pembelajaran",
-    "passage": "Dalam bengkel tembikar, peserta belajar {1} tanah liat dengan tangan. Tanah yang terlalu {2} boleh dilembutkan dengan sedikit air. Pengajar menunjukkan {3} untuk menghasilkan dinding bekas yang sekata. Peserta kemudian {4} bentuk yang senget sebelum menjemur hasil mereka. Apabila bekas itu siap, mereka dapat melihat {5} latihan pada hasil kerja masing-masing. Pengalaman tersebut menggalakkan peserta terus mencuba teknik lain walaupun percubaan awal kurang menjadi. Mereka juga boleh bertukar pendapat tentang bentuk yang ingin dihasilkan dalam kelas seterusnya. Pengajar juga boleh meminta mereka menyimpan hasil pertama supaya perubahan kemahiran dapat dilihat pada akhir beberapa sesi latihan.",
+    "passage": "Dalam bengkel tembikar, peserta belajar {1} tanah liat dengan tangan. Tanah liat yang terlalu {2} boleh dilembutkan dengan sedikit air. Pengajar menunjukkan {3} untuk menghasilkan dinding bekas yang sekata. Peserta kemudian {4} bentuk yang senget sebelum menjemur hasil mereka. Apabila bekas itu siap, mereka dapat melihat {5} latihan daripada perubahan pada bentuk bekas yang dihasilkan. Pengalaman tersebut menggalakkan peserta terus mencuba teknik lain walaupun percubaan awal kurang menjadi. Mereka juga boleh bertukar pendapat tentang bentuk yang ingin dihasilkan dalam kelas seterusnya. Pengajar juga boleh meminta mereka menyimpan hasil pertama supaya perubahan kemahiran dapat dilihat pada akhir beberapa sesi latihan.",
     "questions": [
       {
         "original": "mengedarkan",
@@ -944,9 +933,9 @@ const a2Sets = [
         "original": "punca",
         "answer": "kesan",
         "alternatives": [
-          "hasil"
+          "manfaat"
         ],
-        "explanation": "Punca ialah sebab. Kesan latihan ialah perubahan yang dilihat pada hasil kerja"
+        "explanation": "“Punca” ialah sebab sesuatu berlaku. “Kesan latihan” ialah perubahan yang dapat diperhatikan selepas berlatih"
       }
     ],
     "source": "Latihan asal",
@@ -957,7 +946,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Kelab Buku Remaja",
     "theme": "Pendidikan",
-    "passage": "Dalam pertemuan kelab buku, murid berkongsi {1} masing-masing tentang tindakan watak utama. Kadangkala, satu ayat yang {2} dapat membuka perbincangan yang panjang. Ahli kelab digalakkan {3} ayat daripada buku untuk menyokong pendapat mereka. Mereka juga perlu {4} pandangan yang berbeza daripada pandangan sendiri. Sebelum sesi berakhir, kumpulan menentukan {5} buku untuk pertemuan berikutnya. Dengan cara ini, murid berpeluang meneroka pelbagai genre sambil memperbaik cara mereka menerangkan pandangan dan memberikan respons kepada rakan. Mereka boleh memilih buku yang mempunyai latar berlainan daripada buku pertama supaya perbualan merangkumi pengalaman watak yang lebih pelbagai.",
+    "passage": "Dalam pertemuan kelab buku, murid berkongsi {1} masing-masing tentang tindakan watak utama. Kadangkala, satu ayat yang {2} dapat membuka perbincangan yang panjang. Ahli kelab digalakkan {3} ayat daripada buku untuk menyokong pendapat mereka. Mereka juga perlu {4} pandangan yang berbeza daripada pandangan sendiri. Sebelum sesi berakhir, kumpulan menentukan {5} buku yang akan dibaca untuk pertemuan berikutnya. Dengan cara ini, murid berpeluang meneroka pelbagai genre sambil memperbaik cara mereka menerangkan pandangan dan memberikan respons kepada rakan. Mereka boleh memilih buku yang mempunyai latar berlainan daripada buku pertama supaya perbualan merangkumi pengalaman watak yang lebih pelbagai.",
     "questions": [
       {
         "original": "pengumuman",
@@ -994,13 +983,12 @@ const a2Sets = [
         "explanation": "Menjemur bermaksud mendedahkan kepada cahaya matahari. Menghormati pandangan bermaksud memberikan pertimbangan yang wajar"
       },
       {
-        "original": "harga",
-        "answer": "pilihan",
+        "original": "perisa",
+        "answer": "judul",
         "alternatives": [
-          "judul",
           "tajuk"
         ],
-        "explanation": "Harga ialah jumlah bayaran. Judul ialah nama buku yang dipilih untuk dibincangkan"
+        "explanation": "“Perisa” ialah bahan yang memberikan rasa. “Judul” ialah nama buku yang dipilih untuk dibincangkan"
       }
     ],
     "source": "Latihan asal",
@@ -1011,16 +999,16 @@ const a2Sets = [
     "component": "A2",
     "title": "Membaiki Kipas Meja",
     "theme": "Teknologi",
-    "passage": "Apabila kipas meja tidak berpusing, puncanya perlu {1} sebelum sebarang pembaikan dilakukan. Juruteknik boleh memeriksa {2} kabel dan komponen lain. Kawasan kerja perlu {3} kerana air boleh meningkatkan risiko apabila alat elektrik diuji. Pemilik boleh meminta {4} kos daripada juruteknik. Selepas pembaikan, kipas perlu {5} untuk memastikan alat itu berfungsi semula dengan baik. Pembaikan yang sesuai boleh memanjangkan hayat alat dan membolehkan pemilik menangguhkan pembelian kipas baharu. Alat yang tidak dapat dibaiki pula boleh dihantar ke tempat pengumpulan sisa elektronik. Juruteknik juga boleh memberikan penerangan tentang cara menggunakan dan menyimpan alat supaya kerosakan sama tidak berlaku dalam masa terdekat.",
+    "passage": "Apabila kipas meja tidak berpusing, puncanya perlu {1} sebelum sebarang pembaikan dilakukan. Juruteknik boleh memeriksa {2} kabel dan komponen lain. Kawasan kerja perlu {3} kerana kehadiran air meningkatkan risiko renjatan semasa alat elektrik diuji. Pemilik boleh meminta {4} kos daripada juruteknik. Selepas pembaikan, kipas perlu {5} untuk memastikan alat itu berfungsi semula dengan baik. Pembaikan yang sesuai boleh memanjangkan hayat alat dan membolehkan pemilik menangguhkan pembelian kipas baharu. Alat yang tidak dapat dibaiki pula boleh dihantar ke tempat pengumpulan sisa elektronik. Juruteknik juga boleh memberikan penerangan tentang cara menggunakan dan menyimpan alat supaya kerosakan sama tidak berlaku dalam masa terdekat.",
     "questions": [
       {
         "original": "diabaikan",
         "answer": "dikenal pasti",
         "alternatives": [
           "disiasat",
-          "diperiksa"
+          "ditentukan"
         ],
-        "explanation": "Diabaikan bermaksud tidak diberi perhatian. Punca perlu dikenal pasti untuk menentukan sumber masalah"
+        "explanation": "“Diabaikan” bermaksud tidak diberi perhatian. “Dikenal pasti” bermaksud sumber masalah ditentukan sebelum kerja pembaikan"
       },
       {
         "original": "penyediaan",
@@ -1034,19 +1022,16 @@ const a2Sets = [
       {
         "original": "tawar",
         "answer": "kering",
-        "alternatives": [
-          "bersih",
-          "kemas"
-        ],
-        "explanation": "Tawar menggambarkan rasa. Tempat yang tidak basah dikatakan kering"
+        "alternatives": [],
+        "explanation": "“Tawar” menggambarkan rasa. “Kering” menerangkan keadaan yang bebas daripada air atau kelembapan"
       },
       {
         "original": "simpanan",
         "answer": "anggaran",
         "alternatives": [
-          "sebut harga"
+          "taksiran"
         ],
-        "explanation": "Simpanan ialah sesuatu yang disimpan. Anggaran kos ialah taksiran bayaran sebelum kerja dibuat"
+        "explanation": "“Simpanan” ialah sesuatu yang disimpan. “Anggaran kos” ialah taksiran bayaran sebelum pembaikan dilakukan"
       },
       {
         "original": "dikarang",
@@ -1065,7 +1050,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Teduhan di Bandar",
     "theme": "Alam sekitar",
-    "passage": "Pokok yang ditanam di sepanjang jalan dapat {1} teduhan kepada pejalan kaki. Kawasan di bawah daun yang {2} lazimnya menerima kurang cahaya matahari secara langsung. Pokok juga boleh membantu {3} suhu di sekelilingnya. Semasa memilih pokok, perancang bandar mengambil kira {4} ruang penanaman. {5} berkala memastikan dahan yang menghalang laluan dapat dipangkas apabila perlu. Pemilihan dan penjagaan pokok yang teliti menjadikan laluan lebih selesa untuk digunakan. Penduduk juga dapat menikmati ruang terbuka yang sesuai untuk berjalan kaki atau berehat. Di kawasan berhampiran sekolah, laluan yang teduh juga memberi peluang kepada murid untuk berjalan dengan lebih selesa pada tengah hari.",
+    "passage": "Pokok yang ditanam di sepanjang jalan dapat {1} teduhan kepada pejalan kaki. Kawasan di bawah pokok yang {2} lazimnya menerima kurang cahaya matahari secara langsung. Pokok juga boleh membantu {3} suhu di sekelilingnya. Semasa memilih pokok, perancang bandar mengambil kira {4} ruang penanaman. {5} berkala memastikan dahan yang menghalang laluan dapat dipangkas apabila perlu. Pemilihan dan penjagaan pokok yang teliti menjadikan laluan lebih selesa untuk digunakan. Penduduk juga dapat menikmati ruang terbuka yang sesuai untuk berjalan kaki atau berehat. Di kawasan berhampiran sekolah, laluan yang teduh juga memberi peluang kepada murid untuk berjalan dengan lebih selesa pada tengah hari.",
     "questions": [
       {
         "original": "menghalang",
@@ -1080,18 +1065,18 @@ const a2Sets = [
         "original": "nyaring",
         "answer": "rimbun",
         "alternatives": [
-          "lebat"
+          "rendang"
         ],
-        "explanation": "Nyaring menerangkan bunyi. Dedaun yang banyak dan rapat dikatakan rimbun"
+        "explanation": "“Nyaring” menerangkan bunyi. Pokok yang “rimbun” mempunyai banyak daun dan dahan yang menaungi kawasan di bawahnya"
       },
       {
         "original": "menyulam",
-        "answer": "mengurangkan",
+        "answer": "menurunkan",
         "alternatives": [
-          "menurunkan",
-          "merendahkan"
+          "merendahkan",
+          "mengurangkan"
         ],
-        "explanation": "Menyulam ialah menjahit corak. Mengurangkan suhu bermaksud menjadikan suhu lebih rendah"
+        "explanation": "“Menyulam” bermaksud menjahit corak. “Menurunkan suhu” bermaksud menjadikan kawasan sekeliling lebih sejuk"
       },
       {
         "original": "penghuni",
@@ -1120,7 +1105,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Mengurangkan Sisa di Kantin",
     "theme": "Pemakanan",
-    "passage": "Sekolah boleh {1} sisa makanan dengan menawarkan beberapa saiz hidangan. Murid yang kurang lapar boleh meminta {2} yang lebih kecil. Pengusaha gerai juga boleh {3} jumlah makanan yang tidak terjual untuk merancang persediaan. Apabila maklumat dikumpulkan secara {4}, perubahan corak jualan lebih mudah dikesan. Guru boleh menggunakan {5} tersebut untuk membincangkan tabiat pemakanan bersama murid. Kempen sekolah akan lebih bermakna jika murid memahami cara pilihan mereka mempengaruhi jumlah sisa yang perlu dibuang setiap hari. Murid juga boleh menyemak semula hasil kempen beberapa minggu kemudian dengan membandingkan berat sisa harian sebelum dan selepas perubahan.",
+    "passage": "Sekolah boleh {1} sisa makanan dengan menawarkan beberapa saiz hidangan. Murid yang kurang lapar boleh meminta {2} makanan yang lebih kecil. Pengusaha gerai juga boleh {3} jumlah makanan yang tidak terjual untuk merancang persediaan. Apabila maklumat dikumpulkan secara {4}, perubahan corak jualan lebih mudah dikesan. Guru boleh menggunakan {5} tersebut untuk membincangkan tabiat pemakanan dengan murid. Kempen sekolah akan lebih bermakna jika murid memahami cara pilihan mereka mempengaruhi jumlah sisa yang perlu dibuang setiap hari. Murid juga boleh menyemak semula hasil kempen beberapa minggu kemudian dengan membandingkan berat sisa harian sebelum dan selepas perubahan.",
     "questions": [
       {
         "original": "membiakkan",
@@ -1136,10 +1121,9 @@ const a2Sets = [
         "answer": "sajian",
         "alternatives": [
           "hidangan",
-          "kuantiti",
           "bahagian"
         ],
-        "explanation": "Ukiran ialah hasil mengukir. Sajian merujuk makanan yang dihidangkan"
+        "explanation": "“Ukiran” ialah hasil mengukir. “Sajian makanan” ialah makanan yang dihidangkan kepada seseorang"
       },
       {
         "original": "menyembunyikan",
@@ -1177,7 +1161,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Ucapan di Perhimpunan",
     "theme": "Pendidikan",
-    "passage": "Sebelum menyampaikan ucapan, murid boleh {1} isi mengikut urutan yang mudah diikuti. Dia juga boleh memilih satu {2} konkrit untuk menjelaskan idea utama. Ketika berlatih, rakannya boleh menilai sama ada setiap ayat kedengaran {3}. Penyampai boleh {4} kelajuan pertuturan pada bahagian yang mengandungi penerangan penting. Pada akhir ucapan, rumusan ringkas dapat {5} mesej yang ingin diingati oleh pendengar. Dengan persediaan ini, murid boleh menyampaikan idea dengan yakin. Rakaman latihan juga boleh digunakan untuk mengenal pasti bahagian yang masih perlu diperbaik. Sebelum hari perhimpunan, murid boleh mencuba mikrofon dan memastikan suaranya dapat didengar oleh rakan di bahagian belakang dewan.",
+    "passage": "Sebelum menyampaikan ucapan, murid boleh {1} isi mengikut urutan yang mudah diikuti. Dia juga boleh memilih satu {2} konkrit untuk menjelaskan idea utama. Ketika berlatih, rakannya boleh menilai sama ada setiap ayat dapat didengar dengan {3}. Penyampai boleh {4} kelajuan pertuturan pada bahagian yang mengandungi penerangan penting. Pada akhir ucapan, rumusan ringkas dapat {5} mesej yang ingin diingati oleh pendengar. Dengan persediaan ini, murid boleh menyampaikan idea dengan yakin. Rakaman latihan juga boleh digunakan untuk mengenal pasti bahagian yang masih perlu diperbaik. Sebelum hari perhimpunan, murid boleh mencuba mikrofon dan memastikan suaranya dapat didengar oleh rakan di bahagian belakang dewan.",
     "questions": [
       {
         "original": "menyerakkan",
@@ -1188,12 +1172,13 @@ const a2Sets = [
         "explanation": "Menyelerakkan bermaksud meletakkan sesuatu tidak tersusun. Menyusun isi bermaksud mengatur urutan idea"
       },
       {
-        "original": "alasan",
+        "original": "bantahan",
         "answer": "contoh",
         "alternatives": [
+          "gambaran",
           "ilustrasi"
         ],
-        "explanation": "Alasan ialah sebab atau dalih. Contoh konkrit menggambarkan idea utama dengan keadaan yang khusus"
+        "explanation": "“Bantahan” ialah pernyataan tidak bersetuju. “Contoh” menunjukkan bagaimana idea utama dapat difahami melalui suatu keadaan yang khusus"
       },
       {
         "original": "kelat",
@@ -1230,7 +1215,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Langkah Tari",
     "theme": "Budaya dan warisan",
-    "passage": "Dalam latihan tari tradisional, penari perlu {1} langkah dengan irama muzik. Latihan biasanya bermula pada tempo yang {2} supaya penari dapat mengingati urutan pergerakan. Guru menerangkan {3} di sebalik gerak tangan tertentu. Penari juga {4} jarak antara satu sama lain supaya persembahan kelihatan teratur. Pada akhir sesi, mereka menonton rakaman untuk mengenal pasti {5} yang masih perlu diperbaik. Latihan dan perbincangan ini membantu mereka memahami sebab setiap pergerakan dilakukan dengan cara tertentu. Apabila persembahan dipertontonkan, penonton juga dapat menghargai makna yang ingin disampaikan. Guru juga boleh meminta penari bergilir-gilir memimpin kumpulan kecil supaya mereka belajar memberikan isyarat dan bergerak seiring dengan rakan.",
+    "passage": "Dalam latihan tarian tradisional, penari perlu {1} langkah dengan irama muzik. Latihan biasanya bermula pada tempo yang {2} supaya penari dapat mengingati urutan pergerakan. Guru menerangkan {3} di sebalik gerak tangan tertentu. Penari juga {4} jarak sesama mereka supaya persembahan kelihatan teratur. Pada akhir sesi, mereka menonton rakaman untuk mengenal pasti {5} yang masih perlu diperbaik. Latihan dan perbincangan ini membantu mereka memahami sebab setiap pergerakan dilakukan dengan cara tertentu. Ketika menyaksikan persembahan, penonton juga dapat menghargai makna yang disampaikan melalui gerakan. Guru juga boleh meminta penari bergilir-gilir memimpin kumpulan kecil supaya mereka belajar memberikan isyarat dan bergerak seiring dengan rakan.",
     "questions": [
       {
         "original": "memisahkan",
@@ -1245,9 +1230,9 @@ const a2Sets = [
         "original": "pedas",
         "answer": "perlahan",
         "alternatives": [
-          "rendah"
+          "lambat"
         ],
-        "explanation": "Pedas menerangkan rasa. Perlahan menerangkan tempo yang belum laju"
+        "explanation": "“Pedas” menerangkan rasa. “Tempo perlahan” menerangkan rentak muzik yang tidak laju"
       },
       {
         "original": "tempat",
@@ -1285,7 +1270,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Pameran Sains Sekolah",
     "theme": "Pembelajaran",
-    "passage": "Dalam pameran sains, murid boleh {1} dapatan eksperimen kepada pengunjung. Rajah yang {2} membantu pengunjung memahami proses yang diuji. Murid juga perlu menyatakan {3} eksperimen, misalnya tempoh ujian yang singkat. Apabila pelawat mengemukakan soalan, murid {4} catatan untuk menyemak data sebelum menjawab. Maklum balas pengunjung boleh {5} untuk memperbaik eksperimen. Pada akhir pameran, murid boleh membuat catatan tentang soalan yang kerap ditanya. Soalan tersebut mungkin membantu mereka merancang kajian lanjutan untuk menjawab perkara yang belum dapat diterangkan. Mereka boleh memperincikan perubahan yang hendak dibuat pada bahan, tempoh dan cara mengumpulkan ukuran sebelum menjalankan percubaan seterusnya.",
+    "passage": "Dalam pameran sains, murid boleh {1} dapatan eksperimen kepada pengunjung. Rajah yang {2} membantu pengunjung memahami proses yang diuji. Murid juga perlu menyatakan {3} eksperimen, misalnya tempoh ujian yang terlalu singkat untuk mengukur kesan jangka panjang. Apabila pelawat mengemukakan soalan, murid {4} catatan untuk menyemak data sebelum menjawab. Maklum balas pengunjung boleh {5} untuk memperbaik eksperimen. Pada akhir pameran, murid boleh membuat catatan tentang soalan yang kerap ditanya. Soalan tersebut mungkin membantu mereka merancang kajian lanjutan untuk menjawab soalan yang belum terjawab. Mereka boleh memperincikan perubahan yang hendak dibuat pada bahan, tempoh dan kaedah pengukuran sebelum menjalankan percubaan seterusnya.",
     "questions": [
       {
         "original": "menyangkal",

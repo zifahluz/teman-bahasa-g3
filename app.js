@@ -238,11 +238,14 @@ function feedbackPage(id, set, record) {
   const first = isSelection ? 1 : 6;
   const next = components[id].sets[numberOf(set)];
   const feedback = mark(set, record.latest.answers);
+  const currentScore = feedback.filter(item => item.correct).length * 2;
+  const bestScore = Math.max(record.best, currentScore);
   return `<div class="detail">
     ${heading(path(id, 'latihan'), 'Senarai Soalan', 'Maklum Balas', set.title)}
     <section class="panel card">
-      <p class="result-score">${record.latest.score}/10 markah</p>
-      <p>Markah terbaik: <strong>${record.best}/10</strong></p>
+      <p class="result-score">${currentScore}/10 markah</p>
+      <p>Markah terbaik yang direkodkan: <strong>${bestScore}/10</strong></p>
+      ${currentScore !== record.latest.score ? `<p class="muted">Skema jawapan telah dikemas kini. Markah asal: ${record.latest.score}/10.</p>` : ''}
       ${isSelection ? '' : '<p>Semakan automatik menggunakan senarai jawapan yang diterima. Minta guru menyemak jawapan lain yang mungkin tepat.</p>'}
       <ol class="feedback" start="${first}">${feedback.map(({ question, correct, given, response }) => `
         <li><strong>${correct ? 'Betul · 2 markah' : !given ? 'Belum dijawab · 0 markah' :
