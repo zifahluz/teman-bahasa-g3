@@ -144,7 +144,7 @@ function mountBank(id, component) {
       const [label, symbol] = statuses[state];
       return `<a class="card set-card" href="${path(id, 'latihan', set.id)}">
         <img src="${set.illustration}" width="68" height="68" loading="lazy" alt="">
-        <div><h2>Latihan ${numberOf(set)}</h2></div>
+        <div><small>Latihan ${numberOf(set)}</small><h2>${escape(set.title)}</h2></div>
         <span class="state ${state}" role="img" aria-label="${label}" title="${label}">${symbol}</span>
       </a>`;
     }).join('') || '<p>Tiada set yang sepadan dengan tapisan ini.</p>';
@@ -173,7 +173,7 @@ function exercisePage(id, set, answers) {
       `<mark><a href="#q${index}" data-focus="q${index}">${number}. <u>${set.questions[index].original}</u></a></mark>`;
   });
   return `<div class="detail">
-    ${heading(path(id, 'latihan'), 'Senarai Soalan', `Latihan ${numberOf(set)}`, '10 markah')}
+    ${heading(path(id, 'latihan'), 'Senarai Soalan', `Latihan ${numberOf(set)} · ${escape(set.title)}`, '10 markah')}
     <form id="exercise" autocomplete="off">
       <section class="panel card" aria-label="Petikan">
         <p><strong>${isSelection ?
