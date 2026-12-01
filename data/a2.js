@@ -1319,5 +1319,55 @@ const a2Sets = [
     ],
     "source": "Latihan asal",
     "illustration": "assets/a2-25.webp"
+  },
+  {
+    "id": "a2-26",
+    "component": "A2",
+    "title": "Seni Wayang Kulit",
+    "theme": "Budaya dan warisan",
+    "passage": "Wayang kulit merupakan seni tradisional yang semakin mendapat perhatian masyarakat. Persembahan ini menggunakan cahaya untuk menghasilkan {1} yang menarik di layar putih. Dalang akan memainkan pelbagai {2} watak mengikut jalan cerita yang dipersembahkan. Selain itu, muzik tradisional yang {3} turut dimainkan bagi mewujudkan suasana yang lebih dramatik. Setiap persembahan {4} tahap kemahiran yang tinggi agar jalan cerita dapat disampaikan dengan {5}. Usaha untuk melestarikan seni warisan ini perlu dipergiat supaya tidak hilang ditelan zaman. Lawatan sambil belajar dapat memperkenalkan teknik persembahan ini kepada murid yang belum pernah menyaksikan wayang kulit. Maka itu, banyak usaha harus dijalankan untuk mempromosikan seni tradisional ini.",
+    "questions": [
+      {
+        "original": "kelibat",
+        "answer": "bayang",
+        "alternatives": [
+          "bayang-bayang",
+          "bayangan"
+        ],
+        "explanation": "“Bayang” ialah imej yang terhasil apabila patung menghalang cahaya. “Kelibat” lazimnya merujuk lembaga atau rupa yang kelihatan sepintas lalu"
+      },
+      {
+        "original": "bunyi",
+        "answer": "suara",
+        "alternatives": [],
+        "explanation": "“Suara” lebih tepat kerana dalang menggunakan suaranya untuk menghidupkan watak"
+      },
+      {
+        "original": "keras",
+        "answer": "nyaring",
+        "alternatives": [
+          "lantang"
+        ],
+        "explanation": "“Nyaring” menggambarkan muzik yang kedengaran kuat dan jelas. “Keras” kurang khusus untuk menerangkan kesan bunyi dalam petikan ini"
+      },
+      {
+        "original": "mementingkan",
+        "answer": "memerlukan",
+        "alternatives": [
+          "menuntut"
+        ],
+        "explanation": "“Memerlukan” menunjukkan kemahiran tinggi diperlukan untuk menjayakan persembahan. “Mementingkan” bermaksud mengutamakan sesuatu"
+      },
+      {
+        "original": "jernih",
+        "answer": "jelas",
+        "alternatives": [
+          "terang"
+        ],
+        "explanation": "“Jelas” bermaksud mudah difahami. Dalam ayat ini, yang dinilai ialah kefahaman penonton terhadap jalan cerita"
+      }
+    ],
+    "source": "Bahan yang dibekalkan",
+    "illustration": "assets/a2-08.webp"
   }
 ];

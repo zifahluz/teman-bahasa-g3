@@ -1148,5 +1148,51 @@ const a1Sets = [
       "agar",
       "menyukai"
     ]
+  },
+  {
+    "id": "a1-26",
+    "component": "A1",
+    "title": "Gotong-royong Memupuk Semangat Kejiranan",
+    "theme": "Kejiranan",
+    "passage": "Aktiviti gotong-royong dalam memupuk semangat kejiranan merupakan tunjang utama dalam melahirkan masyarakat yang bersatu padu. Amalan murni ini perlu diamalkan secara konsisten agar keharmonian hidup bermasyarakat tetap {1}. Contohnya, jiran tetangga boleh bergotong-royong menjaga kebersihan persekitaran tempat tinggal. Usaha ini {2} sahaja dapat membersihkan kawasan persekitaran, malah aktiviti gotong-royong ini menjadi {3} penting untuk mengeratkan silaturahim antara penduduk setempat. Sekiranya nilai murni ini mula {4} dalam jiwa generasi muda, dikhuatiri semangat kekitaan akan hilang dalam masyarakat. Kita harus memastikan hubungan yang {5} sesama jiran sentiasa dikekalkan demi kesejahteraan bersama. Maka itu, lebih banyak usaha patut dijalankan untuk menanam semangat gotong-royong ini.",
+    "questions": [
+      {
+        "answer": "terpelihara",
+        "wordClass": "Kata kerja",
+        "explanation": "“Terpelihara” menunjukkan keharmonian terus dijaga"
+      },
+      {
+        "answer": "bukan",
+        "wordClass": "Kata tugas",
+        "explanation": "“Bukan sahaja … malah …” menghubungkan dua manfaat gotong-royong"
+      },
+      {
+        "answer": "wadah",
+        "wordClass": "Kata nama",
+        "explanation": "“Wadah” bermaksud saluran atau cara untuk mengeratkan silaturahim"
+      },
+      {
+        "answer": "pudar",
+        "wordClass": "Kata adjektif",
+        "explanation": "“Pudar” menggambarkan nilai murni yang semakin hilang daripada jiwa generasi muda"
+      },
+      {
+        "answer": "erat",
+        "wordClass": "Kata adjektif",
+        "explanation": "“Erat” menggambarkan hubungan yang rapat antara jiran"
+      }
+    ],
+    "source": "Bahan yang dibekalkan",
+    "illustration": "assets/a1-15.webp",
+    "words": [
+      "bukan",
+      "erat",
+      "padam",
+      "pudar",
+      "terpelihara",
+      "tersimpan",
+      "tidak",
+      "wadah"
+    ]
   }
 ];
