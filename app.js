@@ -184,7 +184,7 @@ function exercisePage(id, set, answers) {
           'Seret perkataan ke tempat kosong. Kamu juga boleh pilih perkataan, kemudian pilih tempat kosong.' :
           'Gantikan setiap perkataan bergaris dengan perkataan yang sesuai.'}</strong></p>
         ${isSelection ? `<ul class="wordbank" aria-label="Senarai perkataan">${set.words.map((word, index) =>
-          `<li><button type="button" class="word-tile" draggable="true" data-word="${index}" aria-pressed="false"><span aria-hidden="true">${String.fromCharCode(65 + index)}</span> ${word}</button></li>`).join('')}</ul><div class="a1-tools"><button type="button" id="clear-slot" disabled>Kosongkan Ruang</button><p id="a1-status" role="status"></p></div>` : ''}
+          `<li><button type="button" class="word-tile" data-word="${index}" aria-pressed="false"><span aria-hidden="true">${String.fromCharCode(65 + index)}</span> ${word}</button></li>`).join('')}</ul><div class="a1-tools"><button type="button" id="clear-slot" disabled>Kosongkan Ruang</button><p id="a1-status" role="status"></p></div>` : ''}
         <p class="passage">${passage}</p>
       </section>
       ${isSelection ? '' : `<section class="panel card"><h2>Jawapan Kamu</h2><ol class="answers">
@@ -204,7 +204,8 @@ function mountWordBank(form, set, answers, persist) {
   const status = form.querySelector('#a1-status');
   let selectedWord = '';
   let selectedSlot = null;
-  let dragging = '';
+  let pointer = null;
+  let suppressClick = false;
 
   function paint() {
     slots.forEach((slot, index) => {
@@ -235,6 +236,7 @@ function mountWordBank(form, set, answers, persist) {
   tiles.forEach((tile, index) => {
     const word = set.words[index];
     tile.addEventListener('click', () => {
+      if (suppressClick) return;
       if (selectedSlot !== null && !selectedWord) {
         place(word, selectedSlot);
         selectedSlot = null;
@@ -246,13 +248,36 @@ function mountWordBank(form, set, answers, persist) {
       paint();
       status.textContent = selectedWord ? `${word} dipilih. Pilih tempat kosong.` : '';
     });
-    tile.addEventListener('dragstart', event => {
-      dragging = word;
-      event.dataTransfer.setData('text/plain', word);
-      event.dataTransfer.effectAllowed = 'move';
+    tile.addEventListener('pointerdown', event => {
+      if (event.pointerType !== 'mouse' || event.button !== 0) return;
+      suppressClick = false;
+      pointer = { word, x: event.clientX, y: event.clientY, moved: false };
+      tile.setPointerCapture(event.pointerId);
     });
-    tile.addEventListener('dragend', () => {
-      dragging = '';
+    tile.addEventListener('pointermove', event => {
+      if (!pointer) return;
+      pointer.moved ||= Math.hypot(event.clientX - pointer.x, event.clientY - pointer.y) > 7;
+      if (!pointer.moved) return;
+      const target = document.elementFromPoint(event.clientX, event.clientY)?.closest('[data-slot]');
+      slots.forEach(slot => slot.classList.toggle('drop-target', slot === target));
+    });
+    tile.addEventListener('pointerup', event => {
+      if (!pointer) return;
+      if (pointer.moved) {
+        const target = document.elementFromPoint(event.clientX, event.clientY)?.closest('[data-slot]');
+        suppressClick = true;
+        if (target) {
+          place(pointer.word, Number(target.dataset.slot));
+          selectedSlot = null;
+          paint();
+        }
+        setTimeout(() => { suppressClick = false; }, 0);
+      }
+      pointer = null;
+      slots.forEach(slot => slot.classList.remove('drop-target'));
+    });
+    tile.addEventListener('pointercancel', () => {
+      pointer = null;
       slots.forEach(slot => slot.classList.remove('drop-target'));
     });
   });
@@ -268,20 +293,6 @@ function mountWordBank(form, set, answers, persist) {
       selectedSlot = selectedSlot === index ? null : index;
       paint();
       status.textContent = selectedSlot === null ? '' : `Ruang ${index + 1} dipilih. Pilih perkataan.`;
-    });
-    slot.addEventListener('dragover', event => {
-      if (!dragging) return;
-      event.preventDefault();
-      slot.classList.add('drop-target');
-    });
-    slot.addEventListener('dragleave', () => slot.classList.remove('drop-target'));
-    slot.addEventListener('drop', event => {
-      if (!dragging) return;
-      event.preventDefault();
-      place(dragging, index);
-      selectedSlot = null;
-      paint();
-      slot.classList.remove('drop-target');
     });
     slot.addEventListener('keydown', event => {
       if (!['Delete','Backspace'].includes(event.key) || !answers[index]) return;

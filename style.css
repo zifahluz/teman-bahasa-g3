@@ -157,3 +157,5 @@ details p { margin-top: .45rem; }
 .a1-tools button { font-size: .9rem; }
 .a1-tools button:disabled { opacity: .55; cursor: default; }
 .a1-tools p { margin: 0; font-size: .9rem; color: var(--muted); }
+.word-tile { user-select: none; }
+.word-tile:active { cursor: grabbing; }
