@@ -1422,5 +1422,62 @@ const a2Sets = [
         "explanation": "“Keraguan” bermaksud rasa kurang yakin. “Minat” bermaksud kecenderungan terhadap sesuatu, dalam hal ini muzik"
       }
     ]
+  },
+  {
+    "id": "a2-28",
+    "component": "A2",
+    "title": "Manfaat Berkebun",
+    "theme": "Kejiranan",
+    "passage": "Berkebun semakin mendapat perhatian kerana aktiviti ini membawa pelbagai manfaat kepada masyarakat. Ramai orang memanfaatkan {1} kosong di luar rumah atau di balkoni untuk menanam sayur-sayuran dan bunga. Selain mencantikkan persekitaran, berkebun dapat mengurangkan tekanan selepas penat bekerja atau belajar. Aktiviti ini {2} seseorang meluangkan lebih banyak masa di luar rumah sambil menikmati udara segar. Melalui aktiviti ini, seseorang dapat mempelajari cara menjaga tumbuhan dengan {3} serta meningkatkan kemahiran asas dalam bidang pertanian. Tambahan pula, pelbagai bengkel berkebun sering dianjurkan oleh {4} seperti persatuan penduduk untuk menggalakkan lebih ramai orang berkebun. Ada juga sekolah yang menyediakan kebun khas untuk pembelajaran serta {5} aktiviti gotong-royong. Melalui usaha tersebut, kesedaran tentang kepentingan menjaga alam sekitar dapat dipupuk.",
+    "source": "Bahan yang dibekalkan",
+    "illustration": "assets/a1-15.webp",
+    "questions": [
+      {
+        "original": "kolong",
+        "answer": "ruang",
+        "alternatives": [
+          "tempat",
+          "kawasan"
+        ],
+        "explanation": "“Kolong” merujuk ruang di bawah sesuatu binaan. “Ruang” sesuai untuk kawasan kosong di luar rumah atau di balkoni"
+      },
+      {
+        "original": "menyuruh",
+        "answer": "menggalakkan",
+        "alternatives": [
+          "mendorong"
+        ],
+        "explanation": "“Menggalakkan” menunjukkan aktiviti berkebun mendorong seseorang berada di luar rumah. “Menyuruh” membawa maksud memberikan arahan"
+      },
+      {
+        "original": "kasar",
+        "answer": "sempurna",
+        "alternatives": [
+          "baik",
+          "betul",
+          "cermat",
+          "teliti"
+        ],
+        "explanation": "“Sempurna” menerangkan penjagaan yang dilakukan dengan baik. “Kasar” kurang sesuai dengan cara tumbuhan harus dijaga"
+      },
+      {
+        "original": "pelanggan",
+        "answer": "pertubuhan",
+        "alternatives": [
+          "organisasi",
+          "badan"
+        ],
+        "explanation": "“Pertubuhan” sesuai kerana persatuan penduduk ialah badan yang boleh menganjurkan bengkel. “Pelanggan” merujuk orang yang mendapatkan barang atau perkhidmatan"
+      },
+      {
+        "original": "membubarkan",
+        "answer": "menganjurkan",
+        "alternatives": [
+          "mengadakan",
+          "mengendalikan"
+        ],
+        "explanation": "“Menganjurkan” bermaksud mengadakan aktiviti. “Membubarkan” bermaksud menghentikan atau memecahkan sesuatu kumpulan"
+      }
+    ]
   }
 ];

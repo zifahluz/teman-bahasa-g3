@@ -1240,5 +1240,51 @@ const a1Sets = [
       "untuk",
       "umum"
     ]
+  },
+  {
+    "id": "a1-28",
+    "component": "A1",
+    "title": "Keselamatan Golongan Muda di Media Sosial",
+    "theme": "Keselamatan siber",
+    "passage": "Pemerintah bersedia menyekat akses media sosial bagi pengguna di bawah usia 18 tahun sekiranya penyedia platform gagal melaksanakan langkah perlindungan yang diperlukan. Walaupun langkah ini {1} sesuatu yang ideal bagi Singapura, pemerintah tidak ragu-ragu untuk melaksanakannya. Penyedia platform juga perlu {2} tanggungjawab terhadap ciri reka bentuk yang memberi kesan kepada pengguna. Pemerintah telah mendapatkan cadangan daripada {3} untuk menyekat ciri seperti main balik video secara automatik. Keselamatan bukan sekadar soal perkara yang dilihat atau didengar pada platform ini, {4} juga soal cara pengguna dipujuk supaya terus berada di situ. Perlindungan ini membantu golongan muda membesar dan membina masyarakat yang lebih {5} pada masa hadapan. Keselamatan dalam talian memerlukan kerjasama semua pihak.",
+    "source": "Bahan yang dibekalkan",
+    "illustration": "assets/a1-07.webp",
+    "questions": [
+      {
+        "answer": "bukan",
+        "wordClass": "Kata tugas",
+        "explanation": "“Bukan” menafikan frasa nama “sesuatu yang ideal”"
+      },
+      {
+        "answer": "memikul",
+        "wordClass": "Kata kerja",
+        "explanation": "“Memikul tanggungjawab” bermaksud menanggung kewajipan terhadap kesan reka bentuk platform"
+      },
+      {
+        "answer": "pakar",
+        "wordClass": "Kata nama",
+        "explanation": "“Pakar” merujuk orang yang mempunyai pengetahuan khusus untuk memberikan cadangan"
+      },
+      {
+        "answer": "tetapi",
+        "wordClass": "Kata tugas",
+        "explanation": "“Tetapi” melengkapkan gandingan “bukan sekadar … tetapi juga …”"
+      },
+      {
+        "answer": "maju",
+        "wordClass": "Kata adjektif",
+        "explanation": "“Maju” menggambarkan masyarakat yang terus berkembang ke arah yang lebih baik"
+      }
+    ],
+    "words": [
+      "bukan",
+      "luas",
+      "maju",
+      "membawa",
+      "memikul",
+      "oleh",
+      "pakar",
+      "tetapi"
+    ]
   }
 ];
