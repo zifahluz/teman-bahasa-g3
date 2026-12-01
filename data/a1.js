@@ -1194,5 +1194,51 @@ const a1Sets = [
       "tidak",
       "wadah"
     ]
+  },
+  {
+    "id": "a1-27",
+    "component": "A1",
+    "title": "Kecekapan Tenaga di Singapura",
+    "theme": "Alam sekitar",
+    "passage": "Kecekapan tenaga terus menjadi pendorong utama bagi peralihan tenaga Singapura. Salah satu cara {1} untuk memperkukuh keselamatan tenaga dan daya saing kos ialah meningkatkan kecekapan tenaga. Sebagai negara kecil yang mempunyai {2} sumber tenaga alternatif, Singapura terpaksa mengimport hampir semua bekalan tenaganya. Peralatan cekap tenaga membantu isi rumah dan perniagaan mengurangkan penggunaan elektrik dan {3} penjimatan kos. Walaupun peralatan itu mungkin mempunyai kos pendahuluan yang lebih tinggi, peralatan tersebut biasanya menawarkan kos jangka hayat yang lebih {4} melalui penjimatan tenaga yang berterusan. Penggunaan peralatan cekap tenaga ialah langkah kritikal {5} menurunkan jejak karbon negara. Singapura telah meningkatkan usaha secara keseluruhan untuk mencapai jejak karbon yang diinginkan menjelang tahun 2030.",
+    "source": "Bahan yang dibekalkan",
+    "illustration": "assets/a1-20.webp",
+    "questions": [
+      {
+        "answer": "penting",
+        "wordClass": "Kata adjektif",
+        "explanation": "“Penting” menerangkan cara yang besar kesannya terhadap keselamatan tenaga"
+      },
+      {
+        "answer": "kekurangan",
+        "wordClass": "Kata nama",
+        "explanation": "“Kekurangan” bermaksud bekalan sumber alternatif tidak mencukupi"
+      },
+      {
+        "answer": "meraih",
+        "wordClass": "Kata kerja",
+        "explanation": "“Meraih” bermaksud memperoleh sesuatu hasil, iaitu penjimatan kos"
+      },
+      {
+        "answer": "rendah",
+        "wordClass": "Kata adjektif",
+        "explanation": "“Rendah” menerangkan kos jangka hayat yang lebih kecil"
+      },
+      {
+        "answer": "untuk",
+        "wordClass": "Kata tugas",
+        "explanation": "“Untuk” memperkenalkan tujuan penggunaan peralatan cekap tenaga"
+      }
+    ],
+    "words": [
+      "banyak",
+      "kekurangan",
+      "meraih",
+      "penting",
+      "rendah",
+      "sebagai",
+      "untuk",
+      "umum"
+    ]
   }
 ];

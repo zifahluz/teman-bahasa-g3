@@ -2,12 +2,12 @@ const components = {
   a1: {
     title: 'A1: Melengkapkan Teks',
     description: 'Pilih perkataan yang paling sesuai mengikut konteks.',
-    sets: [25, 7, 19, 9, 24, 10, 16, 3, 13, 23, 6, 4, 1, 14, 2, 0, 20, 21, 22, 15, 8, 17, 12, 11, 5, 18].map(index => a1Sets[index])
+    sets: [25, 26, 19, 9, 24, 10, 16, 3, 13, 23, 6, 4, 1, 14, 2, 0, 20, 21, 22, 15, 8, 17, 12, 11, 5, 18, 7].map(index => a1Sets[index])
   },
   a2: {
     title: 'A2: Menyunting Teks',
     description: 'Gantikan perkataan yang kurang tepat dengan perkataan yang sesuai mengikut konteks.',
-    sets: [25, 21, 5, 3, 11, 2, 23, 4, 18, 19, 16, 6, 8, 1, 9, 12, 17, 10, 7, 24, 15, 14, 22, 0, 13, 20].map(index => a2Sets[index])
+    sets: [25, 26, 5, 3, 11, 2, 23, 4, 18, 19, 16, 6, 8, 1, 9, 12, 17, 10, 7, 24, 15, 14, 22, 0, 13, 20, 21].map(index => a2Sets[index])
   }
 };
 const app = document.querySelector('main');

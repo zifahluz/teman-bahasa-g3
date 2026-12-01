@@ -1369,5 +1369,58 @@ const a2Sets = [
     ],
     "source": "Bahan yang dibekalkan",
     "illustration": "assets/a2-08.webp"
+  },
+  {
+    "id": "a2-27",
+    "component": "A2",
+    "title": "Seni Bermain Gitar",
+    "theme": "Budaya dan warisan",
+    "passage": "Gitar merupakan salah satu alat muzik yang sangat popular dalam kalangan masyarakat. Alat ini sering digunakan dalam pelbagai {1} seperti konsert, majlis keramaian dan aktiviti sekolah. Selain itu, gitar juga boleh dimainkan secara individu mahupun berkumpulan untuk {2} muzik yang harmoni. Bagi sesetengah individu, bermain gitar menjadi satu bentuk hiburan dan cara untuk melepaskan tekanan. Mereka boleh mempelajari teknik seperti petikan dan kord asas untuk meningkatkan {3} bermain gitar secara berperingkat. Tambahan pula, kelas muzik dan {4} bermain gitar sering dianjurkan untuk memberikan pendedahan kepada orang ramai, khususnya golongan muda. Melalui usaha ini, {5} terhadap muzik dapat dipupuk serta bakat baharu dapat diketengahkan. Pengalaman ini juga dapat menggalakkan peserta untuk terus berlatih.",
+    "source": "Bahan yang dibekalkan",
+    "illustration": "assets/a1-24.webp",
+    "questions": [
+      {
+        "original": "kejadian",
+        "answer": "persembahan",
+        "alternatives": [
+          "pertunjukan"
+        ],
+        "explanation": "“Kejadian” merujuk sesuatu yang berlaku. “Persembahan” merujuk acara yang menampilkan permainan muzik kepada penonton"
+      },
+      {
+        "original": "menyimpan",
+        "answer": "menghasilkan",
+        "alternatives": [
+          "mencipta"
+        ],
+        "explanation": "“Menyimpan” bermaksud meletakkan sesuatu untuk digunakan kemudian. Pemain gitar “menghasilkan” muzik ketika bermain"
+      },
+      {
+        "original": "peralatan",
+        "answer": "kemahiran",
+        "alternatives": [
+          "kecekapan",
+          "kebolehan"
+        ],
+        "explanation": "“Peralatan” merujuk alat yang digunakan. Latihan petikan dan kord meningkatkan “kemahiran” bermain gitar"
+      },
+      {
+        "original": "pertikaian",
+        "answer": "bengkel",
+        "alternatives": [
+          "kursus",
+          "latihan"
+        ],
+        "explanation": "“Pertikaian” ialah perselisihan. “Bengkel” atau “kursus” memberikan pendedahan dan latihan kepada peserta"
+      },
+      {
+        "original": "keraguan",
+        "answer": "minat",
+        "alternatives": [
+          "kecenderungan"
+        ],
+        "explanation": "“Keraguan” bermaksud rasa kurang yakin. “Minat” bermaksud kecenderungan terhadap sesuatu, dalam hal ini muzik"
+      }
+    ]
   }
 ];
