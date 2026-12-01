@@ -80,8 +80,8 @@ function componentPage(id, component) {
   const book = '<path d="M3 5h6a3 3 0 0 1 3 3v12a4 4 0 0 0-4-3H3zM21 5h-6a3 3 0 0 0-3 3v12a4 4 0 0 1 4-3h5z"/>';
   const pencil = '<path d="m14 6 4 4M4 20l4-.8L20 7l-4-4L4 15zM12 20h8"/>';
   const paths = [
-    ['Nota Bahasa', 'Pelajari teknik menjawab soalan dengan berkesan.', 'nota', 'Baca Nota', book],
-    ['Mulakan Latihan', 'Uji kefahaman kamu melalui latihan interaktif.', 'latihan', 'Senarai Soalan', pencil]
+    ['Mulakan Latihan', 'Uji kefahaman kamu melalui latihan interaktif.', 'latihan', 'Senarai Soalan', pencil],
+    ['Nota Bahasa', 'Pelajari teknik menjawab soalan dengan berkesan.', 'nota', 'Baca Nota', book]
   ];
   return heading(path('utama'), 'Laman Utama', component.title, component.description) +
     `<div class="grid">${paths.map(([title, description, route, label, icon]) =>
@@ -169,8 +169,8 @@ function exercisePage(id, set, answers) {
     const index = Number(token) - 1;
     const number = first + index;
     return isSelection ?
-      `<button type="button" class="slot" data-slot="${index}" aria-label="Soalan ${number}, kosong">${number}. ______</button>` :
-      `<mark><a href="#q${index}" data-focus="q${index}">${number}. <u>${set.questions[index].original}</u></a></mark>`;
+      `<button type="button" class="slot" data-slot="${index}" aria-label="Soalan ${number}, kosong">${number}.&nbsp;______</button>` :
+      `<mark><a href="#q${index}" data-focus="q${index}">${number}.&nbsp;<u>${set.questions[index].original}</u></a></mark>`;
   });
   return `<div class="detail">
     ${heading(path(id, 'latihan'), 'Senarai Soalan', `Latihan ${numberOf(set)} · ${escape(set.title)}`, '10 markah')}
@@ -207,7 +207,7 @@ function mountWordBank(form, set, answers, persist) {
   function paint() {
     slots.forEach((slot, index) => {
       const word = answers[index];
-      slot.textContent = `${index + 1}. ${word || '______'}`;
+      slot.textContent = `${index + 1}.\u00a0${word || '______'}`;
       slot.setAttribute('aria-label', `Soalan ${index + 1}, ${word || 'kosong'}`);
       slot.setAttribute('aria-pressed', String(selectedSlot === index));
     });

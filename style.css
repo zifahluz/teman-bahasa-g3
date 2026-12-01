@@ -63,7 +63,7 @@ label select { display: block; margin-top: .3em; font-weight: 400; }
 .state.done { background: #d3efde; border-color: #318564; }
 .passage { font-size: 1.1rem; line-height: 2.05; text-align: justify; }
 .passage select { width: auto; max-width: 100%; margin: .14rem .12rem; font-size: 1rem; min-width: 126px; }
-.passage mark { background: var(--soft); color: var(--ink); border-radius: 4px; padding: .08em .24em; white-space: normal; }
+.passage mark { background: var(--soft); color: var(--ink); border-radius: 4px; padding: .08em .24em; white-space: nowrap; }
 .passage mark a { font-weight: 700; }
 .wordbank { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; padding: 0; margin: 0 0 1rem; }
 .wordbank li { background: var(--soft); padding: .2rem .6rem; border-radius: 6px; }
@@ -147,6 +147,7 @@ details p { margin-top: .45rem; }
 }
 .passage .slot {
   display: inline-block;
+  white-space: nowrap;
   padding: .2em .55em;
   margin: .15em .13em;
   font-size: 1rem;

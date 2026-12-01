@@ -22,14 +22,13 @@ const revisionNotes = {
     steps: [
       ['Baca keseluruhan teks.', 'Kenal pasti perkara yang dibincangkan.'],
       ['Kenal pasti maksud ayat.', 'Gunakan petunjuk di sekeliling perkataan bergaris.'],
-      ['Periksa perkataan asal.', 'Tanya diri sama ada maksud, imbuhan atau padanannya sesuai.'],
+      ['Periksa perkataan asal.', 'Tanya diri sama ada maksud atau padanannya sesuai.'],
       ['Cari perkataan pengganti.', 'Pilih perkataan yang menyampaikan maksud ayat dengan tepat.'],
       ['Semak maksud dan struktur ayat.', 'Masukkan jawapan ke dalam ayat dan baca semula.']
     ],
     examples: [
       ['Maksud yang hampir sama', 'Kami melihat persembahan itu di dewan. → Kami menonton persembahan itu di dewan.', 'Kedua-duanya berkaitan penggunaan mata. “Menonton” lebih khusus untuk melihat persembahan sebagai penonton.'],
       ['Konteks ayat', 'Perbincangan itu masin kerana semua orang bercakap serentak. → Perbincangan itu riuh kerana semua orang bercakap serentak.', '“Masin” menerangkan rasa. “Riuh” menerangkan suasana yang bising.'],
-      ['Imbuhan', 'Buku menyusun dengan kemas oleh petugas. → Buku disusun dengan kemas oleh petugas.', 'Jika ayat bermula dengan “Buku” dan diikuti “oleh petugas”, gunakan kata kerja pasif “disusun”. Dalam latihan, baca seluruh ayat sebelum memilih imbuhan.'],
       ['Padanan perkataan', 'Murid menyusun maaf kepada rakannya. → Murid memohon maaf kepada rakannya.', '“Memohon maaf” ialah padanan lazim apabila seseorang ingin meminta dimaafkan.']
     ]
   }
