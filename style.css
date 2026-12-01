@@ -92,3 +92,68 @@ details p { margin-top: .45rem; }
   .home-link { display: none; }
   .answers, .types { grid-template-columns: 1fr; }
 }
+
+.component-card img {
+  aspect-ratio: 2.35;
+  max-height: 226px;
+  object-position: center 51%;
+}
+.notes .page-heading {
+  border-radius: 17px;
+  padding: clamp(17px, 3vw, 26px);
+  background: var(--soft);
+}
+.notes .steps {
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+  counter-reset: revision;
+}
+.notes .steps li {
+  counter-increment: revision;
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  column-gap: .75rem;
+  align-items: start;
+  padding: .55rem .75rem;
+  border-radius: 10px;
+  background: var(--soft);
+}
+.notes .steps li::before {
+  content: counter(revision);
+  grid-row: span 2;
+  background: var(--accent);
+  color: white;
+  border-radius: 50%;
+  text-align: center;
+  font-weight: 750;
+  line-height: 2rem;
+}
+.notes .steps li span { grid-column: 2; }
+.notes .types div { border-left: 3px solid var(--accent); }
+.notes .examples details[open] {
+  background: var(--soft);
+  border-radius: 9px;
+  padding-inline: .75rem;
+}
+.wordbank li { padding: 0; background: transparent; }
+.word-tile { cursor: grab; background: var(--soft); }
+.word-tile span { font-size: .78rem; margin-right: .4rem; }
+.word-tile.used { border-style: dashed; background: white; }
+.word-tile[aria-pressed="true"], .slot[aria-pressed="true"], .slot.drop-target {
+  background: var(--accent);
+  color: white;
+}
+.passage .slot {
+  display: inline-block;
+  padding: .2em .55em;
+  margin: .15em .13em;
+  font-size: 1rem;
+  border-style: dashed;
+  vertical-align: baseline;
+}
+.a1-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .7rem; }
+.a1-tools button { font-size: .9rem; }
+.a1-tools button:disabled { opacity: .55; cursor: default; }
+.a1-tools p { margin: 0; font-size: .9rem; color: var(--muted); }

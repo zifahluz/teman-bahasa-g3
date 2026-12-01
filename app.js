@@ -1,11 +1,11 @@
 const components = {
   a1: {
-    title: 'Melengkapkan Teks',
+    title: 'A1: Melengkapkan Teks',
     description: 'Pilih perkataan yang paling sesuai mengikut konteks.',
     sets: a1Sets
   },
   a2: {
-    title: 'Menggantikan Perkataan',
+    title: 'A2: Menyunting Teks',
     description: 'Gantikan perkataan yang kurang tepat dengan perkataan yang sesuai mengikut konteks.',
     sets: a2Sets
   }
@@ -93,11 +93,11 @@ function componentPage(id, component) {
 
 function notesPage(id, component) {
   const notes = revisionNotes[id];
-  return `<div class="detail">
+  return `<div class="detail notes">
     ${heading(path(id), component.title, 'Nota Bahasa', component.title)}
-    <section class="panel card">
+    <section class="panel card notes-steps">
       <h2>Langkah menjawab</h2>
-      <ol class="steps">${notes.steps.map(([step, hint]) => `<li><strong>${step}</strong> ${hint}</li>`).join('')}</ol>
+      <ol class="steps">${notes.steps.map(([step, hint]) => `<li><strong>${step}</strong><span>${hint}</span></li>`).join('')}</ol>
     </section>
     ${notes.types ? `<section class="panel card"><h2>Golongan kata</h2>
       <dl class="types">${notes.types.map(([label, description]) => `<div><dt>${label}</dt><dd>${description}</dd></div>`).join('')}</dl>
@@ -169,13 +169,11 @@ function mountBank(id, component) {
 function exercisePage(id, set, answers) {
   const isSelection = id === 'a1';
   const first = isSelection ? 1 : 6;
-  const wordOptions = isSelection ? set.words.map((word, index) =>
-    `<option value="${word}">${String.fromCharCode(65 + index)} · ${word}</option>`).join('') : '';
   const passage = set.passage.replace(/\{(\d)\}/g, (_, token) => {
     const index = Number(token) - 1;
     const number = first + index;
     return isSelection ?
-      `<select name="q${index}" aria-label="Soalan ${number}"><option value="">${number}. Pilih</option>${wordOptions}</select>` :
+      `<button type="button" class="slot" data-slot="${index}" aria-label="Soalan ${number}, kosong">${number}. ______</button>` :
       `<mark><a href="#q${index}" data-focus="q${index}">${number}. <u>${set.questions[index].original}</u></a></mark>`;
   });
   return `<div class="detail">
@@ -183,10 +181,10 @@ function exercisePage(id, set, answers) {
     <form id="exercise" autocomplete="off">
       <section class="panel card" aria-label="Petikan">
         <p><strong>${isSelection ?
-          'Pilih sepatah perkataan daripada senarai bagi setiap tempat kosong.' :
+          'Seret perkataan ke tempat kosong. Kamu juga boleh pilih perkataan, kemudian pilih tempat kosong.' :
           'Gantikan setiap perkataan bergaris dengan perkataan yang sesuai.'}</strong></p>
         ${isSelection ? `<ul class="wordbank" aria-label="Senarai perkataan">${set.words.map((word, index) =>
-          `<li><strong>${String.fromCharCode(65 + index)}</strong> ${word}</li>`).join('')}</ul>` : ''}
+          `<li><button type="button" class="word-tile" draggable="true" data-word="${index}" aria-pressed="false"><span aria-hidden="true">${String.fromCharCode(65 + index)}</span> ${word}</button></li>`).join('')}</ul><div class="a1-tools"><button type="button" id="clear-slot" disabled>Kosongkan Ruang</button><p id="a1-status" role="status"></p></div>` : ''}
         <p class="passage">${passage}</p>
       </section>
       ${isSelection ? '' : `<section class="panel card"><h2>Jawapan Kamu</h2><ol class="answers">
@@ -199,19 +197,128 @@ function exercisePage(id, set, answers) {
   </div>`;
 }
 
+function mountWordBank(form, set, answers, persist) {
+  const slots = [...form.querySelectorAll('[data-slot]')];
+  const tiles = [...form.querySelectorAll('[data-word]')];
+  const clear = form.querySelector('#clear-slot');
+  const status = form.querySelector('#a1-status');
+  let selectedWord = '';
+  let selectedSlot = null;
+  let dragging = '';
+
+  function paint() {
+    slots.forEach((slot, index) => {
+      const word = answers[index];
+      slot.textContent = `${index + 1}. ${word || '______'}`;
+      slot.setAttribute('aria-label', `Soalan ${index + 1}, ${word || 'kosong'}`);
+      slot.setAttribute('aria-pressed', String(selectedSlot === index));
+    });
+    tiles.forEach((tile, index) => {
+      tile.setAttribute('aria-pressed', String(selectedWord === set.words[index]));
+      tile.classList.toggle('used', answers.includes(set.words[index]));
+    });
+    clear.disabled = selectedSlot === null || !answers[selectedSlot];
+  }
+
+  function place(word, index) {
+    const previous = answers.indexOf(word);
+    if (previous >= 0 && previous !== index) answers[previous] = '';
+    answers[index] = word;
+    selectedWord = '';
+    selectedSlot = index;
+    paint();
+    persist(answers.slice());
+    status.textContent = `${word} di ruang ${index + 1}.`;
+    slots[index].focus({ preventScroll: true });
+  }
+
+  tiles.forEach((tile, index) => {
+    const word = set.words[index];
+    tile.addEventListener('click', () => {
+      if (selectedSlot !== null && !selectedWord) {
+        place(word, selectedSlot);
+        selectedSlot = null;
+        paint();
+        return;
+      }
+      selectedWord = selectedWord === word ? '' : word;
+      selectedSlot = null;
+      paint();
+      status.textContent = selectedWord ? `${word} dipilih. Pilih tempat kosong.` : '';
+    });
+    tile.addEventListener('dragstart', event => {
+      dragging = word;
+      event.dataTransfer.setData('text/plain', word);
+      event.dataTransfer.effectAllowed = 'move';
+    });
+    tile.addEventListener('dragend', () => {
+      dragging = '';
+      slots.forEach(slot => slot.classList.remove('drop-target'));
+    });
+  });
+
+  slots.forEach((slot, index) => {
+    slot.addEventListener('click', () => {
+      if (selectedWord) {
+        place(selectedWord, index);
+        selectedSlot = null;
+        paint();
+        return;
+      }
+      selectedSlot = selectedSlot === index ? null : index;
+      paint();
+      status.textContent = selectedSlot === null ? '' : `Ruang ${index + 1} dipilih. Pilih perkataan.`;
+    });
+    slot.addEventListener('dragover', event => {
+      if (!dragging) return;
+      event.preventDefault();
+      slot.classList.add('drop-target');
+    });
+    slot.addEventListener('dragleave', () => slot.classList.remove('drop-target'));
+    slot.addEventListener('drop', event => {
+      if (!dragging) return;
+      event.preventDefault();
+      place(dragging, index);
+      selectedSlot = null;
+      paint();
+      slot.classList.remove('drop-target');
+    });
+    slot.addEventListener('keydown', event => {
+      if (!['Delete','Backspace'].includes(event.key) || !answers[index]) return;
+      event.preventDefault();
+      selectedSlot = index;
+      remove();
+    });
+  });
+
+  function remove() {
+    answers[selectedSlot] = '';
+    status.textContent = `Ruang ${selectedSlot + 1} dikosongkan.`;
+    slots[selectedSlot].focus({ preventScroll: true });
+    selectedSlot = null;
+    paint();
+    persist(answers.slice());
+  }
+
+  clear.addEventListener('click', remove);
+  paint();
+}
+
 function mountExercise(id, set, answers) {
   const form = document.querySelector('#exercise');
-  answers.forEach((answer, index) => { form.elements[`q${index}`].value = answer; });
+  const draft = id === 'a1' ? answers.map(answer => set.words.includes(answer) ? answer : '') : answers.slice();
   form.querySelectorAll('[data-focus]').forEach(link => link.addEventListener('click', event => {
     event.preventDefault();
     document.getElementById(link.dataset.focus).focus();
   }));
-  const read = () => set.questions.map((_, index) => form.elements[`q${index}`].value);
-  form.addEventListener('input', () => {
+  const read = () => id === 'a1' ? draft.slice() : set.questions.map((_, index) => form.elements[`q${index}`].value);
+  function persist(values) {
     const record = progress[set.id] ?? {};
-    progress[set.id] = { ...record, draft: read() };
+    progress[set.id] = { ...record, draft: values };
     save();
-  });
+  }
+  if (id === 'a1') mountWordBank(form, set, draft, persist);
+  else form.addEventListener('input', () => persist(read()));
   form.addEventListener('submit', event => {
     event.preventDefault();
     const submitted = read();
@@ -251,7 +358,7 @@ function feedbackPage(id, set, record) {
         <li><strong>${correct ? 'Betul · 2 markah' : !given ? 'Belum dijawab · 0 markah' :
           isSelection ? 'Kurang tepat · 0 markah' : 'Perlu semakan guru · 0 markah automatik'}</strong>
           <div>Jawapan kamu: ${given ? escape(response.trim()) : '—'}</div>
-          <div>Jawapan cadangan: <strong>${question.answer}</strong></div>
+          <div>Jawapan cadangan: <strong>${question.answer}</strong>${question.wordClass ? ` · ${question.wordClass}` : ''}</div>
           ${question.alternatives?.length ? `<div>Turut diterima: ${question.alternatives.join(', ')}</div>` : ''}
           <div>${question.explanation}.</div></li>`).join('')}</ol>
     </section>
