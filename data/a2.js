@@ -435,7 +435,9 @@ const a2Sets = [
       {
         "original": "beragam",
         "answer": "majmuk",
-        "alternatives": [],
+        "alternatives": [
+          "berbilang kaum"
+        ],
         "explanation": "Majmuk menggambarkan masyarakat yang terdiri daripada pelbagai kaum",
         "wordClass": "Kata adjektif"
       },
@@ -1043,6 +1045,220 @@ const a2Sets = [
         ],
         "explanation": "Meneguhkan merujuk menguatkan sesuatu; meningkatkan kecelikan bermaksud menambah tahap kemahiran",
         "wordClass": "Kata kerja"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-21",
+    "component": "A2",
+    "title": "Mercu Tanda Esplanade",
+    "theme": "Latihan G3",
+    "passage": "Esplanade yang terletak di kawasan Marina Bay siap dibina pada tahun 2002. Bangunan ini merupakan salah satu mercu tanda yang {1} dalam kalangan pelancong kerana reka bentuk bumbungnya yang {2} buah durian. Di sini, pelbagai persembahan seni seperti teater, muzik dan tarian sering diadakan. Selain menjadi tarikan pelancong, Esplanade juga memberikan {3} kepada bakat tempatan untuk mempamerkan hasil seni mereka. Pengunjung dapat {4} suasana sambil melihat pemandangan Marina Bay. Oleh sebab itu, masyarakat harus memelihara mercu tanda ini agar terus menjadi {5} kebanggaan negara. Dengan ini, Singapura dapat menarik lebih ramai pengunjung dari seluruh dunia.",
+    "questions": [
+      {
+        "original": "terkemuka",
+        "answer": "terkenal",
+        "wordClass": "Kata adjektif",
+        "alternatives": [
+          "masyhur"
+        ],
+        "explanation": "Terkemuka menekankan kedudukan unggul, manakala terkenal merujuk tempat yang dikenali ramai"
+      },
+      {
+        "original": "menghampiri",
+        "answer": "menyerupai",
+        "wordClass": "Kata kerja",
+        "alternatives": [],
+        "explanation": "Menyerupai bermaksud mempunyai bentuk yang serupa; menghampiri bermaksud mendekati"
+      },
+      {
+        "original": "untung",
+        "answer": "peluang",
+        "wordClass": "Kata nama",
+        "alternatives": [
+          "kesempatan"
+        ],
+        "explanation": "Peluang ialah kesempatan untuk mempamerkan bakat"
+      },
+      {
+        "original": "menggemari",
+        "answer": "menikmati",
+        "wordClass": "Kata kerja",
+        "alternatives": [
+          "menghayati"
+        ],
+        "explanation": "Menikmati suasana bermaksud memperoleh keseronokan daripadanya"
+      },
+      {
+        "original": "isyarat",
+        "answer": "lambang",
+        "wordClass": "Kata nama",
+        "alternatives": [
+          "simbol"
+        ],
+        "explanation": "Lambang melambangkan identiti dan kebanggaan"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-22",
+    "component": "A2",
+    "title": "Kucing dalam Peribahasa Melayu",
+    "theme": "Latihan G3",
+    "passage": "Kucing amat digemari ramai dan berkait rapat dengan kehidupan masyarakat Melayu sehingga mendapat tempat dalam pelbagai peribahasa. {1} antara kucing dengan budaya Melayu diteroka melalui sebuah pameran. Menerusi gandingan lukisan dan peribahasa bertemakan kucing, para {2} berpeluang mengenali peranan haiwan itu dalam sastera Melayu secara lebih {3}. Peribahasa yang dipilih menunjukkan cara ciri kucing digunakan sebagai metafora untuk {4} laku manusia dan menyampaikan nasihat serta pengajaran dari satu generasi kepada generasi seterusnya. Inisiatif ini {5} orang ramai untuk datang bukan sahaja untuk beriadah tetapi juga untuk mempelajari peribahasa tentang kucing yang mungkin jarang kedengaran.",
+    "questions": [
+      {
+        "original": "ikatan",
+        "answer": "hubungan",
+        "wordClass": "Kata nama",
+        "alternatives": [
+          "perkaitan"
+        ],
+        "explanation": "Hubungan ialah perkaitan antara dua perkara"
+      },
+      {
+        "original": "penonton",
+        "answer": "pengunjung",
+        "wordClass": "Kata nama",
+        "alternatives": [
+          "pelawat"
+        ],
+        "explanation": "Pengunjung ialah orang yang datang untuk melihat pameran; penonton khusus kepada tontonan"
+      },
+      {
+        "original": "rapat",
+        "answer": "mendalam",
+        "wordClass": "Kata adjektif",
+        "alternatives": [
+          "teliti"
+        ],
+        "explanation": "Mendalam menggambarkan pemahaman yang menyeluruh"
+      },
+      {
+        "original": "sikap",
+        "answer": "tingkah",
+        "wordClass": "Kata nama",
+        "alternatives": [],
+        "explanation": "Tingkah laku ialah perbuatan dan kelakuan seseorang"
+      },
+      {
+        "original": "menggesa",
+        "answer": "mengajak",
+        "wordClass": "Kata kerja",
+        "alternatives": [
+          "mengundang"
+        ],
+        "explanation": "Menggesa membawa maksud mendesak, manakala mengajak ialah mempelawa seseorang untuk datang"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-23",
+    "component": "A2",
+    "title": "Latihan Sukan Moden",
+    "theme": "Latihan G3",
+    "passage": "Dalam arena sukan moden, kecergasan fizikal merupakan antara kunci kejayaan. Atlet {1} latihan yang konsisten untuk mencapai {2} prestasi yang optimum. Dahulu, kaedah latihan lebih ringkas, tetapi kini, dengan {3} dalam bidang sains sukan yang semakin berkembang, latihan menjadi lebih sistematik. Jurulatih menggunakan pelbagai teknik untuk {4} kekuatan, kelajuan dan daya tahan atlet. Sebagai contoh, pasukan bola sepak mengamalkan program latihan yang lebih {5} dengan mengambil kira pemakanan, pemulihan dan analisis prestasi setiap atlet. Program itu disesuaikan dengan keperluan atlet supaya kemajuan dapat dinilai. Jelaslah bahawa bakat semula jadi serta persediaan yang rapi penting dalam sukan moden.",
+    "questions": [
+      {
+        "original": "memestikan",
+        "answer": "memerlukan",
+        "wordClass": "Kata kerja",
+        "alternatives": [],
+        "explanation": "Memerlukan menunjukkan sesuatu yang diperlukan atlet; memestikan bermaksud mewajibkan"
+      },
+      {
+        "original": "jumlah",
+        "answer": "tahap",
+        "wordClass": "Kata nama",
+        "alternatives": [
+          "aras"
+        ],
+        "explanation": "Tahap merujuk tingkat prestasi, bukan bilangan"
+      },
+      {
+        "original": "pelajaran",
+        "answer": "pengetahuan",
+        "wordClass": "Kata nama",
+        "alternatives": [
+          "ilmu",
+          "kajian"
+        ],
+        "explanation": "Pengetahuan sains sukan ialah ilmu yang digunakan dalam latihan"
+      },
+      {
+        "original": "meninggikan",
+        "answer": "meningkatkan",
+        "wordClass": "Kata kerja",
+        "alternatives": [
+          "mempertingkat"
+        ],
+        "explanation": "Meningkatkan bermaksud memperbaik tahap keupayaan, bukan ketinggian fizikal"
+      },
+      {
+        "original": "umum",
+        "answer": "terperinci",
+        "wordClass": "Kata adjektif",
+        "alternatives": [
+          "menyeluruh"
+        ],
+        "explanation": "Terperinci bermaksud memperhatikan aspek khusus latihan atlet"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-24",
+    "component": "A2",
+    "title": "Kebun Masyarakat",
+    "theme": "Latihan G3",
+    "passage": "Bilangan kebun masyarakat di Singapura semakin bertambah sejak beberapa tahun kebelakangan ini. Ramai penduduk mula menanam sayur-sayuran dan tumbuhan herba di kawasan kejiranan mereka. Masyarakat semakin menggemari aktiviti berkebun kerana {1} manfaatnya kepada alam sekitar. Pelbagai kursus telah {2} oleh agensi berkaitan bagi membantu penduduk mempelajari teknik penanaman yang betul. Usaha ini menunjukkan perkembangan yang {3} apabila semakin ramai sukarelawan menyertai projek berkebun. Kerjasama erat antara penduduk menjadi pemangkin kepada {4} projek-projek tersebut. Oleh itu, {5} penganjur amat gembira melihat sambutan daripada masyarakat. Usaha ini akan digiatkan lagi pada masa hadapan agar lebih ramai penduduk dapat menyertainya.",
+    "questions": [
+      {
+        "original": "menepati",
+        "answer": "menyedari",
+        "wordClass": "Kata kerja",
+        "alternatives": [
+          "memahami"
+        ],
+        "explanation": "Menyedari bermaksud mengetahui dan menginsafi manfaat, bukan menepati sesuatu syarat"
+      },
+      {
+        "original": "dirancangkan",
+        "answer": "dianjurkan",
+        "wordClass": "Kata kerja",
+        "alternatives": [
+          "diadakan",
+          "dilaksanakan"
+        ],
+        "explanation": "Dianjurkan menunjukkan kursus telah dilaksanakan, bukan hanya dirancang"
+      },
+      {
+        "original": "menyenangkan",
+        "answer": "memberangsangkan",
+        "wordClass": "Kata adjektif",
+        "alternatives": [
+          "menggalakkan"
+        ],
+        "explanation": "Memberangsangkan merujuk perkembangan yang positif dan menggalakkan"
+      },
+      {
+        "original": "kenaikan",
+        "answer": "kejayaan",
+        "wordClass": "Kata nama",
+        "alternatives": [
+          "kemajuan"
+        ],
+        "explanation": "Kejayaan ialah pencapaian matlamat projek"
+      },
+      {
+        "original": "orang",
+        "answer": "pihak",
+        "wordClass": "Kata nama",
+        "alternatives": [],
+        "explanation": "Pihak penganjur merujuk individu atau organisasi yang menganjurkan program"
       }
     ],
     "source": "Petikan diadaptasi dan disemak"

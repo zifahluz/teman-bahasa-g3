@@ -810,5 +810,165 @@ const a1Sets = [
       }
     ],
     "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a1-vetted-21",
+    "component": "A1",
+    "title": "Keselamatan Menggunakan Troli",
+    "theme": "Latihan G3",
+    "passage": "Troli pasar raya memudahkan pelanggan membawa barangan yang dibeli. Namun begitu, setiap pengguna perlu menggunakannya dengan cara yang betul {1} keselamatan semua. Semasa membeli-belah, kita tidak seharusnya berlari {2} menolak troli kerana tindakan itu boleh menyebabkan {3}. Sebelum menggunakan troli, pengguna harus memastikan rodanya berfungsi dengan baik dan boleh bergerak dengan {4} tanpa tersekat. Selain itu, pengguna harus peka terhadap keadaan sekeliling apabila menolak troli. Pengguna harus menggunakan lorong yang disediakan tanpa {5} laluan orang ramai. Dengan amalan tersebut, pengalaman membeli-belah di pasar raya dapat menjadi lebih menyenangkan bagi semua pengguna, termasuk warga emas dan kanak-kanak.",
+    "words": [
+      "demi",
+      "kecemasan",
+      "kemalangan",
+      "laju",
+      "lancar",
+      "membendung",
+      "menghalang",
+      "sambil"
+    ],
+    "questions": [
+      {
+        "answer": "demi",
+        "explanation": "Demi menunjukkan tujuan menjaga keselamatan"
+      },
+      {
+        "answer": "sambil",
+        "explanation": "Sambil menghubungkan dua tindakan serentak"
+      },
+      {
+        "answer": "kemalangan",
+        "explanation": "Kemalangan ialah kejadian yang boleh menyebabkan kecederaan"
+      },
+      {
+        "answer": "lancar",
+        "explanation": "Lancar menggambarkan gerakan roda tanpa gangguan"
+      },
+      {
+        "answer": "menghalang",
+        "explanation": "Menghalang bermaksud menyekat laluan orang lain"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a1-vetted-22",
+    "component": "A1",
+    "title": "Troli Pintar di Pasar Raya",
+    "theme": "Latihan G3",
+    "passage": "Selepas satu percubaan yang berjaya, penggunaan troli pintar di pasar raya diperluas. {1} pasar raya yang terpilih biasanya bersaiz lebih besar. Pelanggan lazimnya memerlukan troli untuk {2} membawa barangan dari satu lorong ke lorong lain. Pelanggan hanya perlu menggunakan pengimbas kod bar pada pemegang troli sebelum memasukkan barangan ke dalam troli. {3}, troli itu dilengkapi penderia berat bagi barangan yang perlu {4}. Pembayaran dilakukan dengan menekan skrin sentuh. Penderia pada troli pintar juga boleh mengesan barangan yang ditawarkan semasa jualan {5} dan memaparkan promosi tersebut pada skrin. Panduan arah pada skrin membantu pelanggan mencari barangan dengan lebih mudah.",
+    "words": [
+      "bahkan",
+      "bergerak",
+      "berlepas",
+      "cawangan",
+      "dijumlah",
+      "ditimbang",
+      "murah",
+      "rendah"
+    ],
+    "questions": [
+      {
+        "answer": "cawangan",
+        "explanation": "Cawangan merujuk premis perniagaan di lokasi tertentu"
+      },
+      {
+        "answer": "bergerak",
+        "explanation": "Bergerak menunjukkan pergerakan pelanggan antara lorong"
+      },
+      {
+        "answer": "bahkan",
+        "explanation": "Bahkan menambahkan ciri yang lebih istimewa"
+      },
+      {
+        "answer": "ditimbang",
+        "explanation": "Ditimbang bermaksud berat barangan ditentukan menggunakan alat"
+      },
+      {
+        "answer": "murah",
+        "explanation": "Jualan murah ialah jualan dengan harga yang dikurangkan"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a1-vetted-23",
+    "component": "A1",
+    "title": "Keunikan Hidangan Pho",
+    "theme": "Latihan G3",
+    "passage": "Pho ialah hidangan mi terkenal dari Vietnam yang menarik kerana kesegaran bahan-bahannya. Supnya yang kaya rasa dihasilkan daripada {1} tulang dan rempah-ratus. Bunga lawang dan kayu manis memberikan {2} yang harum dan khas kepada hidangan ini. Sup tersebut dihidangkan bersama hirisan daging lembu atau ayam yang {3}, mi beras halus serta pelbagai jenis herba segar seperti daun pudina, ketumbar dan selasih. Pho bukan sekadar makanan, tetapi sudah menjadi sebahagian {4} identiti budaya Vietnam. Cara memakannya juga unik kerana setiap orang boleh {5} bahan perasa mengikut selera masing-masing, seperti jus limau nipis atau cili padi. Keunikan ini menjadikan pho hidangan yang digemari ramai.",
+    "words": [
+      "dari",
+      "lembik",
+      "hanyir",
+      "aroma",
+      "rebusan",
+      "daripada",
+      "lembut",
+      "menambah"
+    ],
+    "questions": [
+      {
+        "answer": "rebusan",
+        "explanation": "Rebusan ialah cecair yang terhasil selepas bahan direbus"
+      },
+      {
+        "answer": "aroma",
+        "explanation": "Aroma khusus untuk bau yang menyenangkan"
+      },
+      {
+        "answer": "lembut",
+        "explanation": "Lembut menggambarkan daging yang mudah dikunyah"
+      },
+      {
+        "answer": "daripada",
+        "explanation": "Daripada menunjukkan sebahagian daripada keseluruhan"
+      },
+      {
+        "answer": "menambah",
+        "explanation": "Menambah bermaksud memasukkan bahan perasa tambahan"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a1-vetted-24",
+    "component": "A1",
+    "title": "Perpustakaan Digital",
+    "theme": "Latihan G3",
+    "passage": "Perpustakaan Negara Singapura memperkenalkan pelbagai perkhidmatan digital bagi menarik lebih ramai golongan muda untuk membaca. Usaha ini merupakan langkah {1} dalam memastikan budaya membaca terus dipupuk walaupun masyarakat semakin bergantung pada teknologi. Melalui aplikasi perpustakaan digital, pengguna boleh {2} ribuan buku elektronik, majalah dan bahan rujukan tanpa perlu mengunjungi perpustakaan secara fizikal. Kemudahan ini mendapat {3} yang amat menggalakkan daripada orang ramai. Selain itu, pihak perpustakaan turut {4} pelbagai program seperti sesi bersama penulis, pertandingan ulasan buku dan bengkel penulisan kreatif dalam talian. Program ini berjaya {5} minat membaca dalam kalangan remaja dan menggalakkan mereka menggunakan masa lapang dengan bermanfaat.",
+    "words": [
+      "disimpan",
+      "membandingkan",
+      "mengakses",
+      "menganjurkan",
+      "menyemarakkan",
+      "pembinaan",
+      "penerimaan",
+      "strategik"
+    ],
+    "questions": [
+      {
+        "answer": "strategik",
+        "explanation": "Strategik menunjukkan langkah terancang untuk mencapai matlamat"
+      },
+      {
+        "answer": "mengakses",
+        "explanation": "Mengakses bermaksud mendapatkan bahan melalui aplikasi"
+      },
+      {
+        "answer": "penerimaan",
+        "explanation": "Penerimaan merujuk reaksi positif orang ramai"
+      },
+      {
+        "answer": "menganjurkan",
+        "explanation": "Menganjurkan ialah mengendalikan program"
+      },
+      {
+        "answer": "menyemarakkan",
+        "explanation": "Menyemarakkan bermaksud menggiatkan atau membangkitkan minat"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
   }
 ];
