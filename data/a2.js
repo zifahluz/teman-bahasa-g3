@@ -1,1326 +1,5 @@
 const a2Sets = [
   {
-    "id": "a2-01",
-    "component": "A2",
-    "title": "Menyemak Jawapan AI",
-    "theme": "Teknologi",
-    "passage": "Jawapan yang dihasilkan oleh kecerdasan buatan boleh kelihatan sangat meyakinkan. Apabila menggunakan alat kecerdasan buatan, murid perlu {1} maklumat dengan membandingkannya dengan maklumat daripada sumber lain. Jika suatu {2} tentang fakta kelihatan meyakinkan, carilah bukti daripada sumber yang berwibawa. Maklumat yang terkandung dalam petikan lama mungkin sudah {3}. Ada kalanya, alat itu memberikan dua jawapan yang {4}. Jika perbezaan itu masih tidak dapat dijelaskan dengan sumber yang ada, murid harus {5} pertanyaan kepada guru jika penjelasan lanjut diperlukan. Langkah ini membantu mereka membina tabiat menyemak maklumat. Tabiat itu juga berguna ketika membaca berita atau menyediakan tugasan sekolah. Mereka boleh menyimpan senarai halaman yang dirujuk supaya guru dan rakan mudah meneliti bukti yang menyokong penjelasan mereka.",
-    "questions": [
-      {
-        "original": "memetik",
-        "answer": "menilai",
-        "alternatives": [
-          "memeriksa",
-          "menyemak"
-        ],
-        "explanation": "Memetik bermaksud mengambil bahagian tertentu daripada sumber. Menilai pula bermaksud memeriksa kesahihan maklumat"
-      },
-      {
-        "original": "rayuan",
-        "answer": "dakwaan",
-        "alternatives": [
-          "pernyataan",
-          "kenyataan"
-        ],
-        "explanation": "Rayuan ialah permintaan bersungguh-sungguh. Dakwaan ialah kenyataan yang boleh disemak dengan bukti"
-      },
-      {
-        "original": "tumpul",
-        "answer": "lapuk",
-        "alternatives": [
-          "usang"
-        ],
-        "explanation": "Tumpul biasanya menggambarkan mata alat yang kurang tajam. Maklumat lama yang tidak lagi sesuai disebut lapuk"
-      },
-      {
-        "original": "berpelukan",
-        "answer": "bercanggah",
-        "alternatives": [
-          "bertentangan"
-        ],
-        "explanation": "Berpelukan ialah perbuatan saling memeluk. Dua jawapan yang tidak selaras dikatakan bercanggah"
-      },
-      {
-        "original": "menetapkan",
-        "answer": "mengemukakan",
-        "alternatives": [
-          "mengajukan"
-        ],
-        "explanation": "“Menetapkan” bermaksud membuat ketetapan. “Mengemukakan pertanyaan kepada guru” bermaksud meminta penjelasan daripada guru"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-01.webp"
-  },
-  {
-    "id": "a2-02",
-    "component": "A2",
-    "title": "Sisa Menjadi Kompos",
-    "theme": "Alam sekitar",
-    "passage": "Kebun sekolah boleh memanfaatkan sebahagian daripada sisa makanan harian. Sisa sayur dan kulit buah boleh {1} menjadi kompos untuk kebun sekolah. Sebelum memulakan proses itu, murid perlu {2} plastik daripada sisa makanan. Jika campuran terlalu {3}, daun kering boleh ditambahkan untuk mengurangkan kandungan air. Bekas kompos juga memerlukan {4} supaya udara dapat masuk dengan baik. Kompos yang telah matang boleh {5} di sekeliling pangkal tanaman. Kegiatan ini mengajar murid bahawa sebahagian sisa harian masih mempunyai nilai. Mereka boleh mencatat perubahan rupa bahan sepanjang proses itu untuk dibincangkan dalam kelas. Murid juga boleh membandingkan perubahan pada dua bekas yang menerima jumlah air yang berbeza untuk memahami pengaruh kelembapan.",
-    "questions": [
-      {
-        "original": "disusun",
-        "answer": "diproses",
-        "alternatives": [
-          "diolah"
-        ],
-        "explanation": "Disusun bermaksud diatur. Diproses menunjukkan sisa diubah menjadi kompos"
-      },
-      {
-        "original": "mencairkan",
-        "answer": "mengasingkan",
-        "alternatives": [
-          "memisahkan"
-        ],
-        "explanation": "Mencairkan ialah menjadikan sesuatu cair. Murid mengasingkan bahan yang berbeza"
-      },
-      {
-        "original": "riuh",
-        "answer": "lembap",
-        "alternatives": [
-          "basah"
-        ],
-        "explanation": "Riuh menerangkan bunyi yang bising. Kandungan air yang berlebihan menyebabkan campuran lembap atau basah"
-      },
-      {
-        "original": "pengairan",
-        "answer": "pengudaraan",
-        "alternatives": [],
-        "explanation": "Pengairan membekalkan air. Pengudaraan membolehkan udara masuk"
-      },
-      {
-        "original": "disimpan",
-        "answer": "ditabur",
-        "alternatives": [
-          "ditaburkan",
-          "ditebar",
-          "ditebarkan"
-        ],
-        "explanation": "“Disimpan” bermaksud diletakkan untuk kegunaan kemudian. “Ditabur” dan “ditaburkan” menunjukkan kompos disebarkan di sekeliling tanaman"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-02.webp"
-  },
-  {
-    "id": "a2-03",
-    "component": "A2",
-    "title": "Sokongan Ketika Tertekan",
-    "theme": "Kesihatan",
-    "passage": "Tugasan sekolah kadangkala bertambah ketika murid sedang membuat persediaan untuk peperiksaan. Apabila tugasan bertimbun, murid mungkin berasa {1} dan sukar menumpukan perhatian. Membahagikan tugasan besar kepada beberapa langkah kecil boleh membantu mereka {2} tekanan yang timbul apabila beberapa tugasan perlu dihantar serentak. Murid juga boleh mendapatkan {3} daripada orang dewasa yang mereka percayai. Dalam perbualan, mereka boleh {4} perasaan tanpa perlu menceritakan semuanya serentak. Guru boleh membantu murid menentukan {5} praktikal, seperti menyusun semula keutamaan tugasan. Dengan sokongan yang sesuai, murid dapat mencari cara untuk meneruskan rutin di sekolah dan meluangkan masa untuk berehat. Rakan yang prihatin boleh menemani murid itu ketika berjumpa dengan guru dan memberinya masa untuk bercakap apabila dia bersedia.",
-    "questions": [
-      {
-        "original": "lega",
-        "answer": "tertekan",
-        "alternatives": [
-          "gelisah",
-          "cemas"
-        ],
-        "explanation": "Lega biasanya dirasai apabila beban berkurangan. Tertekan menggambarkan perasaan apabila tuntutan terasa berat"
-      },
-      {
-        "original": "menanggung",
-        "answer": "mengurus",
-        "alternatives": [
-          "mengawal"
-        ],
-        "explanation": "Menanggung tekanan bermaksud memikul beban. Mengurus tekanan bermaksud menanganinya secara terancang"
-      },
-      {
-        "original": "hiasan",
-        "answer": "sokongan",
-        "alternatives": [
-          "bantuan"
-        ],
-        "explanation": "Hiasan ialah benda untuk memperindah. Sokongan ialah pertolongan ketika menghadapi masalah"
-      },
-      {
-        "original": "menjamin",
-        "answer": "meluahkan",
-        "alternatives": [
-          "menyatakan",
-          "mengungkapkan"
-        ],
-        "explanation": "Menjamin bermaksud memberikan jaminan. Meluahkan bermaksud mengungkapkan perasaan"
-      },
-      {
-        "original": "laluan",
-        "answer": "langkah",
-        "alternatives": [
-          "cara",
-          "pendekatan"
-        ],
-        "explanation": "Laluan merujuk jalan atau lintasan. Langkah ialah tindakan yang boleh diambil"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-03.webp"
-  },
-  {
-    "id": "a2-04",
-    "component": "A2",
-    "title": "Resipi Nenek",
-    "theme": "Keluarga",
-    "passage": "Resipi keluarga sering diwariskan melalui kegiatan memasak bersama-sama. Setiap kali menyediakan hidangan keluarga, nenek {1} bahan mengikut kuantiti yang dikehendaki. Cucunya menulis {2} supaya cara menyediakan hidangan itu boleh dipelajari oleh ahli keluarga lain. Semasa mencuba resipi tersebut, dia mendapati kuah terlalu {3} dan menambah sedikit air supaya kuah menjadi lebih cair. Nenek kemudian {4} sebab setiap bahan perlu dimasukkan pada peringkat tertentu. Perbualan itu turut menghidupkan {5} keluarga tentang jamuan di rumah lama. Catatan tersebut akhirnya menjadi sumber rujukan apabila ahli keluarga ingin memasak bersama-sama bagi menyambut sesuatu perayaan pada masa hadapan. Keluarga juga boleh menambah gambar yang menunjukkan langkah yang rumit supaya orang yang pertama kali mencuba resipi itu mudah mengikutinya.",
-    "questions": [
-      {
-        "original": "melukis",
-        "answer": "menyukat",
-        "alternatives": [
-          "mengukur",
-          "menimbang"
-        ],
-        "explanation": "Melukis bermaksud menghasilkan gambar. Menyukat menentukan jumlah bahan yang digunakan"
-      },
-      {
-        "original": "menu",
-        "answer": "resipi",
-        "alternatives": [],
-        "explanation": "Menu ialah senarai hidangan. Resipi menyatakan bahan dan cara menyediakan hidangan"
-      },
-      {
-        "original": "tajam",
-        "answer": "pekat",
-        "alternatives": [],
-        "explanation": "Tajam lazimnya merujuk mata alat atau deria. Kuah yang kurang cair dikatakan pekat"
-      },
-      {
-        "original": "mendakwa",
-        "answer": "menerangkan",
-        "alternatives": [
-          "menjelaskan"
-        ],
-        "explanation": "Mendakwa bermaksud membuat sesuatu kenyataan. Menerangkan memberikan sebab bahan perlu dimasukkan pada peringkat tertentu"
-      },
-      {
-        "original": "harapan",
-        "answer": "kenangan",
-        "alternatives": [
-          "memori"
-        ],
-        "explanation": "Harapan merujuk perkara yang diingini pada masa hadapan. Kenangan merujuk pengalaman lampau"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-04.webp"
-  },
-  {
-    "id": "a2-05",
-    "component": "A2",
-    "title": "Memulihkan Persahabatan",
-    "theme": "Persahabatan",
-    "passage": "Persahabatan yang rapat juga boleh diuji apabila timbul perselisihan faham. Perselisihan faham boleh {1} hubungan antara dua orang sahabat. Salah seorang boleh memulakan perbualan dengan {2} maaf atas kata-kata yang menyinggung perasaan. Permohonan yang {3} menunjukkan bahawa dia mengakui kesilapannya. Sahabatnya pula boleh menyatakan {4} perasaannya tersinggung supaya perkara yang sama tidak berulang. Walaupun memerlukan masa, usaha itu dapat {5} kepercayaan antara mereka. Kedua-duanya boleh memulakan semula hubungan dengan tindakan kecil, seperti meminta penjelasan sebelum membuat andaian. Kebiasaan ini mengurangkan kemungkinan perselisihan kecil menjadi lebih rumit. Jika ada perkara yang masih belum selesai, mereka boleh bersetuju untuk menyambung perbualan tersebut apabila kedua-duanya lebih tenang.",
-    "questions": [
-      {
-        "original": "membancuh",
-        "answer": "menjejaskan",
-        "alternatives": [
-          "mengeruhkan",
-          "merenggangkan"
-        ],
-        "explanation": "Membancuh ialah mencampurkan bahan. Menjejaskan hubungan bermaksud memberi kesan buruk kepadanya"
-      },
-      {
-        "original": "menagih",
-        "answer": "memohon",
-        "alternatives": [
-          "meminta"
-        ],
-        "explanation": "Menagih lazimnya bermaksud menuntut sesuatu yang perlu dibayar atau ditunaikan. Memohon maaf ialah meminta agar dimaafkan"
-      },
-      {
-        "original": "ragu",
-        "answer": "ikhlas",
-        "alternatives": [
-          "tulus"
-        ],
-        "explanation": "Ragu bermaksud tidak pasti. Ikhlas menggambarkan permohonan yang dibuat dengan jujur"
-      },
-      {
-        "original": "kelewatan",
-        "answer": "sebab",
-        "alternatives": [
-          "punca",
-          "alasan"
-        ],
-        "explanation": "Kelewatan merujuk keadaan terlambat. Sebab menerangkan mengapa dia tersinggung"
-      },
-      {
-        "original": "membezakan",
-        "answer": "memulihkan",
-        "alternatives": [
-          "membina",
-          "mengukuhkan"
-        ],
-        "explanation": "Membezakan bermaksud mengenal pasti perbezaan. Memulihkan kepercayaan bermaksud membinanya kembali"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-05.webp"
-  },
-  {
-    "id": "a2-06",
-    "component": "A2",
-    "title": "Pulangkan Dulang",
-    "theme": "Sivik",
-    "passage": "Kebersihan pusat penjaja bergantung pada kerjasama petugas dan pengunjung. Selepas makan di pusat penjaja, pengunjung perlu {1} dulang ke rak yang disediakan. Tindakan itu membantu memastikan meja kekal {2} untuk pengunjung yang datang kemudian. Rak khas mengurangkan {3} petugas yang membersihkan ruang makan. Sebelum beredar, pengunjung juga perlu {4} sisa makanan yang tertinggal di atas meja. Amalan ini menunjukkan {5} terhadap orang lain yang berkongsi ruang awam. Apabila ramai pengunjung melakukan perkara yang sama, petugas mempunyai lebih banyak masa untuk membersihkan kawasan yang memerlukan perhatian khusus. Pengunjung yang membawa anak kecil juga boleh mengajak mereka memulangkan dulang sambil menunjukkan rak yang sesuai untuk pinggan dan cawan.",
-    "questions": [
-      {
-        "original": "menuntut",
-        "answer": "memulangkan",
-        "alternatives": [
-          "mengembalikan"
-        ],
-        "explanation": "Menuntut bererti meminta sesuatu yang menjadi hak. Memulangkan bermaksud mengembalikan dulang ke tempatnya"
-      },
-      {
-        "original": "lancar",
-        "answer": "bersih",
-        "alternatives": [
-          "kemas",
-          "lapang"
-        ],
-        "explanation": "Lancar menggambarkan pergerakan yang tidak tersekat. Meja yang bebas daripada sisa dikatakan bersih"
-      },
-      {
-        "original": "hutang",
-        "answer": "beban",
-        "alternatives": [
-          "tanggungjawab"
-        ],
-        "explanation": "“Hutang” ialah sesuatu yang perlu dibayar. “Beban petugas” merujuk kerja yang perlu ditanggung oleh petugas"
-      },
-      {
-        "original": "menyulam",
-        "answer": "membuang",
-        "alternatives": [
-          "mengutip",
-          "mengalihkan"
-        ],
-        "explanation": "Menyulam bermaksud menjahit corak. Sisa makanan dibuang atau dialihkan daripada meja"
-      },
-      {
-        "original": "tempias",
-        "answer": "keprihatinan",
-        "alternatives": [],
-        "explanation": "Tempias ialah percikan. Keprihatinan menunjukkan sikap mengambil berat terhadap orang lain"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-06.webp"
-  },
-  {
-    "id": "a2-07",
-    "component": "A2",
-    "title": "Kata Laluan yang Kukuh",
-    "theme": "Keselamatan siber",
-    "passage": "Kata laluan ialah salah satu cara untuk melindungi akaun dalam talian. Menggunakan kata laluan yang sama untuk beberapa akaun boleh {1} risiko pencerobohan. Sebaik sahaja seorang penceroboh mendapat kata laluan itu, akaun lain mungkin turut {2}. Untuk melindungi semua akaun daripada risiko ini, pengguna boleh {3} ciri pengesahan tambahan untuk melindungi akaun penting. Mereka juga perlu menilai {4} permintaan sebelum memberikan sebarang butiran log masuk. Jika terdapat {5} log masuk oleh pihak yang tidak dikenali, pengguna harus menukar kata laluan melalui saluran rasmi. Amalan ini membantu mengehadkan kesan sekiranya satu akaun berjaya dicerobohi oleh pihak lain. Mereka juga boleh menggunakan kata laluan yang berbeza bagi setiap akaun supaya kebocoran pada satu perkhidmatan tidak menjejaskan akaun yang lain.",
-    "questions": [
-      {
-        "original": "mengawal",
-        "answer": "meningkatkan",
-        "alternatives": [
-          "menambah"
-        ],
-        "explanation": "“Mengawal” bermaksud memastikan sesuatu berada dalam keadaan terkawal. “Meningkatkan risiko” bermaksud menjadikan pencerobohan lebih mungkin berlaku"
-      },
-      {
-        "original": "terhidang",
-        "answer": "terdedah",
-        "alternatives": [
-          "terjejas"
-        ],
-        "explanation": "Terhidang menerangkan sajian yang tersedia. Terdedah menunjukkan akaun berada dalam keadaan berisiko"
-      },
-      {
-        "original": "menyukat",
-        "answer": "mengaktifkan",
-        "alternatives": [
-          "menggunakan",
-          "mendayakan"
-        ],
-        "explanation": "Menyukat merujuk penentuan kuantiti. Pengesahan tambahan diaktifkan sebagai ciri keselamatan"
-      },
-      {
-        "original": "susunan",
-        "answer": "kesahihan",
-        "alternatives": [
-          "ketulenan"
-        ],
-        "explanation": "“Susunan” merujuk cara sesuatu diatur. “Kesahihan permintaan” merujuk sama ada permintaan itu benar-benar datang daripada pihak yang berkenaan"
-      },
-      {
-        "original": "peruntukan",
-        "answer": "cubaan",
-        "alternatives": [
-          "percubaan"
-        ],
-        "explanation": "Peruntukan ialah sesuatu yang diperuntukkan untuk suatu tujuan. Cubaan log masuk ialah usaha mendapatkan akses"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-07.webp"
-  },
-  {
-    "id": "a2-08",
-    "component": "A2",
-    "title": "Cerita di Sebalik Artifak",
-    "theme": "Budaya dan warisan",
-    "passage": "Lawatan ke muzium memberi peluang kepada murid untuk mengenali sejarah masyarakat. Muzium menyimpan {1} bersejarah yang membantu orang ramai membayangkan kehidupan masyarakat lampau. Label pada setiap objek {2} cara objek itu digunakan dan sebab objek tersebut penting. Sesetengah objek terlalu {3} untuk dipegang oleh pengunjung. Oleh itu, kakitangan {4} objek itu di dalam bekas kaca. Pengunjung boleh meneliti {5} seperti kesan haus pada permukaan alat. Pemerhatian ini mendorong mereka membayangkan pekerjaan pemilik asal alat itu dan cara alat tersebut digunakan. Lawatan menjadi lebih bermakna apabila mereka membandingkan alat lama dengan alat yang digunakan hari ini. Guru boleh meminta murid memilih satu objek untuk dilakar dan mencatat cara bentuknya mempengaruhi fungsi alat itu.",
-    "questions": [
-      {
-        "original": "sekatan",
-        "answer": "artifak",
-        "alternatives": [
-          "barangan",
-          "bahan"
-        ],
-        "explanation": "Sekatan bermaksud halangan atau had. Artifak ialah objek buatan manusia yang bernilai sejarah"
-      },
-      {
-        "original": "mencadangkan",
-        "answer": "menerangkan",
-        "alternatives": [
-          "menjelaskan",
-          "menghuraikan"
-        ],
-        "explanation": "Mencadangkan ialah mengemukakan suatu usul. Label menerangkan fungsi dan kepentingan objek"
-      },
-      {
-        "original": "nyaman",
-        "answer": "rapuh",
-        "alternatives": [],
-        "explanation": "“Nyaman” bermaksud menyenangkan. Objek yang “rapuh” mudah pecah atau patah apabila dipegang"
-      },
-      {
-        "original": "menjala",
-        "answer": "mempamerkan",
-        "alternatives": [
-          "meletakkan",
-          "menempatkan"
-        ],
-        "explanation": "Menjala bermaksud menangkap dengan jala. Mempamerkan bermaksud memperlihatkan objek kepada pengunjung"
-      },
-      {
-        "original": "persamaan",
-        "answer": "perincian",
-        "alternatives": [
-          "butiran",
-          "ciri"
-        ],
-        "explanation": "Persamaan ialah perkara yang serupa antara dua benda atau lebih. Perincian ialah butiran kecil yang diperhatikan pada satu objek"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-08.webp"
-  },
-  {
-    "id": "a2-09",
-    "component": "A2",
-    "title": "Latihan Bola Keranjang",
-    "theme": "Sukan",
-    "passage": "Ketangkasan dan kerjasama penting dalam permainan bola keranjang. Sebelum perlawanan, pemain perlu {1} pergerakan kaki secara berulang supaya lebih mudah menukar arah. Jurulatih menyusun latihan secara {2}, bermula dengan gerakan mudah sebelum beralih kepada gerakan yang lebih mencabar. Semasa menyerang, pemain perlu mencari {3} untuk menghampiri bakul. Pemain yang membawa bola juga perlu {4} bola kepada rakan yang berada dalam kedudukan lebih baik. Selepas berlatih, jurulatih memberikan {5} tentang keputusan yang dibuat di gelanggang. Pemain boleh menggunakan penerangan tersebut untuk memperbaik tindakan semasa perlawanan berikutnya. Mereka juga boleh berlatih secara berpasangan untuk menilai jarak hantaran dan masa yang diperlukan untuk bergerak selepas menerima bola.",
-    "questions": [
-      {
-        "original": "merekodkan",
-        "answer": "melatih",
-        "alternatives": [
-          "mengulangi"
-        ],
-        "explanation": "“Merekodkan” bermaksud membuat catatan. “Melatih” pergerakan kaki bermaksud mengulang gerakan untuk meningkatkan kemahiran"
-      },
-      {
-        "original": "songsang",
-        "answer": "berperingkat",
-        "alternatives": [],
-        "explanation": "“Songsang” menunjukkan susunan terbalik. Latihan yang disusun “secara berperingkat” bermula dengan gerakan mudah sebelum beralih kepada gerakan yang lebih sukar"
-      },
-      {
-        "original": "bancuhan",
-        "answer": "ruang",
-        "alternatives": [
-          "laluan"
-        ],
-        "explanation": "Bancuhan ialah hasil mencampurkan bahan. Ruang ialah tempat yang membolehkan pemain bergerak"
-      },
-      {
-        "original": "melintasi",
-        "answer": "menghantar",
-        "alternatives": [
-          "mengoper"
-        ],
-        "explanation": "“Melintasi” bermaksud melalui sesuatu tempat. “Menghantar bola” bermaksud memberikan bola kepada rakan sepasukan"
-      },
-      {
-        "original": "kelulusan",
-        "answer": "maklum balas",
-        "alternatives": [
-          "ulasan",
-          "teguran"
-        ],
-        "explanation": "“Kelulusan” menunjukkan persetujuan atau kebenaran. “Maklum balas” ialah ulasan yang membantu pemain menilai tindakan mereka"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-09.webp"
-  },
-  {
-    "id": "a2-10",
-    "component": "A2",
-    "title": "Kumpulan Ulang Kaji",
-    "theme": "Pendidikan",
-    "passage": "Ulang kaji bersama rakan boleh membantu murid memahami topik yang sukar. Dalam kumpulan ulang kaji, setiap murid boleh {1} satu topik kepada rakan yang lain. Murid yang keliru boleh {2} soalan untuk mendapatkan penjelasan lanjut. Agar perbincangan kekal {3}, seorang ahli boleh memilih topik yang selaras dengan matlamat sesi. Kumpulan juga perlu memeriksa {4} jawapan dengan merujuk buku teks. Pada akhir sesi, mereka {5} perkara yang dipelajari dalam beberapa ayat. Catatan tersebut dapat digunakan untuk mengulang kaji topik tertentu menjelang ujian tanpa perlu membaca semula semua bahan. Jika kumpulan masih belum memahami sesuatu topik, salah seorang ahli boleh membawa soalan yang belum terjawab kepada guru.",
-    "questions": [
-      {
-        "original": "menamakan",
-        "answer": "menerangkan",
-        "alternatives": [
-          "menjelaskan",
-          "menghuraikan"
-        ],
-        "explanation": "Menamakan ialah menyebut atau memberikan nama. Menerangkan ialah membuat sesuatu topik lebih mudah difahami"
-      },
-      {
-        "original": "menyentuh",
-        "answer": "mengemukakan",
-        "alternatives": [
-          "mengajukan",
-          "menanyakan"
-        ],
-        "explanation": "Menyentuh soal lazimnya bermaksud menyebut sesuatu perkara. Mengemukakan soalan bermaksud meminta penjelasan"
-      },
-      {
-        "original": "licin",
-        "answer": "terarah",
-        "alternatives": [
-          "terfokus"
-        ],
-        "explanation": "“Licin” menggambarkan permukaan. Perbincangan yang “terarah” mempunyai hala tuju yang jelas"
-      },
-      {
-        "original": "ketebalan",
-        "answer": "ketepatan",
-        "alternatives": [
-          "kesahihan",
-          "kebenaran"
-        ],
-        "explanation": "“Ketebalan” merujuk ukuran tebal. “Ketepatan jawapan” merujuk sejauh mana jawapan itu betul"
-      },
-      {
-        "original": "mengunyah",
-        "answer": "merumuskan",
-        "alternatives": [
-          "menyimpulkan",
-          "meringkaskan"
-        ],
-        "explanation": "Mengunyah ialah menggunakan gigi untuk menghancurkan makanan. Merumuskan bermaksud menyatakan isi utama secara ringkas"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-10.webp"
-  },
-  {
-    "id": "a2-11",
-    "component": "A2",
-    "title": "Membersihkan Pesisir",
-    "theme": "Kesukarelawanan",
-    "passage": "Kegiatan membersihkan pantai melibatkan persediaan sebelum peserta turun ke pesisir. Sebelum kegiatan pembersihan pantai bermula, penyelaras {1} para peserta kepada beberapa kumpulan. Setiap kumpulan mengutip {2} mengikut zon yang diperuntukkan. Peserta memakai sarung tangan kerana sesetengah serpihan mungkin {3} dan boleh melukakan tangan semasa sisa dikutip. Mereka turut {4} jenis sisa yang sering ditemukan. Data tersebut boleh membantu pihak sekolah merancang kempen untuk {5} sisa. Selepas kegiatan itu, murid boleh membincangkan cara barang harian seperti pembungkus makanan sampai ke laut. Dengan memahami puncanya, mereka dapat memilih tindakan yang sesuai untuk mengurangkan pencemaran di sekolah dan di rumah. Mereka juga boleh memerhatikan jenis bahan yang kerap ditemukan lalu membandingkannya dengan jenis pembungkus yang digunakan di kantin.",
-    "questions": [
-      {
-        "original": "mengumpulkan",
-        "answer": "membahagikan",
-        "alternatives": [],
-        "explanation": "Mengumpulkan bermaksud menghimpunkan. Membahagikan peserta menunjukkan mereka ditempatkan dalam beberapa kumpulan"
-      },
-      {
-        "original": "hasilan",
-        "answer": "sampah",
-        "alternatives": [
-          "sisa"
-        ],
-        "explanation": "Hasilan ialah hasil sesuatu usaha atau pengeluaran. Sampah merujuk bahan buangan di pantai"
-      },
-      {
-        "original": "lunak",
-        "answer": "tajam",
-        "alternatives": [
-          "berbahaya"
-        ],
-        "explanation": "Lunak bermaksud lembut. Serpihan tajam boleh melukakan tangan"
-      },
-      {
-        "original": "mengecat",
-        "answer": "merekodkan",
-        "alternatives": [
-          "mencatatkan",
-          "mencatat"
-        ],
-        "explanation": "Mengecat bermaksud menyapu cat. Merekodkan jenis sisa membolehkan maklumat dirujuk kemudian"
-      },
-      {
-        "original": "menambah",
-        "answer": "mengurangkan",
-        "alternatives": [
-          "meminimumkan"
-        ],
-        "explanation": "“Menambah” bermaksud menjadikan jumlah lebih banyak. Kempen ini bertujuan mengurangkan jumlah sisa"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-11.webp"
-  },
-  {
-    "id": "a2-12",
-    "component": "A2",
-    "title": "Senarai Belian di Pasar",
-    "theme": "Kewangan",
-    "passage": "Perancangan sebelum ke pasar dapat membantu pengguna mengawal perbelanjaan harian. Sebelum ke pasar, pengguna boleh {1} senarai barangan yang diperlukan jika senarai itu belum ada. Senarai itu dapat mengurangkan {2} untuk membeli barang secara terburu-buru. Harga di beberapa gerai boleh {3} untuk mendapatkan tawaran yang lebih baik. Jika harga sayur tertentu terlalu {4}, pembeli boleh memilih jenis sayur lain yang masih sesuai dengan hidangan. Pembeli juga wajar menyimpan {5} pembelian sehingga selesai menyemak perbelanjaan. Langkah tersebut memudahkan mereka melihat sama ada jumlah yang dibelanjakan menepati peruntukan dan merancang belian untuk minggu berikutnya. Pengguna boleh memilih waktu yang kurang sibuk supaya mereka mempunyai masa untuk membaca tanda harga dan meneliti kesegaran barang.",
-    "questions": [
-      {
-        "original": "menampal",
-        "answer": "menyediakan",
-        "alternatives": [
-          "menulis",
-          "membuat",
-          "menyusun"
-        ],
-        "explanation": "Menampal bermaksud melekatkan. Menyediakan senarai bermaksud menyiapkannya sebelum keluar"
-      },
-      {
-        "original": "kelonggaran",
-        "answer": "kecenderungan",
-        "alternatives": [
-          "dorongan",
-          "keinginan"
-        ],
-        "explanation": "Kelonggaran ialah ruang atau kelonggaran yang diberikan. Kecenderungan menunjukkan keinginan untuk bertindak dengan cara tertentu"
-      },
-      {
-        "original": "diselaraskan",
-        "answer": "dibandingkan",
-        "alternatives": [
-          "disemak"
-        ],
-        "explanation": "Diselaraskan bermaksud dibuat selaras. Dibandingkan bermaksud dinilai bersebelahan sebelum memilih"
-      },
-      {
-        "original": "sempit",
-        "answer": "tinggi",
-        "alternatives": [],
-        "explanation": "“Sempit” menerangkan ruang atau ukuran lebar. Harga yang melebihi jangkaan dikatakan “tinggi”, manakala barang itu sendiri boleh dikatakan “mahal”"
-      },
-      {
-        "original": "jadual",
-        "answer": "resit",
-        "alternatives": [
-          "bukti"
-        ],
-        "explanation": "“Jadual” menyusun maklumat atau waktu. “Resit” menunjukkan jumlah yang telah dibayar bagi sesuatu pembelian"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-12.webp"
-  },
-  {
-    "id": "a2-13",
-    "component": "A2",
-    "title": "Gambar dalam Talian",
-    "theme": "Media sosial",
-    "passage": "Perkongsian gambar dalam talian melibatkan privasi orang yang dirakam. Sebelum memuat naik gambar rakan, murid patut {1} izin daripada individu yang dirakam. Gambar yang dikongsi secara {2} mungkin dilihat oleh orang yang tidak dikenali. Murid perlu mempertimbangkan {3} perkongsian itu terhadap privasi orang lain. Jika seorang rakan menarik balik persetujuannya, gambar tersebut wajar {4} daripada akaun yang digunakan untuk berkongsi gambar itu. Tindakan tersebut menunjukkan {5} hormat terhadap kehendak rakan. Amalan meminta izin juga berguna apabila memuat naik rakaman kegiatan sekolah atau gambar orang ramai di tempat awam. Jika gambar sudah dihantar kepada orang lain, pemilik akaun boleh meminta mereka memadam salinan itu jika mereka masih menyimpannya.",
-    "questions": [
-      {
-        "original": "memberikan",
-        "answer": "meminta",
-        "alternatives": [
-          "memohon",
-          "mendapatkan"
-        ],
-        "explanation": "Memberikan izin bermaksud membenarkan orang lain. Murid meminta izin daripada orang yang dirakam"
-      },
-      {
-        "original": "masam",
-        "answer": "terbuka",
-        "alternatives": [
-          "umum"
-        ],
-        "explanation": "Masam menerangkan rasa. Terbuka menunjukkan gambar boleh dilihat oleh khalayak yang luas"
-      },
-      {
-        "original": "punca",
-        "answer": "kesan",
-        "alternatives": [
-          "akibat",
-          "risiko"
-        ],
-        "explanation": "Punca ialah sebab sesuatu bermula. Kesan ialah perkara yang berlaku selepas tindakan diambil"
-      },
-      {
-        "original": "dikunyah",
-        "answer": "dipadamkan",
-        "alternatives": [
-          "dipadam",
-          "dikeluarkan"
-        ],
-        "explanation": "“Dikunyah” bermaksud dihancurkan dengan gigi. “Dipadamkan” bermaksud dibuang daripada akaun atau simpanan digital"
-      },
-      {
-        "original": "arahan",
-        "answer": "rasa",
-        "alternatives": [
-          "sikap"
-        ],
-        "explanation": "Arahan ialah perintah. Rasa hormat ialah penghargaan terhadap hak orang lain"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-13.webp"
-  },
-  {
-    "id": "a2-14",
-    "component": "A2",
-    "title": "Air Ketika Bersukan",
-    "theme": "Pemakanan",
-    "passage": "Kayuhan jarak jauh memerlukan persediaan awal, terutama sekali pada hari panas. Sebelum berbasikal, peserta harus {1} bekalan air minuman yang mencukupi sepanjang perjalanan. Apabila cuaca sangat {2}, peserta boleh berhenti di tempat teduh untuk minum. Mereka perlu mengenali {3} seperti mulut kering atau rasa pening. Apabila tanda itu muncul, peserta hendaklah {4} kayuhan sebelum berehat. Ketua kumpulan boleh memilih laluan yang mempunyai {5} pengisian semula air. Perancangan ini membolehkan peserta membawa botol yang mudah diisi dan mengurangkan penggunaan bekas minuman pakai buang sepanjang kegiatan tersebut. Peserta yang baharu menyertai kumpulan juga perlu mengetahui lokasi tempat berhenti rehat sebelum bertolak supaya mereka dapat mengikuti kayuhan dengan tenang.",
-    "questions": [
-      {
-        "original": "memulangkan",
-        "answer": "membawa",
-        "alternatives": [
-          "menyediakan"
-        ],
-        "explanation": "Memulangkan bermaksud mengembalikan barang. Membawa bekalan memastikan air tersedia sepanjang perjalanan"
-      },
-      {
-        "original": "kelat",
-        "answer": "panas",
-        "alternatives": [
-          "terik"
-        ],
-        "explanation": "Kelat menerangkan rasa. Panas dan terik menerangkan suhu atau pancaran matahari"
-      },
-      {
-        "original": "punca",
-        "answer": "tanda",
-        "alternatives": [
-          "petanda",
-          "gejala"
-        ],
-        "explanation": "Punca ialah sebab keadaan berlaku. Tanda ialah petunjuk keadaan tubuh yang dapat diperhatikan"
-      },
-      {
-        "original": "meneruskan",
-        "answer": "menghentikan",
-        "alternatives": [
-          "memberhentikan"
-        ],
-        "explanation": "“Meneruskan kayuhan” bermaksud tetap berkayuh. “Menghentikan kayuhan” bermaksud berhenti berkayuh supaya dapat berehat"
-      },
-      {
-        "original": "pantulan",
-        "answer": "kemudahan",
-        "alternatives": [
-          "tempat",
-          "stesen"
-        ],
-        "explanation": "Pantulan ialah hasil memantul. Kemudahan pengisian semula air membolehkan bekalan ditambah"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-14.webp"
-  },
-  {
-    "id": "a2-15",
-    "component": "A2",
-    "title": "Menghulurkan Bantuan",
-    "theme": "Kejiranan",
-    "passage": "Hubungan kejiranan dapat dipupuk melalui bantuan dalam urusan harian. Seorang jiran yang baru menjalani pembedahan mungkin {1} bantuan untuk membeli barang dapur. Penduduk yang ingin membantunya boleh {2} kepada jiran itu tentang barang yang diperlukannya pada minggu tersebut. Sebaiknya, penduduk tidak sepatutnya meninggalkan barang di depan pintu tanpa memberikan {3} kepada jiran itu. Penduduk boleh memilih waktu yang {4} bagi kedua-dua pihak untuk menyerahkan dan menerima barang. Tindakan kecil ini membantu {5} hubungan kejiranan. Pada masa yang sama, jiran tersebut dapat menyatakan bantuan yang diingininya. Penduduk juga lebih mudah bekerjasama jika situasi serupa berlaku. Mereka boleh menggilirkan tugas penghantaran agar bantuan dapat diberikan secara tetap walaupun salah seorang penduduk mempunyai jadual yang sibuk.",
-    "questions": [
-      {
-        "original": "menggoreng",
-        "answer": "memerlukan",
-        "alternatives": [
-          "mengharapkan"
-        ],
-        "explanation": "Menggoreng ialah cara memasak. Memerlukan bantuan bermaksud mempunyai keperluan untuk dibantu"
-      },
-      {
-        "original": "menegur",
-        "answer": "bertanya",
-        "alternatives": [],
-        "explanation": "“Menegur” boleh bermaksud menyapa atau membetulkan. “Bertanya kepada jiran tentang barang” bermaksud meminta maklumat mengenai barang yang diperlukan"
-      },
-      {
-        "original": "kelulusan",
-        "answer": "pesanan",
-        "alternatives": [
-          "makluman",
-          "pemberitahuan"
-        ],
-        "explanation": "Kelulusan ialah persetujuan atau hasil lulus. Pesanan memberitahu jiran bahawa barang sudah sampai"
-      },
-      {
-        "original": "serentak",
-        "answer": "sesuai",
-        "alternatives": [
-          "lapang"
-        ],
-        "explanation": "Serentak menunjukkan perkara berlaku pada waktu yang sama. Waktu yang sesuai dipersetujui kedua-dua pihak"
-      },
-      {
-        "original": "menggunting",
-        "answer": "mengukuhkan",
-        "alternatives": [
-          "mengeratkan",
-          "membina"
-        ],
-        "explanation": "Menggunting ialah memotong dengan gunting. Mengeratkan hubungan bermaksud menjadikan hubungan lebih rapat"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-15.webp"
-  },
-  {
-    "id": "a2-16",
-    "component": "A2",
-    "title": "Tempat Duduk di Dalam Bas",
-    "theme": "Pengangkutan",
-    "passage": "Perjalanan dengan bas lebih selesa apabila penumpang saling bertimbang rasa. Ketika bas penuh, penumpang yang sihat boleh {1} tempat duduk kepada orang yang sukar berdiri. Mereka boleh membuat tawaran dengan nada yang {2}. Sekiranya orang itu menolak, penumpang perlu menghormati {3} dan tidak perlu mengulangi tawaran itu. Penumpang yang tidak dapat duduk wajar {4} pada palang supaya tidak terjatuh apabila bas berhenti tiba-tiba. Ruang di pintu juga perlu {5} bagi memudahkan penumpang turun dari bas dan naik ke dalam bas. Sikap bertimbang rasa menjadikan perjalanan lebih selesa untuk semua penumpang, terutama ketika bas membawa ramai orang pada waktu murid pulang dari sekolah. Beg atau barang yang dibawa juga boleh diletakkan rapat dengan tubuh supaya laluan di tengah bas tidak terhalang.",
-    "questions": [
-      {
-        "original": "menyewa",
-        "answer": "menawarkan",
-        "alternatives": [
-          "memberikan",
-          "menyerahkan"
-        ],
-        "explanation": "Menyewa bermaksud menggunakan sesuatu dengan bayaran. Menawarkan tempat duduk bermaksud mempelawa orang lain menggunakannya"
-      },
-      {
-        "original": "masin",
-        "answer": "sopan",
-        "alternatives": [
-          "lembut",
-          "ramah"
-        ],
-        "explanation": "Masin menunjukkan rasa makanan. Sopan menunjukkan kesantunan ketika berbicara"
-      },
-      {
-        "original": "tempatnya",
-        "answer": "keputusannya",
-        "alternatives": [
-          "pilihannya",
-          "kehendaknya"
-        ],
-        "explanation": "Tempatnya menunjukkan kedudukan. Keputusannya ialah pilihan yang dibuat apabila tawaran ditolak"
-      },
-      {
-        "original": "mendayung",
-        "answer": "berpegang",
-        "alternatives": [
-          "berpaut"
-        ],
-        "explanation": "Mendayung ialah menggerakkan perahu. Berpegang pada palang membantu menstabilkan tubuh semasa bas bergerak"
-      },
-      {
-        "original": "dipenuhi",
-        "answer": "dikosongkan",
-        "alternatives": [
-          "dilapangkan"
-        ],
-        "explanation": "Dipenuhi bermaksud diisi sepenuhnya. Ruang di pintu perlu dikosongkan untuk memudahkan pergerakan"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-16.webp"
-  },
-  {
-    "id": "a2-17",
-    "component": "A2",
-    "title": "Mengurus Waktu Belajar",
-    "theme": "Disiplin diri",
-    "passage": "Rutin belajar di rumah membantu murid mengurus tugasan sekolah dengan lebih teratur. Murid boleh {1} masa yang tetap untuk menyiapkan kerja sekolah. Penggera boleh dijadikan {2} agar mereka memulakan tugasan tepat pada waktunya. Telefon pula boleh {3} di dalam laci untuk mengurangkan gangguan. Apabila amalan ini diteruskan secara {4}, tumpuan murid mungkin bertambah baik. Murid juga boleh menyemak {5} pada penghujung minggu. Jika terlalu banyak tugasan belum selesai, mereka dapat menukar jadual dengan memberi masa tambahan kepada tugasan yang lebih mencabar dan mengehadkan masa untuk kegiatan sampingan. Pada hari yang sibuk, murid boleh menyiapkan kerja yang perlu dihantar terlebih dahulu sebelum beralih kepada tugasan yang kurang mendesak.",
-    "questions": [
-      {
-        "original": "melanjutkan",
-        "answer": "menetapkan",
-        "alternatives": [
-          "memilih",
-          "menentukan"
-        ],
-        "explanation": "Melanjutkan masa bermaksud memanjangkan tempoh. Menetapkan masa bermaksud memilih waktu tertentu"
-      },
-      {
-        "original": "perhiasan",
-        "answer": "peringatan",
-        "alternatives": [
-          "penanda"
-        ],
-        "explanation": "Perhiasan ialah benda untuk mencantikkan ruang. Peringatan membantu murid mengingati masa yang ditetapkan"
-      },
-      {
-        "original": "dipamerkan",
-        "answer": "disimpan",
-        "alternatives": [
-          "diletakkan"
-        ],
-        "explanation": "“Dipamerkan” bermaksud ditunjukkan supaya dapat dilihat. Telefon disimpan di dalam laci supaya tidak mudah dicapai"
-      },
-      {
-        "original": "harum",
-        "answer": "konsisten",
-        "alternatives": [
-          "tetap",
-          "berterusan"
-        ],
-        "explanation": "Harum menerangkan bau. Konsisten menunjukkan amalan yang dilakukan dengan tetap"
-      },
-      {
-        "original": "kelajuan",
-        "answer": "kemajuan",
-        "alternatives": [
-          "pencapaian"
-        ],
-        "explanation": "Kelajuan menunjukkan kadar pergerakan. Kemajuan menunjukkan sejauh mana kerja telah diselesaikan"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-17.webp"
-  },
-  {
-    "id": "a2-18",
-    "component": "A2",
-    "title": "Belajar Membentuk Tembikar",
-    "theme": "Pembelajaran",
-    "passage": "Pembuatan tembikar memerlukan kesabaran dan kemahiran mengawal bentuk. Dalam bengkel tembikar, peserta belajar {1} tanah liat dengan tangan. Tanah liat yang terlalu {2} boleh dilembutkan dengan sedikit air. Pengajar menunjukkan {3} untuk menghasilkan dinding bekas yang sekata. Peserta kemudian {4} bentuk yang senget sebelum menjemur hasil mereka. Apabila bekas itu siap, mereka dapat melihat {5} latihan daripada perubahan pada bentuk bekas yang dihasilkan. Pengalaman tersebut menggalakkan peserta terus mencuba teknik lain walaupun percubaan awal kurang menjadi. Mereka juga boleh bertukar pendapat tentang bentuk yang ingin dihasilkan dalam kelas seterusnya. Pengajar juga boleh meminta mereka menyimpan hasil pertama supaya perubahan kemahiran dapat dilihat pada akhir beberapa sesi latihan.",
-    "questions": [
-      {
-        "original": "mengedarkan",
-        "answer": "membentuk",
-        "alternatives": [
-          "menguli",
-          "mengolah"
-        ],
-        "explanation": "Mengedarkan bermaksud menyampaikan kepada beberapa orang atau tempat. Membentuk tanah liat bermaksud memberikannya rupa"
-      },
-      {
-        "original": "licin",
-        "answer": "kering",
-        "alternatives": [
-          "keras"
-        ],
-        "explanation": "Licin menerangkan permukaan. Tanah liat yang kering atau keras perlu dilembutkan dengan air"
-      },
-      {
-        "original": "celah",
-        "answer": "teknik",
-        "alternatives": [
-          "kaedah",
-          "cara"
-        ],
-        "explanation": "Celah ialah ruang sempit. Teknik ialah cara melakukan sesuatu dengan kemahiran"
-      },
-      {
-        "original": "mendayung",
-        "answer": "membaiki",
-        "alternatives": [
-          "memperbaik",
-          "membetulkan"
-        ],
-        "explanation": "Mendayung ialah menggerakkan perahu. Membaiki bentuk bermaksud membetulkan bahagian yang kurang tepat"
-      },
-      {
-        "original": "punca",
-        "answer": "kesan",
-        "alternatives": [
-          "manfaat"
-        ],
-        "explanation": "“Punca” ialah sebab sesuatu berlaku. “Kesan latihan” ialah perubahan yang dapat diperhatikan selepas berlatih"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-18.webp"
-  },
-  {
-    "id": "a2-19",
-    "component": "A2",
-    "title": "Kelab Buku Remaja",
-    "theme": "Pendidikan",
-    "passage": "Kelab buku menyediakan ruang untuk murid berbincang tentang karya yang dibaca. Dalam pertemuan kelab buku, murid berkongsi {1} masing-masing tentang tindakan watak utama. Kadangkala, satu ayat yang {2} dapat membuka perbincangan yang panjang. Ahli kelab digalakkan {3} ayat daripada buku untuk menyokong pendapat mereka. Mereka juga perlu {4} pandangan yang berbeza daripada pandangan sendiri. Sebelum sesi berakhir, kumpulan menentukan {5} buku yang akan dibaca untuk pertemuan berikutnya. Dengan cara ini, murid berpeluang meneroka pelbagai genre sambil memperbaik cara mereka menerangkan pandangan dan memberikan respons kepada rakan. Mereka boleh memilih buku yang mempunyai latar berlainan daripada buku pertama supaya perbualan merangkumi pengalaman watak yang lebih pelbagai.",
-    "questions": [
-      {
-        "original": "pengumuman",
-        "answer": "tafsiran",
-        "alternatives": [
-          "pandangan",
-          "pendapat"
-        ],
-        "explanation": "Pengumuman ialah pemberitahuan kepada orang ramai. Tafsiran ialah cara memahami tindakan watak"
-      },
-      {
-        "original": "masin",
-        "answer": "ringkas",
-        "alternatives": [
-          "pendek"
-        ],
-        "explanation": "Masin menerangkan rasa. Ayat yang mempunyai sedikit perkataan dikatakan ringkas atau pendek"
-      },
-      {
-        "original": "menerbitkan",
-        "answer": "memetik",
-        "alternatives": [
-          "membaca",
-          "menyebut"
-        ],
-        "explanation": "Menerbitkan bermaksud mengeluarkan karya. Memetik ayat bermaksud mengambil kata-kata daripada teks"
-      },
-      {
-        "original": "menjemur",
-        "answer": "menghormati",
-        "alternatives": [
-          "menerima"
-        ],
-        "explanation": "Menjemur bermaksud mendedahkan kepada cahaya matahari. Menghormati pandangan bermaksud memberikan pertimbangan yang wajar"
-      },
-      {
-        "original": "perisa",
-        "answer": "judul",
-        "alternatives": [
-          "tajuk"
-        ],
-        "explanation": "“Perisa” ialah bahan yang memberikan rasa. “Judul” ialah nama buku yang dipilih untuk dibincangkan"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-19.webp"
-  },
-  {
-    "id": "a2-20",
-    "component": "A2",
-    "title": "Membaiki Kipas Meja",
-    "theme": "Teknologi",
-    "passage": "Kipas meja yang rosak masih boleh dibaiki jika alat gantinya tersedia. Apabila kipas meja tidak berpusing, puncanya perlu {1} sebelum sebarang pembaikan dilakukan. Juruteknik boleh memeriksa {2} kabel dan komponen lain. Kawasan kerja perlu {3} kerana kehadiran air meningkatkan risiko renjatan semasa alat elektrik diuji. Pemilik boleh meminta {4} kos daripada juruteknik. Selepas pembaikan, kipas perlu {5} untuk memastikan alat itu berfungsi semula dengan baik. Pembaikan yang sesuai boleh memanjangkan hayat alat dan membolehkan pemilik menangguhkan pembelian kipas baharu. Alat yang tidak dapat dibaiki pula boleh dihantar ke tempat pengumpulan sisa elektronik. Juruteknik juga boleh memberikan penerangan tentang cara menggunakan dan menyimpan alat supaya kerosakan sama tidak berlaku dalam masa terdekat.",
-    "questions": [
-      {
-        "original": "diabaikan",
-        "answer": "dikenal pasti",
-        "alternatives": [
-          "disiasat",
-          "ditentukan"
-        ],
-        "explanation": "“Diabaikan” bermaksud tidak diberi perhatian. “Dikenal pasti” bermaksud sumber masalah ditentukan sebelum kerja pembaikan"
-      },
-      {
-        "original": "penyediaan",
-        "answer": "keadaan",
-        "alternatives": [
-          "fungsi",
-          "sambungan"
-        ],
-        "explanation": "Penyediaan ialah proses menyiapkan sesuatu. Keadaan kabel menunjukkan sama ada kabel elok atau rosak"
-      },
-      {
-        "original": "tawar",
-        "answer": "kering",
-        "alternatives": [],
-        "explanation": "“Tawar” menggambarkan rasa. “Kering” menerangkan keadaan yang bebas daripada air atau kelembapan"
-      },
-      {
-        "original": "simpanan",
-        "answer": "anggaran",
-        "alternatives": [
-          "taksiran"
-        ],
-        "explanation": "“Simpanan” ialah sesuatu yang disimpan. “Anggaran kos” ialah taksiran bayaran sebelum pembaikan dilakukan"
-      },
-      {
-        "original": "dikarang",
-        "answer": "diuji",
-        "alternatives": [
-          "diperiksa"
-        ],
-        "explanation": "Dikarang berkaitan penulisan. Diuji bermaksud diperiksa dalam keadaan beroperasi"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-20.webp"
-  },
-  {
-    "id": "a2-21",
-    "component": "A2",
-    "title": "Teduhan di Bandar",
-    "theme": "Alam sekitar",
-    "passage": "Pokok di bandar menjadikan laluan pejalan kaki lebih nyaman. Pokok yang ditanam di sepanjang jalan dapat {1} teduhan kepada pejalan kaki. Kawasan di bawah pokok yang {2} lazimnya menerima kurang cahaya matahari secara langsung. Pokok juga boleh membantu {3} suhu di sekelilingnya. Semasa memilih pokok, perancang bandar mengambil kira {4} ruang penanaman supaya akar dapat tumbuh tanpa mengganggu laluan. {5} berkala memastikan dahan yang menghalang laluan dapat dipangkas apabila perlu. Pemilihan dan penjagaan pokok yang teliti menjadikan laluan lebih selesa untuk digunakan. Penduduk juga dapat menikmati ruang terbuka yang sesuai untuk berjalan kaki atau berehat. Di kawasan berhampiran sekolah, laluan yang teduh juga memberi peluang kepada murid untuk berjalan dengan lebih selesa pada tengah hari.",
-    "questions": [
-      {
-        "original": "menghalang",
-        "answer": "memberikan",
-        "alternatives": [
-          "menyediakan",
-          "mewujudkan"
-        ],
-        "explanation": "Menghalang teduhan bererti mencegah teduhan. Pokok memberikan teduhan dengan melindungi pejalan kaki daripada sinaran matahari"
-      },
-      {
-        "original": "nyaring",
-        "answer": "rimbun",
-        "alternatives": [
-          "rendang"
-        ],
-        "explanation": "“Nyaring” menerangkan bunyi. Pokok yang “rimbun” mempunyai banyak daun dan dahan yang menaungi kawasan di bawahnya"
-      },
-      {
-        "original": "menyulam",
-        "answer": "menurunkan",
-        "alternatives": [
-          "merendahkan",
-          "mengurangkan"
-        ],
-        "explanation": "“Menyulam” bermaksud menjahit corak. “Menurunkan suhu” bermaksud menjadikan kawasan sekeliling lebih sejuk"
-      },
-      {
-        "original": "penghuni",
-        "answer": "keluasan",
-        "alternatives": [
-          "saiz",
-          "ukuran"
-        ],
-        "explanation": "Penghuni ialah orang yang mendiami sesuatu tempat. Keluasan menunjukkan saiz ruang bagi tempat penanaman"
-      },
-      {
-        "original": "Pendaratan",
-        "answer": "Penyelenggaraan",
-        "alternatives": [
-          "Penjagaan",
-          "Pemantauan"
-        ],
-        "explanation": "Pendaratan bermaksud perbuatan mendarat. Penyelenggaraan memastikan pokok dijaga dalam keadaan baik"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-21.webp"
-  },
-  {
-    "id": "a2-22",
-    "component": "A2",
-    "title": "Mengurangkan Sisa di Kantin",
-    "theme": "Pemakanan",
-    "passage": "Jumlah sisa makanan di kantin dipengaruhi oleh pilihan murid dan pengusaha gerai. Sekolah boleh {1} sisa makanan dengan menawarkan beberapa saiz hidangan. Murid yang kurang lapar boleh meminta {2} makanan yang lebih kecil. Pengusaha gerai juga boleh {3} jumlah makanan yang tidak terjual untuk merancang persediaan. Apabila maklumat dikumpulkan secara {4}, perubahan corak jualan lebih mudah dikesan. Guru boleh menggunakan {5} tersebut untuk membincangkan tabiat pemakanan dengan murid. Kempen sekolah akan lebih bermakna jika murid memahami cara pilihan mereka mempengaruhi jumlah sisa yang perlu dibuang setiap hari. Murid juga boleh menyemak semula hasil kempen beberapa minggu kemudian dengan membandingkan berat sisa harian sebelum dan selepas perubahan.",
-    "questions": [
-      {
-        "original": "membiakkan",
-        "answer": "mengurangkan",
-        "alternatives": [
-          "meminimumkan",
-          "mengehadkan"
-        ],
-        "explanation": "Membiakkan bermaksud memperbanyakkan benda hidup. Mengurangkan sisa bermaksud mengecilkan jumlah bahan yang dibuang"
-      },
-      {
-        "original": "ukiran",
-        "answer": "sajian",
-        "alternatives": [
-          "hidangan",
-          "bahagian"
-        ],
-        "explanation": "“Ukiran” ialah hasil mengukir. “Sajian makanan” ialah makanan yang dihidangkan kepada seseorang"
-      },
-      {
-        "original": "menyembunyikan",
-        "answer": "merekodkan",
-        "alternatives": [
-          "mencatat",
-          "mencatatkan"
-        ],
-        "explanation": "Menyembunyikan bermaksud menghalang orang melihat sesuatu. Merekodkan jumlah menjadikannya bahan rujukan"
-      },
-      {
-        "original": "wangi",
-        "answer": "berkala",
-        "alternatives": [
-          "konsisten",
-          "tetap"
-        ],
-        "explanation": "Wangi menerangkan bau. Secara berkala menunjukkan kegiatan yang diulang pada selang masa tertentu"
-      },
-      {
-        "original": "peralatan",
-        "answer": "data",
-        "alternatives": [
-          "maklumat",
-          "rekod"
-        ],
-        "explanation": "Peralatan ialah perkakas untuk membuat kerja. Data ialah maklumat yang dikumpulkan untuk dianalisis"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-22.webp"
-  },
-  {
-    "id": "a2-23",
-    "component": "A2",
-    "title": "Ucapan di Perhimpunan",
-    "theme": "Pendidikan",
-    "passage": "Ucapan di perhimpunan memerlukan persediaan supaya mesej dapat disampaikan dengan jelas. Sebelum menyampaikan ucapan, murid boleh {1} isi mengikut urutan yang mudah diikuti. Dia juga boleh memilih satu {2} konkrit untuk menjelaskan idea utama. Ketika berlatih, rakannya boleh menilai sama ada setiap ayat dapat didengar dengan {3} dari bahagian belakang dewan ketika mikrofon digunakan. Penyampai boleh {4} kelajuan pertuturan pada bahagian yang mengandungi penerangan penting. Pada akhir ucapan, rumusan ringkas dapat {5} mesej yang ingin diingati oleh pendengar. Dengan persediaan ini, murid boleh menyampaikan idea dengan yakin. Rakaman latihan juga boleh digunakan untuk mengenal pasti bahagian yang masih perlu diperbaik. Sebelum hari perhimpunan, murid boleh mencuba mikrofon dan memastikan suaranya dapat didengar oleh rakan di bahagian belakang dewan.",
-    "questions": [
-      {
-        "original": "menyerakkan",
-        "answer": "menyusun",
-        "alternatives": [
-          "mengatur"
-        ],
-        "explanation": "Menyelerakkan bermaksud meletakkan sesuatu tidak tersusun. Menyusun isi bermaksud mengatur urutan idea"
-      },
-      {
-        "original": "bantahan",
-        "answer": "contoh",
-        "alternatives": [
-          "gambaran",
-          "ilustrasi"
-        ],
-        "explanation": "“Bantahan” ialah pernyataan tidak bersetuju. “Contoh” menunjukkan bagaimana idea utama dapat difahami melalui suatu keadaan yang khusus"
-      },
-      {
-        "original": "kelat",
-        "answer": "jelas",
-        "alternatives": [
-          "terang"
-        ],
-        "explanation": "Kelat menerangkan rasa. Jelas menerangkan ujaran yang mudah didengar atau difahami"
-      },
-      {
-        "original": "memanjangkan",
-        "answer": "memperlahankan",
-        "alternatives": [
-          "mengurangkan",
-          "menurunkan"
-        ],
-        "explanation": "Memanjangkan berkaitan panjang atau tempoh. Memperlahankan kelajuan pertuturan memberi pendengar lebih masa"
-      },
-      {
-        "original": "menyembur",
-        "answer": "menegaskan",
-        "alternatives": [
-          "menekankan",
-          "mengukuhkan"
-        ],
-        "explanation": "Menyembur bermaksud memancutkan cecair. Menegaskan mesej bermaksud menguatkan mesej yang ingin disampaikan"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-23.webp"
-  },
-  {
-    "id": "a2-24",
-    "component": "A2",
-    "title": "Langkah Tari",
-    "theme": "Budaya dan warisan",
-    "passage": "Tarian tradisional sering menggunakan pergerakan tertentu untuk menyampaikan makna. Dalam latihan tarian tradisional, penari perlu {1} langkah dengan irama muzik. Latihan biasanya bermula pada tempo yang {2} supaya penari dapat mengingati urutan pergerakan. Guru menerangkan {3} di sebalik gerak tangan tertentu. Penari juga {4} jarak sesama mereka supaya persembahan kelihatan teratur. Pada akhir sesi, mereka menonton rakaman untuk mengenal pasti {5} yang masih perlu diperbaik. Latihan dan perbincangan ini membantu mereka memahami sebab setiap pergerakan dilakukan dengan cara tertentu. Ketika menyaksikan persembahan, penonton juga dapat menghargai makna yang disampaikan melalui gerakan. Guru juga boleh meminta penari bergilir-gilir memimpin kumpulan kecil supaya mereka belajar memberikan isyarat dan bergerak seiring dengan rakan.",
-    "questions": [
-      {
-        "original": "memisahkan",
-        "answer": "menyelaraskan",
-        "alternatives": [
-          "menyesuaikan",
-          "menyegerakkan"
-        ],
-        "explanation": "Memisahkan ialah menjadikan sesuatu terasing. Menyelaraskan langkah bermaksud memadankannya dengan irama"
-      },
-      {
-        "original": "pedas",
-        "answer": "perlahan",
-        "alternatives": [
-          "lambat"
-        ],
-        "explanation": "“Pedas” menerangkan rasa. “Tempo perlahan” menerangkan rentak muzik yang tidak laju"
-      },
-      {
-        "original": "tempat",
-        "answer": "makna",
-        "alternatives": [
-          "maksud",
-          "erti"
-        ],
-        "explanation": "Tempat menunjukkan lokasi. Makna ialah perkara yang dilambangkan oleh gerak tangan"
-      },
-      {
-        "original": "menabur",
-        "answer": "menjaga",
-        "alternatives": [
-          "mengekalkan",
-          "mengawal"
-        ],
-        "explanation": "Menabur bermaksud menghamburkan bahan. Menjaga jarak memastikan kedudukan ahli tidak terlalu dekat"
-      },
-      {
-        "original": "peruntukan",
-        "answer": "bahagian",
-        "alternatives": [
-          "gerakan",
-          "pergerakan"
-        ],
-        "explanation": "Peruntukan ialah sesuatu yang ditetapkan untuk suatu tujuan. Bahagian ialah segmen pergerakan yang perlu diperbaik"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-24.webp"
-  },
-  {
-    "id": "a2-25",
-    "component": "A2",
-    "title": "Pameran Sains Sekolah",
-    "theme": "Pembelajaran",
-    "passage": "Pameran sains memberi peluang kepada murid untuk menerangkan hasil penyelidikan mereka. Dalam pameran sains, murid boleh {1} dapatan eksperimen kepada pengunjung dengan menggunakan poster yang disediakan. Rajah yang {2} membantu pengunjung memahami proses yang diuji. Murid juga perlu menyatakan {3} eksperimen, misalnya tempoh ujian yang terlalu singkat untuk mengukur kesan jangka panjang. Apabila pelawat mengemukakan soalan, murid {4} catatan untuk menyemak data sebelum menjawab. Maklum balas pengunjung boleh {5} untuk memperbaik eksperimen. Pada akhir pameran, murid boleh membuat catatan tentang soalan yang kerap ditanya. Soalan tersebut mungkin membantu mereka merancang kajian lanjutan untuk menjawab soalan yang belum terjawab. Mereka boleh memperincikan perubahan yang hendak dibuat pada bahan, tempoh dan kaedah pengukuran sebelum menjalankan percubaan seterusnya.",
-    "questions": [
-      {
-        "original": "menyangkal",
-        "answer": "membentangkan",
-        "alternatives": [
-          "menerangkan",
-          "menyampaikan"
-        ],
-        "explanation": "Menyangkal bermaksud menafikan sesuatu. Membentangkan dapatan bermaksud menerangkannya kepada khalayak"
-      },
-      {
-        "original": "masam",
-        "answer": "jelas",
-        "alternatives": [
-          "ringkas",
-          "terang"
-        ],
-        "explanation": "Masam merujuk rasa. Rajah yang jelas mudah dilihat dan difahami"
-      },
-      {
-        "original": "kelebihan",
-        "answer": "batasan",
-        "alternatives": [
-          "keterbatasan",
-          "kelemahan"
-        ],
-        "explanation": "Kelebihan ialah kekuatan. Batasan ialah kekangan seperti tempoh ujian yang singkat"
-      },
-      {
-        "original": "mengabaikan",
-        "answer": "merujuk",
-        "alternatives": [
-          "meneliti",
-          "menyemak"
-        ],
-        "explanation": "Mengabaikan bermaksud tidak menghiraukan. Merujuk catatan bermaksud menggunakan catatan untuk mendapatkan maklumat"
-      },
-      {
-        "original": "dilenyek",
-        "answer": "digunakan",
-        "alternatives": [
-          "dimanfaatkan"
-        ],
-        "explanation": "Dilenyek bermaksud ditekan hingga penyek. Maklum balas digunakan apabila diambil sebagai panduan"
-      }
-    ],
-    "source": "Latihan asal",
-    "illustration": "assets/a2-25.webp"
-  },
-  {
     "id": "a2-26",
     "component": "A2",
     "title": "Seni Wayang Kulit",
@@ -1424,60 +103,948 @@ const a2Sets = [
     ]
   },
   {
-    "id": "a2-28",
+    "id": "a2-vetted-3",
     "component": "A2",
-    "title": "Manfaat Berkebun",
-    "theme": "Kejiranan",
-    "passage": "Berkebun semakin mendapat perhatian kerana aktiviti ini membawa pelbagai manfaat kepada masyarakat. Ramai orang memanfaatkan {1} kosong di luar rumah atau di balkoni untuk menanam sayur-sayuran dan bunga. Selain mencantikkan persekitaran, berkebun dapat mengurangkan tekanan selepas penat bekerja atau belajar. Aktiviti ini {2} seseorang meluangkan lebih banyak masa di luar rumah sambil menikmati udara segar. Melalui aktiviti ini, seseorang dapat mempelajari cara menjaga tumbuhan dengan {3} serta meningkatkan kemahiran asas dalam bidang pertanian. Tambahan pula, pelbagai bengkel berkebun sering dianjurkan oleh {4} seperti persatuan penduduk untuk menggalakkan lebih ramai orang berkebun. Ada juga sekolah yang menyediakan kebun khas untuk pembelajaran serta {5} aktiviti gotong-royong. Melalui usaha tersebut, kesedaran tentang kepentingan menjaga alam sekitar dapat dipupuk.",
-    "source": "Bahan yang dibekalkan",
-    "illustration": "assets/a1-15.webp",
+    "title": "Warisan Seni Batik",
+    "theme": "Latihan G3",
+    "passage": "Batik merupakan warisan budaya yang amat bernilai dalam masyarakat Melayu. Proses menghasilkan batik memerlukan pelbagai {1} seperti kain putih, lilin dan pewarna khas. Kebanyakan kain batik pula {2} bunga-bungaan serta unsur alam semula jadi. Kini, industri batik semakin berkembang selaras dengan perubahan trend fesyen yang {3} berlaku. Pelbagai rekaan baharu diperkenalkan untuk {4} kehendak pengguna yang semakin pelbagai. Oleh itu, usaha mempromosikan batik perlu diteruskan agar warisan ini tidak {5} ditelan zaman. Dengan sokongan semua pihak, seni batik dapat terus dipelihara dan diwariskan kepada generasi akan datang.",
     "questions": [
       {
-        "original": "kolong",
-        "answer": "ruang",
-        "alternatives": [
-          "tempat",
-          "kawasan"
-        ],
-        "explanation": "“Kolong” merujuk ruang di bawah sesuatu binaan. “Ruang” sesuai untuk kawasan kosong di luar rumah atau di balkoni"
+        "original": "alat",
+        "answer": "bahan",
+        "alternatives": [],
+        "explanation": "Alat digunakan untuk membuat sesuatu, manakala kain, lilin dan pewarna ialah bahan",
+        "wordClass": "Kata nama"
       },
       {
-        "original": "menyuruh",
-        "answer": "menggalakkan",
+        "original": "berwarna",
+        "answer": "bermotif",
         "alternatives": [
-          "mendorong"
+          "bercorak"
         ],
-        "explanation": "“Menggalakkan” menunjukkan aktiviti berkebun mendorong seseorang berada di luar rumah. “Menyuruh” membawa maksud memberikan arahan"
+        "explanation": "Bunga-bungaan merujuk motif atau corak, bukan warna",
+        "wordClass": "Kata kerja"
       },
       {
-        "original": "kasar",
-        "answer": "sempurna",
+        "original": "deras",
+        "answer": "pesat",
         "alternatives": [
-          "baik",
-          "betul",
-          "cermat",
-          "teliti"
+          "cepat"
         ],
-        "explanation": "“Sempurna” menerangkan penjagaan yang dilakukan dengan baik. “Kasar” kurang sesuai dengan cara tumbuhan harus dijaga"
+        "explanation": "Deras biasanya berkaitan aliran, manakala pesat menggambarkan perubahan yang cepat",
+        "wordClass": "Kata adjektif"
       },
       {
-        "original": "pelanggan",
-        "answer": "pertubuhan",
-        "alternatives": [
-          "organisasi",
-          "badan"
-        ],
-        "explanation": "“Pertubuhan” sesuai kerana persatuan penduduk ialah badan yang boleh menganjurkan bengkel. “Pelanggan” merujuk orang yang mendapatkan barang atau perkhidmatan"
+        "original": "mengikuti",
+        "answer": "memenuhi",
+        "alternatives": [],
+        "explanation": "Kehendak pengguna dipenuhi, bukan diikuti semata-mata",
+        "wordClass": "Kata kerja"
       },
       {
-        "original": "membubarkan",
-        "answer": "menganjurkan",
+        "original": "merosot",
+        "answer": "hilang",
         "alternatives": [
-          "mengadakan",
-          "mengendalikan"
+          "lenyap",
+          "luput"
         ],
-        "explanation": "“Menganjurkan” bermaksud mengadakan aktiviti. “Membubarkan” bermaksud menghentikan atau memecahkan sesuatu kumpulan"
+        "explanation": "Merosot menunjukkan penurunan, manakala hilang menggambarkan warisan yang tidak lagi diamalkan; sesuai dengan rangkai kata ditelan zaman",
+        "wordClass": "Kata kerja"
       }
-    ]
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-4",
+    "component": "A2",
+    "title": "Keistimewaan Burung Hantu",
+    "theme": "Latihan G3",
+    "passage": "Burung hantu memiliki wajah yang menggerunkan. Namun, burung ini memiliki banyak kelebihan jika {1} dengan burung lain. {2} burung ini ketika menerkam mangsa dengan pantas begitu mengagumkan. Deria penglihatannya begitu {3} sekalipun pada waktu malam yang gelap-gelita. Kelebihan inilah yang digunakan untuk {4} mangsanya secara sembunyi-sembunyi dari jauh. Satu lagi keistimewaannya ialah {5} mengesan jenis mangsa pada waktu malam, seperti ular, arnab dan tikus. Keadaan itu memudahkannya membuat persediaan menyerang mangsa kerana setiap jenis mangsa mempunyai cara mengelakkan serangan yang berlainan.",
+    "questions": [
+      {
+        "original": "disamakan",
+        "answer": "dibandingkan",
+        "alternatives": [],
+        "explanation": "Disamakan menyatakan persamaan, sedangkan dibandingkan menilai perbezaan atau persamaan",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "keterampilan",
+        "answer": "ketangkasan",
+        "alternatives": [
+          "kelincahan",
+          "kecekapan"
+        ],
+        "explanation": "Ketangkasan merujuk kepantasan pergerakan yang teruji",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "peka",
+        "answer": "tajam",
+        "alternatives": [],
+        "explanation": "Penglihatan tajam merujuk kemampuan melihat dengan jelas",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "memantau",
+        "answer": "mengintip",
+        "alternatives": [
+          "menghendap"
+        ],
+        "explanation": "Mengintip menggambarkan pemerhatian secara tersembunyi bagi memburu",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "kelayakan",
+        "answer": "kebolehan",
+        "alternatives": [
+          "kemampuan",
+          "keupayaan"
+        ],
+        "explanation": "Kebolehan ialah kemampuan melakukan sesuatu, bukan kelayakan formal",
+        "wordClass": "Kata nama"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-5",
+    "component": "A2",
+    "title": "Belanja dalam Talian",
+    "theme": "Latihan G3",
+    "passage": "Berbelanja dalam talian merupakan amalan yang meluas dewasa ini. Dengan adanya {1} ini, pembeli tidak lagi harus keluar rumah untuk mencari barang yang diingini. Dengan beberapa klik sahaja, mereka dapat membeli pelbagai produk di {2} dalam talian. Selain itu, pembeli boleh {3} harga daripada pelbagai penjual sebelum membuat pilihan. Mereka dapat menemukan tawaran yang {4} dengan peruntukan kewangan mereka. Namun, ada juga kebimbangan tentang perbelanjaan dalam talian. Risiko penipuan, kebocoran data peribadi dan produk palsu merupakan beberapa {5} yang dihadapi oleh pembeli. Oleh itu, penting bagi pembeli untuk berhati-hati supaya tidak tertipu.",
+    "questions": [
+      {
+        "original": "kemewahan",
+        "answer": "kemudahan",
+        "alternatives": [],
+        "explanation": "Kemudahan memudahkan urusan, manakala kemewahan berkaitan kehidupan serba mewah",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "kawasan",
+        "answer": "pasaran",
+        "alternatives": [],
+        "explanation": "Pasaran merujuk tempat atau sistem jual beli",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "menyamakan",
+        "answer": "membandingkan",
+        "alternatives": [],
+        "explanation": "Membandingkan harga membantu menilai perbezaan tawaran",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "setara",
+        "answer": "sesuai",
+        "alternatives": [
+          "sepadan"
+        ],
+        "explanation": "Setara menunjukkan taraf yang sama, sementara sesuai menunjukkan padanan harga dengan peruntukan",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "malapetaka",
+        "answer": "masalah",
+        "alternatives": [
+          "isu"
+        ],
+        "explanation": "Masalah merujuk kesukaran yang boleh dihadapi, tidak semestinya bencana besar",
+        "wordClass": "Kata nama"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-6",
+    "component": "A2",
+    "title": "Kesantunan Digital",
+    "theme": "Latihan G3",
+    "passage": "Dalam era digital ini, remaja menggunakan pelbagai aplikasi media sosial untuk berkomunikasi dengan rakan sebaya. Setiap patah perkataan yang ditaip meninggalkan {1} yang besar kepada emosi penerima. Kepekaan terhadap perasaan orang lain perlu dititikberatkan sebelum menekan butang hantar. Penyebaran maklumat yang tidak sahih atau komen yang berbaur sindiran boleh {2} ketegangan dalam persahabatan. Remaja seharusnya mempunyai {3} yang matang untuk membezakan gurauan dengan penghinaan. Penggunaan bahasa yang sopan menunjukkan peribadi mulia, malah mewujudkan {4} siber yang harmonis. Jika kesantunan digital diabaikan, nama baik seseorang remaja mungkin {5}. Oleh itu, setiap individu harus bertanggungjawab atas tindakannya di alam maya.",
+    "questions": [
+      {
+        "original": "kuasa",
+        "answer": "kesan",
+        "alternatives": [
+          "impak"
+        ],
+        "explanation": "Kesan ialah akibat sesuatu tindakan terhadap emosi",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "mencipta",
+        "answer": "mencetuskan",
+        "alternatives": [
+          "menimbulkan",
+          "menyebabkan"
+        ],
+        "explanation": "Mencetuskan menunjukkan bermulanya ketegangan akibat perbuatan",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "pendapat",
+        "answer": "pertimbangan",
+        "alternatives": [],
+        "explanation": "Pertimbangan ialah penilaian yang dibuat sebelum mengambil tindakan",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "iklim",
+        "answer": "suasana",
+        "alternatives": [
+          "persekitaran"
+        ],
+        "explanation": "Iklim biasanya merujuk keadaan cuaca; suasana menggambarkan keadaan pergaulan di alam siber",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "hancur",
+        "answer": "tercemar",
+        "alternatives": [
+          "terjejas"
+        ],
+        "explanation": "Nama baik tercemar apabila reputasinya menjadi buruk",
+        "wordClass": "Kata adjektif"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-7",
+    "component": "A2",
+    "title": "Memilih Sahabat",
+    "theme": "Latihan G3",
+    "passage": "Sahabat memainkan peranan yang {1} dalam kehidupan seseorang. Sahabat diperlukan untuk {2} kebosanan dan berkongsi pengalaman hidup. Sesetengah orang hanya mempunyai seorang sahabat akrab, manakala ada yang mempunyai ramai sahabat karib. Namun begitu, beberapa {3} perlu dipertimbangkan dalam memilih sahabat kerana pilihan yang salah boleh menjejaskan {4} depan seseorang. Oleh yang demikian, seseorang harus {5} apabila memilih sahabat supaya tidak mudah terpengaruh oleh perbuatan buruk. Sahabat yang dipilih semestinya memiliki sifat terpuji untuk dicontohi. Seorang sahabat yang mementingkan nilai persahabatan yang murni dapat memberikan sokongan ketika seseorang menghadapi kehidupan yang semakin mencabar.",
+    "questions": [
+      {
+        "original": "terkemuka",
+        "answer": "penting",
+        "alternatives": [
+          "utama"
+        ],
+        "explanation": "Terkemuka menggambarkan seseorang yang terkenal; penting menerangkan besarnya peranan sahabat",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "menamatkan",
+        "answer": "menghilangkan",
+        "alternatives": [
+          "mengurangkan"
+        ],
+        "explanation": "Menamatkan merujuk pengakhiran kegiatan; menghilangkan kebosanan ialah mengatasi perasaan bosan",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "isu",
+        "answer": "perkara",
+        "alternatives": [
+          "faktor"
+        ],
+        "explanation": "Perkara dan faktor merujuk aspek yang perlu dipertimbangkan",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "tempoh",
+        "answer": "masa",
+        "alternatives": [],
+        "explanation": "Masa depan merujuk kehidupan yang akan datang",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "cermat",
+        "answer": "berhati-hati",
+        "alternatives": [
+          "berwaspada"
+        ],
+        "explanation": "Berhati-hati menekankan perlunya waspada terhadap pengaruh buruk",
+        "wordClass": "Kata kerja"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-8",
+    "component": "A2",
+    "title": "Tekanan Emosi dalam Keluarga",
+    "theme": "Latihan G3",
+    "passage": "Ada kanak-kanak yang mengalami tekanan emosi dalam kehidupan seharian. Hal ini {1} apabila mereka mendapatkan bantuan bagi menghadapi masalah yang berlaku. Tekanan itu boleh menjadi semakin {2} apabila masalah berlarutan. Kanak-kanak terdedah kepada tekanan emosi apabila masyarakat hidup {3} untuk mengejar kecemerlangan. Keluarga hari ini pula berhadapan dengan tekanan sosial. Antaranya ialah {4} dalam corak kehidupan keluarga apabila ahli keluarga tinggal berjauhan. Keadaan ini boleh diburukkan lagi dengan konflik yang {5} oleh ibu bapa yang bekerja. Ibu bapa mungkin berdepan dengan dilema sama ada mahu memberikan keutamaan kepada kerjaya atau keluarga. Sokongan dan komunikasi dalam keluarga amat diperlukan.",
+    "questions": [
+      {
+        "original": "terlihat",
+        "answer": "terbukti",
+        "alternatives": [
+          "terserlah"
+        ],
+        "explanation": "Terbukti menunjukkan sesuatu keadaan disokong oleh petunjuk",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "hebat",
+        "answer": "serius",
+        "alternatives": [
+          "berat"
+        ],
+        "explanation": "Serius menggambarkan tahap masalah yang membimbangkan",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "berkejar-kejar",
+        "answer": "berlumba-lumba",
+        "alternatives": [
+          "bersaing"
+        ],
+        "explanation": "Berlumba-lumba menggambarkan persaingan mencapai sesuatu",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "pertukaran",
+        "answer": "perubahan",
+        "alternatives": [],
+        "explanation": "Perubahan ialah peralihan corak kehidupan",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "dirasai",
+        "answer": "dihadapi",
+        "alternatives": [
+          "dialami"
+        ],
+        "explanation": "Konflik dihadapi apabila seseorang berdepan dengan masalah",
+        "wordClass": "Kata kerja"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-9",
+    "component": "A2",
+    "title": "Identiti Melayu Singapura",
+    "theme": "Latihan G3",
+    "passage": "Masyarakat Melayu Singapura mempunyai identiti yang unik. Pada zaman dahulu, nenek moyang kita telah {1} ke Kota Singa untuk mencari rezeki dan membina kehidupan baharu. Walaupun hidup dalam masyarakat {2} yang terdiri daripada pelbagai kaum, masyarakat Melayu tetap berusaha mengekalkan {3} resam yang diwarisi turun-temurun. Keputusan demi kepentingan bersama sering dicapai melalui {4} antara anggota masyarakat. {5} perpaduan ini menjadi pemangkin kepada keharmonian negara. Usaha mengenali budaya kaum lain pula membuka peluang untuk memupuk sikap saling menghormati. Hubungan antara kaum yang terjalin erat dapat membina masyarakat yang aman dan berbudi bahasa.",
+    "questions": [
+      {
+        "original": "berkunjung",
+        "answer": "berhijrah",
+        "alternatives": [
+          "berpindah"
+        ],
+        "explanation": "Berkunjung ialah melawat sementara; berhijrah ialah berpindah untuk membina kehidupan",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "beragam",
+        "answer": "majmuk",
+        "alternatives": [],
+        "explanation": "Majmuk menggambarkan masyarakat yang terdiri daripada pelbagai kaum",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "hukum",
+        "answer": "adat",
+        "alternatives": [],
+        "explanation": "Adat resam ialah amalan tradisi masyarakat",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "perjanjian",
+        "answer": "muafakat",
+        "alternatives": [
+          "persepakatan"
+        ],
+        "explanation": "Muafakat merujuk persetujuan yang dicapai melalui perbincangan",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "jiwa",
+        "answer": "semangat",
+        "alternatives": [],
+        "explanation": "Semangat perpaduan merujuk dorongan untuk bersatu",
+        "wordClass": "Kata nama"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-10",
+    "component": "A2",
+    "title": "Buah dan Sayur",
+    "theme": "Latihan G3",
+    "passage": "Buah dan sayur mengandungi banyak khasiat. Kedua-duanya merupakan komponen penting dalam pemakanan untuk menjaga {1} tubuh. Dengan mengamalkan pemakanan seimbang, kita dapat membantu {2} diri daripada masalah kesihatan. Selain itu, amalan makan buah dan sayur merupakan sebahagian daripada gaya hidup sihat yang membantu {3} risiko penyakit tertentu, termasuk penyakit yang {4} atau kronik. Namun begitu, masih ada remaja yang tidak menganggap {5} buah dan sayur sebagai amalan penting. Oleh itu, ibu bapa dan guru perlu memainkan peranan untuk mendidik serta menggalakkan remaja supaya mengamalkan pemakanan seimbang dalam kehidupan seharian. Tabiat ini wajar dipupuk sejak kecil.",
+    "questions": [
+      {
+        "original": "kesegaran",
+        "answer": "kesihatan",
+        "alternatives": [],
+        "explanation": "Kesegaran ialah rasa segar, manakala kesihatan tubuh ialah keadaan fizikal yang baik",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "memelihara",
+        "answer": "melindungi",
+        "alternatives": [],
+        "explanation": "Melindungi diri daripada masalah ialah mencegah bahaya",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "menangguhkan",
+        "answer": "mengurangkan",
+        "alternatives": [],
+        "explanation": "Risiko dikurangkan, bukan sekadar ditangguhkan",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "berat",
+        "answer": "serius",
+        "alternatives": [],
+        "explanation": "Serius menggambarkan tahap penyakit yang membimbangkan",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "pemilikan",
+        "answer": "pengambilan",
+        "alternatives": [
+          "pemakanan"
+        ],
+        "explanation": "Pengambilan merujuk perbuatan memakan buah dan sayur",
+        "wordClass": "Kata nama"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-11",
+    "component": "A2",
+    "title": "Kemahiran AI",
+    "theme": "Latihan G3",
+    "passage": "Perkembangan kecerdasan buatan (AI) membawa perubahan dalam pelbagai sektor, termasuk kewangan dan {1} kesihatan. Teknologi ini berpotensi membantu meningkatkan {2} pengeluaran dan mengubah cara kehidupan manusia. Namun begitu, Singapura tidak boleh bertindak dengan rasa takut. Jika ketidakpastian dibiarkan menghalang usaha pembaharuan, kedudukan negara dalam persaingan ekonomi mungkin menjadi semakin {3}. Oleh itu, pelbagai bentuk {4} dan skim pembelajaran dapat membantu pekerja menyesuaikan diri dengan ekonomi yang memanfaatkan AI. Melalui kursus yang sepadan dengan {5} kemahiran kerja, rakyat dapat menguasai pengetahuan baharu. Persediaan tersebut penting agar pekerja mampu menggunakan AI secara berkesan.",
+    "questions": [
+      {
+        "original": "pencegahan",
+        "answer": "penjagaan",
+        "alternatives": [],
+        "explanation": "Penjagaan kesihatan merangkumi usaha menyokong kesihatan",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "semangat",
+        "answer": "daya",
+        "alternatives": [
+          "produktiviti"
+        ],
+        "explanation": "Daya pengeluaran ialah kemampuan menghasilkan sesuatu",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "longgar",
+        "answer": "goyah",
+        "alternatives": [
+          "lemah"
+        ],
+        "explanation": "Longgar biasanya merujuk ikatan yang tidak ketat; goyah menggambarkan kedudukan ekonomi yang tidak mantap",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "galakan",
+        "answer": "sokongan",
+        "alternatives": [
+          "bantuan"
+        ],
+        "explanation": "Sokongan merujuk bantuan yang disediakan melalui skim",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "kemahuan",
+        "answer": "keperluan",
+        "alternatives": [],
+        "explanation": "Keperluan berkaitan kemahiran yang diperlukan oleh pekerjaan",
+        "wordClass": "Kata nama"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-12",
+    "component": "A2",
+    "title": "Keladi Ungu",
+    "theme": "Latihan G3",
+    "passage": "Keladi ungu semakin mendapat perhatian sebagai makanan tradisional yang mempunyai nilai pemakanan. Dahulunya, keladi ungu sering {1} sebagai makanan kampung dan kurang mendapat {2} dalam hidangan harian generasi muda. Namun, perubahan gaya hidup dan kesedaran tentang pemakanan telah mengangkat semula populariti keladi ungu. Kini, pelbagai hidangan dan minuman berasaskan keladi diperkenalkan dengan {3} yang menarik. Warna ungu itu berpunca daripada kandungan antosianin, sejenis antioksidan. Keladi ungu turut mengandungi pelbagai {4}. Kepelbagaian hidangan ini menjadikan makanan tradisional lebih {5} bagi golongan muda. Amalan menikmati makanan tradisional secara sederhana dapat membantu mengekalkan warisan makanan.",
+    "questions": [
+      {
+        "original": "terasa",
+        "answer": "dianggap",
+        "alternatives": [
+          "dikenali"
+        ],
+        "explanation": "Dianggap merujuk persepsi terhadap makanan",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "galakan",
+        "answer": "sambutan",
+        "alternatives": [
+          "perhatian"
+        ],
+        "explanation": "Galakan ialah dorongan, manakala sambutan ialah penerimaan atau minat masyarakat",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "corak",
+        "answer": "rekaan",
+        "alternatives": [
+          "persembahan"
+        ],
+        "explanation": "Rekaan atau persembahan hidangan menunjukkan cara hidangan ditampilkan",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "protein",
+        "answer": "khasiat",
+        "alternatives": [
+          "nutrien",
+          "zat"
+        ],
+        "explanation": "Khasiat merangkumi pelbagai manfaat pemakanan, tidak terhad kepada protein",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "rancak",
+        "answer": "menarik",
+        "alternatives": [
+          "memikat"
+        ],
+        "explanation": "Menarik menggambarkan minat terhadap makanan, bukan kerancakan kegiatan",
+        "wordClass": "Kata adjektif"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-13",
+    "component": "A2",
+    "title": "Kesejahteraan Siber",
+    "theme": "Latihan G3",
+    "passage": "Kesejahteraan siber penting dalam kehidupan remaja masa kini. Penggunaan teknologi yang {1} boleh menjejaskan kesihatan mental. Oleh itu, remaja perlu mengawal masa penggunaan peranti dan {2} masa antara aktiviti dalam talian dengan aktiviti di luar. Kesejahteraan siber juga melibatkan keselamatan diri seperti melindungi {3} peribadi dan mengelakkan buli siber. Remaja perlu {4} maklumat sebelum berkongsi sesuatu di media sosial supaya berita palsu tidak tersebar. Bimbingan ibu bapa dan guru penting untuk memastikan teknologi digunakan secara {5}. Jelaslah bahawa kesejahteraan siber membantu remaja hidup lebih sihat dan selamat dalam dunia digital hari ini.",
+    "questions": [
+      {
+        "original": "berkekalan",
+        "answer": "berlebihan",
+        "alternatives": [
+          "melampau"
+        ],
+        "explanation": "Berlebihan merujuk penggunaan melebihi batas yang wajar",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "membelahkan",
+        "answer": "membahagikan",
+        "alternatives": [
+          "mengagihkan"
+        ],
+        "explanation": "Membahagikan masa bermaksud memperuntukkan masa untuk pelbagai kegiatan",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "bahan",
+        "answer": "maklumat",
+        "alternatives": [
+          "butiran"
+        ],
+        "explanation": "Maklumat peribadi ialah data yang perlu dilindungi",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "membaca",
+        "answer": "menyemak",
+        "alternatives": [
+          "mengesahkan",
+          "meneliti"
+        ],
+        "explanation": "Menyemak maklumat membantu menentukan kesahihannya sebelum berkongsi",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "awas",
+        "answer": "bijak",
+        "alternatives": [
+          "berhemah"
+        ],
+        "explanation": "Bijak atau berhemah menggambarkan penggunaan yang wajar",
+        "wordClass": "Kata adjektif"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-14",
+    "component": "A2",
+    "title": "Cabaran Inflasi",
+    "theme": "Latihan G3",
+    "passage": "Inflasi merupakan isu ekonomi yang mendapat perhatian di seluruh dunia. Inflasi merujuk kenaikan harga barang dan perkhidmatan secara berterusan yang boleh menjejaskan kuasa beli rakyat. Pengurusan kewangan yang cekap dan strategi yang baik diperlukan untuk {1} masalah ini. Inflasi boleh menimbulkan pelbagai {2} ekonomi serta menjejaskan kos sara hidup. Selain itu, inflasi boleh {3} jurang sosial kerana golongan berpendapatan rendah mungkin lebih terkesan. Pada {4} antarabangsa, kadar inflasi dibandingkan antara negara bagi menilai perkembangan ekonomi. Usaha mengekalkan kestabilan harga penting untuk melindungi rakyat daripada kesan inflasi yang {5}. Secara keseluruhannya, inflasi merupakan cabaran yang memerlukan kesedaran dan tindakan bersama.",
+    "questions": [
+      {
+        "original": "mengendalikan",
+        "answer": "menangani",
+        "alternatives": [
+          "mengatasi",
+          "mengurus"
+        ],
+        "explanation": "Menangani masalah bermaksud mengambil langkah menghadapinya",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "kekusutan",
+        "answer": "masalah",
+        "alternatives": [
+          "isu",
+          "kesukaran"
+        ],
+        "explanation": "Kekusutan biasanya merujuk keadaan bercelaru; masalah ekonomi ialah kesukaran yang perlu ditangani",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "menaikkan",
+        "answer": "meningkatkan",
+        "alternatives": [
+          "melebarkan"
+        ],
+        "explanation": "Meningkatkan jurang bermaksud menjadikannya semakin besar",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "tingkat",
+        "answer": "peringkat",
+        "alternatives": [
+          "tahap"
+        ],
+        "explanation": "Peringkat antarabangsa merujuk lingkungan antara negara",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "besar",
+        "answer": "buruk",
+        "alternatives": [
+          "negatif"
+        ],
+        "explanation": "Buruk menggambarkan kesan yang memudaratkan rakyat",
+        "wordClass": "Kata adjektif"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-15",
+    "component": "A2",
+    "title": "Kurangkan Penggunaan Plastik",
+    "theme": "Latihan G3",
+    "passage": "Penggunaan plastik dalam kehidupan seharian semakin lumrah. Ramai antara kita tidak menyedari bahawa sesetengah bahan plastik sukar terurai dan boleh {1} alam sekitar apabila dibuang merata-rata. Keadaan ini memberikan kesan {2} kepada hidupan laut dan kebersihan kawasan sekitar. Oleh itu, orang ramai perlu memainkan {3} penting dalam menjaga kebersihan bumi. Kita harus mengurangkan penggunaan plastik sekali guna dengan {4} beg guna semula ketika membeli-belah. Langkah ini dapat meningkatkan kesedaran masyarakat tentang kepentingan menjaga kebersihan alam sekitar serta mengubah {5} penggunaan bahan yang sukar terurai. Melalui usaha bersama, alam sekitar dapat terus dipelihara demi kesejahteraan generasi akan datang.",
+    "questions": [
+      {
+        "original": "mengotorkan",
+        "answer": "mencemarkan",
+        "alternatives": [
+          "menjejaskan"
+        ],
+        "explanation": "Mencemarkan merujuk pencemaran alam sekitar oleh sisa",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "hodoh",
+        "answer": "buruk",
+        "alternatives": [
+          "negatif"
+        ],
+        "explanation": "Buruk menggambarkan kesan yang memudaratkan",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "watak",
+        "answer": "peranan",
+        "alternatives": [],
+        "explanation": "Peranan merujuk sumbangan seseorang dalam usaha bersama",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "menjunjung",
+        "answer": "membawa",
+        "alternatives": [],
+        "explanation": "Membawa beg ialah membawanya semasa membeli-belah, bukan meletakkannya di atas kepala",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "perangai",
+        "answer": "tabiat",
+        "alternatives": [
+          "amalan"
+        ],
+        "explanation": "Tabiat merujuk amalan penggunaan yang dilakukan secara berulang",
+        "wordClass": "Kata nama"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-16",
+    "component": "A2",
+    "title": "Padanan Warna Pakaian",
+    "theme": "Latihan G3",
+    "passage": "Penampilan seseorang bukan sahaja dipengaruhi oleh gaya pakaian, tetapi juga pilihan warna yang dipakai. Warna {1} kesan visual tersendiri. Warna yang dipilih dengan teliti mampu menyerlahkan penampilan seseorang dan memberikan kesan yang positif terhadap keyakinan diri. Oleh itu, keseimbangan dalam pemilihan warna penting agar penampilan {2} semula jadi. Memahami warna yang {3} dengan tona kulit ialah kemahiran yang berguna dalam dunia fesyen. Warna yang harmoni dengan kulit dapat {4} seri wajah. Sebaliknya, warna yang kurang sepadan mungkin memberikan {5} visual yang kurang diingini seperti menjadikan wajah kelihatan kusam. Pemilihan warna yang tepat membantu meningkatkan keyakinan seseorang.",
+    "questions": [
+      {
+        "original": "menyimpan",
+        "answer": "mempunyai",
+        "alternatives": [
+          "memiliki"
+        ],
+        "explanation": "Menyimpan bermaksud meletakkan sesuatu untuk kegunaan kemudian; mempunyai kesan visual merujuk ciri warna",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "terpampang",
+        "answer": "kelihatan",
+        "alternatives": [
+          "tampak"
+        ],
+        "explanation": "Kelihatan merujuk penampilan yang dilihat",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "betul",
+        "answer": "sesuai",
+        "alternatives": [
+          "sepadan"
+        ],
+        "explanation": "Sesuai merujuk padanan antara warna dengan tona kulit",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "membesarkan",
+        "answer": "menyerlahkan",
+        "alternatives": [
+          "menonjolkan"
+        ],
+        "explanation": "Membesarkan bermaksud menambah saiz, manakala menyerlahkan bermaksud menampakkan seri wajah",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "akibat",
+        "answer": "kesan",
+        "alternatives": [],
+        "explanation": "Kesan visual ialah perubahan yang dilihat pada penampilan",
+        "wordClass": "Kata nama"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-17",
+    "component": "A2",
+    "title": "Penggunaan Peranti di Sekolah",
+    "theme": "Latihan G3",
+    "passage": "Penggunaan telefon dan jam tangan pintar semasa waktu sekolah memerlukan garis panduan yang jelas. Langkah ini termasuk penggunaan peranti di luar waktu {1}, seperti waktu rehat dan kegiatan kokurikulum. Garis panduan itu bertujuan untuk {2} tabiat penggunaan skrin yang lebih sihat dalam kalangan pelajar. Peranti pelajar boleh {3} di tempat yang ditetapkan atau di dalam beg sepanjang waktu tertentu. Penggunaan peranti yang {4} boleh mengalihkan tumpuan pelajar daripada kegiatan pembelajaran dan pergaulan dengan rakan sebaya. Apabila pelajar {5} peraturan yang ditetapkan, mereka dapat memanfaatkan masa untuk belajar dan berinteraksi. Penggunaan teknologi secara berhemah perlu dipupuk secara konsisten.",
+    "questions": [
+      {
+        "original": "penilaian",
+        "answer": "pembelajaran",
+        "alternatives": [
+          "pengajaran",
+          "kelas"
+        ],
+        "explanation": "Pembelajaran merujuk waktu kegiatan belajar, bukan penilaian semata-mata",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "mengajar",
+        "answer": "memupuk",
+        "alternatives": [
+          "menanam"
+        ],
+        "explanation": "Memupuk tabiat ialah membentuknya secara beransur-ansur",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "dikawal",
+        "answer": "disimpan",
+        "alternatives": [],
+        "explanation": "Disimpan bermaksud diletakkan di tempat yang ditentukan",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "berterusan",
+        "answer": "berlebihan",
+        "alternatives": [
+          "melampau"
+        ],
+        "explanation": "Berlebihan menggambarkan penggunaan yang melampaui batas wajar",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "melihat",
+        "answer": "mematuhi",
+        "alternatives": [
+          "mengikuti",
+          "menturuti"
+        ],
+        "explanation": "Mematuhi peraturan ialah menjalankan kehendak peraturan",
+        "wordClass": "Kata kerja"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-18",
+    "component": "A2",
+    "title": "Bahasa Melayu di Rantau Ini",
+    "theme": "Latihan G3",
+    "passage": "Bahasa Melayu merupakan salah satu bahasa utama di Asia Tenggara dan memainkan peranan penting dalam komunikasi serantau. Bahasa ini digunakan secara {1} di negara seperti Malaysia, Indonesia, Brunei dan Singapura. Selain itu, bahasa Melayu turut menjadi medium perpaduan yang {2} masyarakat berbilang kaum dan budaya. Kepentingannya terserlah dalam bidang pendidikan, pentadbiran dan perdagangan. Bahasa ini juga memudahkan {3} diplomatik serta kerjasama ekonomi antara negara. Dengan {4} globalisasi, usaha memartabatkan bahasa Melayu perlu dipergiat supaya terus {5} dengan keperluan dunia masa kini dan mampu bersaing di peringkat antarabangsa. Usaha ini penting untuk memperkukuh identiti serantau.",
+    "questions": [
+      {
+        "original": "membesar",
+        "answer": "meluas",
+        "alternatives": [],
+        "explanation": "Meluas menggambarkan penggunaan di pelbagai tempat",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "mengumpulkan",
+        "answer": "menyatukan",
+        "alternatives": [
+          "menghubungkan"
+        ],
+        "explanation": "Menyatukan masyarakat menekankan perpaduan, bukan mengumpulkan orang secara fizikal",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "kaitan",
+        "answer": "hubungan",
+        "alternatives": [],
+        "explanation": "Hubungan diplomatik ialah interaksi rasmi antara negara",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "pembangunan",
+        "answer": "perkembangan",
+        "alternatives": [
+          "kemajuan"
+        ],
+        "explanation": "Perkembangan globalisasi merujuk perubahan yang berterusan",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "sepadan",
+        "answer": "relevan",
+        "alternatives": [
+          "sesuai"
+        ],
+        "explanation": "Sepadan merujuk padanan dua perkara; relevan merujuk keterkaitan dengan tuntutan semasa",
+        "wordClass": "Kata adjektif"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-19",
+    "component": "A2",
+    "title": "Tarian Melayu",
+    "theme": "Latihan G3",
+    "passage": "Tarian Melayu merupakan kegiatan seni yang menggabungkan muzik dan pergerakan tubuh. Selain menyokong kecergasan, tarian Melayu dapat {1} jati diri dan penghargaan terhadap warisan {2}. Melalui tarian seperti zapin dan inang, seseorang dapat mempelajari nilai kesopanan serta pergerakan yang {3} dan sopan. Tarian Melayu juga dapat membantu {4} mobiliti seseorang kerana gerakan yang mengikut irama memerlukan keseimbangan {5}. Oleh itu, banyak manfaat dapat diraih daripada penyertaan dalam tarian Melayu. Kegiatan ini turut membuka peluang kepada peserta untuk bergaul, meningkatkan keyakinan diri dan memupuk rasa bangga terhadap warisan masyarakat sendiri.",
+    "questions": [
+      {
+        "original": "membesarkan",
+        "answer": "memperkukuh",
+        "alternatives": [
+          "membina",
+          "mengukuhkan"
+        ],
+        "explanation": "Memperkukuh jati diri bermaksud menjadikan identiti lebih mantap",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "bahasa",
+        "answer": "budaya",
+        "alternatives": [],
+        "explanation": "Tarian merupakan warisan budaya, bukan khusus warisan bahasa",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "cermat",
+        "answer": "halus",
+        "alternatives": [
+          "lembut"
+        ],
+        "explanation": "Halus menggambarkan pergerakan yang lembut dan sopan",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "menaikkan",
+        "answer": "meningkatkan",
+        "alternatives": [
+          "memperbaik"
+        ],
+        "explanation": "Meningkatkan mobiliti bermaksud memperbaik keupayaan bergerak",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "diri",
+        "answer": "badan",
+        "alternatives": [
+          "tubuh"
+        ],
+        "explanation": "Keseimbangan badan merujuk kemampuan mengawal kedudukan tubuh",
+        "wordClass": "Kata nama"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-20",
+    "component": "A2",
+    "title": "Menangani Berita Palsu",
+    "theme": "Latihan G3",
+    "passage": "Setiap warga Singapura memainkan peranan dalam memerangi berita palsu. Undang-undang yang digubal bagi menangani {1} palsu perlu disokong dengan usaha setiap warga agar lebih berkesan dalam memberikan {2} kepada masyarakat daripada ancaman ini. Barisan pertahanan yang paling {3} ialah warga dan pengguna Internet yang boleh {4} maklumat palsu daripada maklumat benar. Kebolehpercayaan media sosial bergantung pada sikap penggunanya. Oleh itu, usaha {5} kecelikan media dan digital perlu diberikan penekanan. Tiada penyelesaian mudah bagi masalah ini selain amalan penggunaan Internet yang bertanggungjawab. Setiap pengguna harus menyemak kesahihan maklumat sebelum menyebarkannya kepada orang lain.",
+    "questions": [
+      {
+        "original": "cerita",
+        "answer": "berita",
+        "alternatives": [
+          "maklumat"
+        ],
+        "explanation": "Cerita merujuk kisah; berita palsu merujuk maklumat yang disampaikan sebagai laporan tetapi tidak benar",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "pengawalan",
+        "answer": "perlindungan",
+        "alternatives": [],
+        "explanation": "Perlindungan merujuk usaha menjaga masyarakat daripada ancaman",
+        "wordClass": "Kata nama"
+      },
+      {
+        "original": "genting",
+        "answer": "penting",
+        "alternatives": [
+          "utama"
+        ],
+        "explanation": "Genting menggambarkan situasi kritikal; penting menerangkan kedudukan barisan pertahanan",
+        "wordClass": "Kata adjektif"
+      },
+      {
+        "original": "mengenali",
+        "answer": "membezakan",
+        "alternatives": [],
+        "explanation": "Membezakan menunjukkan kemampuan menentukan perbezaan antara maklumat benar dengan palsu",
+        "wordClass": "Kata kerja"
+      },
+      {
+        "original": "meneguhkan",
+        "answer": "meningkatkan",
+        "alternatives": [
+          "memperkukuh"
+        ],
+        "explanation": "Meneguhkan merujuk menguatkan sesuatu; meningkatkan kecelikan bermaksud menambah tahap kemahiran",
+        "wordClass": "Kata kerja"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
   }
 ];

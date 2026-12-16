@@ -2,12 +2,12 @@ const components = {
   a1: {
     title: 'A1: Melengkapkan Teks',
     description: 'Pilih perkataan yang paling sesuai mengikut konteks.',
-    sets: [25, 26, 19, 9, 24, 10, 16, 3, 13, 23, 6, 4, 1, 14, 2, 0, 20, 21, 22, 15, 8, 17, 12, 11, 27, 18, 7, 5].map(index => a1Sets[index])
+    sets: a1Sets
   },
   a2: {
     title: 'A2: Menyunting Teks',
     description: 'Gantikan perkataan yang kurang tepat dengan perkataan yang sesuai mengikut konteks.',
-    sets: [25, 26, 5, 3, 11, 2, 23, 4, 18, 19, 16, 6, 8, 1, 9, 12, 17, 10, 7, 24, 15, 14, 22, 0, 27, 20, 21, 13].map(index => a2Sets[index])
+    sets: a2Sets
   }
 };
 const app = document.querySelector('main');
@@ -143,7 +143,7 @@ function mountBank(id, component) {
       const state = statusFor(set);
       const [label, symbol] = statuses[state];
       return `<a class="card set-card" href="${path(id, 'latihan', set.id)}">
-        <img src="${set.illustration}" width="68" height="68" loading="lazy" alt="">
+        ${set.illustration ? `<img src="${set.illustration}" width="68" height="68" loading="lazy" alt="">` : ""}
         <div><small>Latihan ${numberOf(set)}</small><h2>${escape(set.title)}</h2></div>
         <span class="state ${state}" role="img" aria-label="${label}" title="${label}">${symbol}</span>
       </a>`;
@@ -187,7 +187,7 @@ function exercisePage(id, set, answers) {
         ${set.questions.map((item, index) => `<li><label for="q${index}">${6 + index}. ${item.original}</label>
           <input id="q${index}" name="q${index}" value="${escape(answers[index])}" maxlength="50" spellcheck="false" autocapitalize="off">
           </li>`).join('')}</ol></section>`}
-      <div class="actions"><button class="primary" type="submit">Semak Jawapan</button>
+      <div class="actions"><button class="primary" type="submit" disabled>Semak Jawapan</button><p id="attempt-status" role="status">Jawab kelima-lima soalan sebelum menyemak.</p>
       </div>
       <section id="inline-feedback" class="panel card" aria-label="Maklum balas" hidden></section>
     </form>
@@ -321,8 +321,15 @@ function mountExercise(id, set, answers) {
     document.getElementById(link.dataset.focus).focus();
   }));
   const read = () => id === 'a1' ? draft.slice() : set.questions.map((_, index) => form.elements[`q${index}`].value);
+  const submitButton = form.querySelector('[type="submit"]');
+  const updateSubmit = () => {
+    const count = read().filter(answer => normalise(answer)).length;
+    submitButton.disabled = count !== 5;
+    form.querySelector('#attempt-status').textContent = count === 5 ? 'Semua soalan telah dijawab.' : `${count}/5 soalan telah dijawab.`;
+  };
   function clearFeedback() {
     feedback.hidden = true;
+    feedback.innerHTML = '';
     form.querySelectorAll('.answer-correct, .answer-wrong').forEach(control => {
       control.classList.remove('answer-correct', 'answer-wrong');
       control.removeAttribute('aria-invalid');
@@ -352,6 +359,7 @@ function mountExercise(id, set, answers) {
     clearFeedback();
     const record = progress[set.id] ?? {};
     progress[set.id] = { ...record, draft: values };
+    updateSubmit();
     save();
   }
   if (id === 'a1') mountWordBank(form, set, draft, persist);
@@ -359,14 +367,14 @@ function mountExercise(id, set, answers) {
   form.addEventListener('submit', event => {
     event.preventDefault();
     const submitted = read();
-    if (submitted.some(answer => !normalise(answer)) &&
-      !confirm('Ada soalan yang belum dijawab. Semak jawapan sekarang?')) return;
+    if (submitted.some(answer => !normalise(answer))) return;
     const score = mark(set, submitted).filter(item => item.correct).length * 2;
     const record = progress[set.id] ?? {};
     progress[set.id] = { latest: { answers: submitted, score }, best: Math.max(record.best ?? 0, score) };
     save();
     showFeedback(progress[set.id], true);
   });
+  updateSubmit();
   const record = progress[set.id];
   if (record?.latest && !record.draft) showFeedback(record, false);
 }
@@ -383,20 +391,21 @@ function inlineFeedback(id, set, record, results) {
   const first = id === 'a1' ? 1 : 6;
   const next = components[id].sets[numberOf(set)];
   const score = results.filter(result => result.correct).length * 2;
-  const missed = results.flatMap((result, index) => result.correct ? [] : [{ ...result, number: first + index }]);
+  const missed = results.filter(result => !result.correct);
+  const details = results.map((result,index) => ({...result,number:first+index}));
   return `<h2 tabindex="-1">Maklum Balas</h2>
     <p>Hijau menunjukkan jawapan yang diterima. Merah menunjukkan jawapan yang perlu disemak.</p>
-    <p class="result-score">${score}/10 markah</p>
+    <p class="result-score">${score/2}/5 jawapan betul (${score}/10 markah)</p>
     <p>Markah terbaik yang direkodkan: <strong>${Math.max(record.best, score)}/10</strong></p>
     ${score !== record.latest.score ? `<p>Markah asal sebelum skema dikemas kini: ${record.latest.score}/10.</p>` : ''}
-    ${missed.length ? `<ul class="feedback">${missed.map(({ question, given, response, number }) => `
-      <li><strong>Soalan ${number} · ${!given ? 'Belum dijawab' : id === 'a1' ? 'Kurang tepat' : 'Belum diterima oleh sistem'}</strong>
+    ${`<ul class="feedback">${details.map(({ question, given, response, number, correct }) => `
+      <li><strong>Soalan ${number} · ${correct ? 'Betul' : !given ? 'Belum dijawab' : id === 'a1' ? 'Kurang tepat' : 'Belum diterima oleh sistem'}</strong>
       <div>Jawapan kamu: ${given ? escape(response.trim()) : '—'}</div>
       <div>Jawapan cadangan: <strong>${question.answer}</strong>${question.wordClass ? ` · ${question.wordClass}` : ''}</div>
       ${question.alternatives?.length ? `<div>Turut diterima: ${question.alternatives.join(', ')}</div>` : ''}
-      <div>${question.explanation}.</div></li>`).join('')}</ul>` : '<p>Semua jawapan betul.</p>'}
+      <div>${question.explanation}.</div></li>`).join('')}</ul>`}
     ${id === 'a2' && missed.some(result => result.given) ? '<p>Jika jawapan lain juga sesuai dengan konteks, minta guru menyemaknya.</p>' : ''}
-    <div class="actions"><button id="repeat" type="button">Ulang Latihan</button>
+    <div class="actions"><button id="repeat" type="button">Cuba Lagi</button>
     ${next ? button(path(id,'latihan',next.id), 'Latihan Seterusnya →', true) : button(path(id,'latihan'), 'Senarai Soalan →', true)}</div>`;
 }
 

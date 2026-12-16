@@ -18,3 +18,8 @@ Semakan pada 1 Disember 2026. Semua 50 set ialah latihan asal berpandukan format
 Carian menyasarkan bahan 2021–2026. Carian ini tidak mengesahkan kertas peperiksaan nasional sebenar bagi setiap tahun atau salinan sekolah bagi 2023. Format lama memberi konteks sejarah, manakala latihan ini mengikuti A1 dan A2 dalam sukatan 1148 semasa dan penggantinya, K321.
 
 Semakan A2 menggunakan padanan ejaan dan bentuk kata terhadap jawapan cadangan yang disenaraikan. Jawapan lain yang membawa maksud tepat boleh dirujuk kepada guru. Markah pada laman ini ialah markah latihan kendiri.
+
+
+## Semakan bank latihan 16 Disember 2026
+
+Latihan 1 dan 2 dikekalkan. Latihan 3–20 diadaptasi daripada 18 set kertas preliminar Bahasa Melayu menengah atas berserta skema jawapan yang tersedia. Setiap latihan telah disunting dari segi tatabahasa, konteks, pendaya, kata yang diuji dan maklum balas. Identiti institusi tidak dinyatakan. Kebenaran adaptasi dan penerbitan disahkan oleh pemilik laman.
