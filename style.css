@@ -175,3 +175,14 @@ details p { margin-top: .45rem; }
   color: #7d2222;
 }
 #exercise mark.answer-correct, #exercise mark.answer-wrong { border-width: 1px; }
+
+/* Keep the exercise title and status aligned with the thumbnail. */
+.set-grid { grid-template-columns: repeat(2,minmax(0,1fr)); align-items: stretch; }
+.set-card { grid-template-columns: 68px minmax(0,1fr) 1.35rem; min-height: 88px; align-items: center; }
+.set-card img { display: block; flex: none; width: 68px; height: 68px; border-radius: 8px; object-fit: cover; background: var(--soft); }
+.set-card-copy { display: flex; min-width: 0; flex-direction: column; justify-content: center; gap: 2px; }
+.set-card small { display: block; line-height: 1.3; }
+.set-card h2 { margin: 0; line-height: 1.25; font-size: 1rem; overflow-wrap: normal; word-break: normal; text-wrap: pretty; }
+.set-card .state { justify-self: end; }
+@media (max-width: 970px) { .set-grid { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 480px) { .set-card { grid-template-columns: 58px minmax(0,1fr) 1.35rem; min-height: 78px; gap: 10px; } .set-card img { width: 58px; height: 58px; } .set-card h2 { font-size: .96rem; } }

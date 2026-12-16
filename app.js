@@ -144,7 +144,7 @@ function mountBank(id, component) {
       const [label, symbol] = statuses[state];
       return `<a class="card set-card" href="${path(id, 'latihan', set.id)}">
         ${set.illustration ? `<img src="${set.illustration}" width="68" height="68" loading="lazy" alt="">` : ""}
-        <div><small>Latihan ${numberOf(set)}</small><h2>${escape(set.title)}</h2></div>
+        <div class="set-card-copy"><small>Latihan ${numberOf(set)}</small><h2>${escape(set.title)}</h2></div>
         <span class="state ${state}" role="img" aria-label="${label}" title="${label}">${symbol}</span>
       </a>`;
     }).join('') || '<p>Tiada set yang sepadan dengan tapisan ini.</p>';

@@ -47,7 +47,7 @@ const a2Sets = [
       }
     ],
     "source": "Bahan yang dibekalkan",
-    "illustration": "assets/a2-08.webp"
+    "illustration": "assets/latihan-2-01.webp"
   },
   {
     "id": "a2-27",
@@ -56,7 +56,7 @@ const a2Sets = [
     "theme": "Budaya dan warisan",
     "passage": "Gitar merupakan salah satu alat muzik yang sangat popular dalam kalangan masyarakat. Alat ini sering digunakan dalam pelbagai {1} seperti konsert, majlis keramaian dan aktiviti sekolah. Selain itu, gitar juga boleh dimainkan secara individu mahupun berkumpulan untuk {2} muzik yang harmoni. Bagi sesetengah individu, bermain gitar menjadi satu bentuk hiburan dan cara untuk melepaskan tekanan. Mereka boleh mempelajari teknik seperti petikan dan kord asas untuk meningkatkan {3} bermain gitar secara berperingkat. Tambahan pula, kelas muzik dan {4} bermain gitar sering dianjurkan untuk memberikan pendedahan kepada orang ramai, khususnya golongan muda. Melalui usaha ini, {5} terhadap muzik dapat dipupuk serta bakat baharu dapat diketengahkan. Pengalaman ini juga dapat menggalakkan peserta untuk terus berlatih.",
     "source": "Bahan yang dibekalkan",
-    "illustration": "assets/a1-24.webp",
+    "illustration": "assets/latihan-2-02.webp",
     "questions": [
       {
         "original": "kejadian",
@@ -152,7 +152,8 @@ const a2Sets = [
         "wordClass": "Kata kerja"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-03.webp"
   },
   {
     "id": "a2-vetted-4",
@@ -205,7 +206,8 @@ const a2Sets = [
         "wordClass": "Kata nama"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-04.webp"
   },
   {
     "id": "a2-vetted-5",
@@ -254,7 +256,8 @@ const a2Sets = [
         "wordClass": "Kata nama"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-05.webp"
   },
   {
     "id": "a2-vetted-6",
@@ -308,7 +311,8 @@ const a2Sets = [
         "wordClass": "Kata adjektif"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-06.webp"
   },
   {
     "id": "a2-vetted-7",
@@ -361,7 +365,8 @@ const a2Sets = [
         "wordClass": "Kata kerja"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-07.webp"
   },
   {
     "id": "a2-vetted-8",
@@ -414,7 +419,8 @@ const a2Sets = [
         "wordClass": "Kata kerja"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-08.webp"
   },
   {
     "id": "a2-vetted-9",
@@ -465,7 +471,8 @@ const a2Sets = [
         "wordClass": "Kata nama"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-09.webp"
   },
   {
     "id": "a2-vetted-10",
@@ -512,7 +519,8 @@ const a2Sets = [
         "wordClass": "Kata nama"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-10.webp"
   },
   {
     "id": "a2-vetted-11",
@@ -563,7 +571,8 @@ const a2Sets = [
         "wordClass": "Kata nama"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-11.webp"
   },
   {
     "id": "a2-vetted-12",
@@ -619,7 +628,8 @@ const a2Sets = [
         "wordClass": "Kata adjektif"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-12.webp"
   },
   {
     "id": "a2-vetted-13",
@@ -675,7 +685,8 @@ const a2Sets = [
         "wordClass": "Kata adjektif"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-13.webp"
   },
   {
     "id": "a2-vetted-14",
@@ -732,7 +743,8 @@ const a2Sets = [
         "wordClass": "Kata adjektif"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-14.webp"
   },
   {
     "id": "a2-vetted-15",
@@ -783,7 +795,8 @@ const a2Sets = [
         "wordClass": "Kata nama"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-15.webp"
   },
   {
     "id": "a2-vetted-16",
@@ -836,7 +849,8 @@ const a2Sets = [
         "wordClass": "Kata nama"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-16.webp"
   },
   {
     "id": "a2-vetted-17",
@@ -891,7 +905,8 @@ const a2Sets = [
         "wordClass": "Kata kerja"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-17.webp"
   },
   {
     "id": "a2-vetted-18",
@@ -942,7 +957,8 @@ const a2Sets = [
         "wordClass": "Kata adjektif"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-18.webp"
   },
   {
     "id": "a2-vetted-19",
@@ -996,7 +1012,8 @@ const a2Sets = [
         "wordClass": "Kata nama"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-19.webp"
   },
   {
     "id": "a2-vetted-20",
@@ -1047,7 +1064,8 @@ const a2Sets = [
         "wordClass": "Kata kerja"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-20.webp"
   },
   {
     "id": "a2-vetted-21",
@@ -1100,7 +1118,8 @@ const a2Sets = [
         "explanation": "Lambang melambangkan identiti dan kebanggaan"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-21.webp"
   },
   {
     "id": "a2-vetted-22",
@@ -1153,7 +1172,8 @@ const a2Sets = [
         "explanation": "Menggesa membawa maksud mendesak, manakala mengajak ialah mempelawa seseorang untuk datang"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-22.webp"
   },
   {
     "id": "a2-vetted-23",
@@ -1207,7 +1227,8 @@ const a2Sets = [
         "explanation": "Terperinci bermaksud memperhatikan aspek khusus latihan atlet"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-23.webp"
   },
   {
     "id": "a2-vetted-24",
@@ -1261,7 +1282,8 @@ const a2Sets = [
         "explanation": "Pihak penganjur merujuk individu atau organisasi yang menganjurkan program"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-24.webp"
   },
   {
     "id": "a2-vetted-25",
@@ -1316,7 +1338,8 @@ const a2Sets = [
         "explanation": "Diterima baik menggambarkan reaksi positif terhadap inisiatif"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-25.webp"
   },
   {
     "id": "a2-vetted-26",
@@ -1367,6 +1390,7 @@ const a2Sets = [
         "explanation": "Tempoh operasi merujuk jangka masa peralatan beroperasi"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-2-26.webp"
   }
 ];

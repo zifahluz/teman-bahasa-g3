@@ -33,7 +33,7 @@ const a1Sets = [
       }
     ],
     "source": "Bahan yang dibekalkan",
-    "illustration": "assets/a1-15.webp",
+    "illustration": "assets/latihan-1-01.webp",
     "words": [
       "bukan",
       "erat",
@@ -52,7 +52,7 @@ const a1Sets = [
     "theme": "Alam sekitar",
     "passage": "Kecekapan tenaga terus menjadi pendorong utama bagi peralihan tenaga Singapura. Salah satu cara {1} untuk memperkukuh keselamatan tenaga dan daya saing kos ialah meningkatkan kecekapan tenaga. Sebagai negara kecil yang mempunyai {2} sumber tenaga alternatif, Singapura terpaksa mengimport hampir semua bekalan tenaganya. Peralatan cekap tenaga membantu isi rumah dan perniagaan mengurangkan penggunaan elektrik dan {3} penjimatan kos. Walaupun peralatan itu mungkin mempunyai kos pendahuluan yang lebih tinggi, peralatan tersebut biasanya menawarkan kos jangka hayat yang lebih {4} melalui penjimatan tenaga yang berterusan. Penggunaan peralatan cekap tenaga ialah langkah kritikal {5} menurunkan jejak karbon negara. Singapura telah meningkatkan usaha secara keseluruhan untuk mencapai jejak karbon yang diinginkan menjelang tahun 2030.",
     "source": "Bahan yang dibekalkan",
-    "illustration": "assets/a1-20.webp",
+    "illustration": "assets/latihan-1-02.webp",
     "questions": [
       {
         "answer": "penting",
@@ -129,7 +129,8 @@ const a1Sets = [
         "explanation": "Sasaran merujuk tempat yang terkena kesan pencemaran"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-03.webp"
   },
   {
     "id": "a1-vetted-4",
@@ -169,7 +170,8 @@ const a1Sets = [
         "explanation": "Kelangsungan merujuk kesinambungan warisan"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-04.webp"
   },
   {
     "id": "a1-vetted-5",
@@ -209,7 +211,8 @@ const a1Sets = [
         "explanation": "Atau menghubungkan dua kemungkinan"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-05.webp"
   },
   {
     "id": "a1-vetted-6",
@@ -249,7 +252,8 @@ const a1Sets = [
         "explanation": "Demi menunjukkan tujuan menjaga warisan untuk generasi akan datang"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-06.webp"
   },
   {
     "id": "a1-vetted-7",
@@ -289,7 +293,8 @@ const a1Sets = [
         "explanation": "Pengguna merujuk individu yang menggunakan Internet"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-07.webp"
   },
   {
     "id": "a1-vetted-8",
@@ -329,7 +334,8 @@ const a1Sets = [
         "explanation": "Dengan menunjukkan cara peserta mencabar diri"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-08.webp"
   },
   {
     "id": "a1-vetted-9",
@@ -369,7 +375,8 @@ const a1Sets = [
         "explanation": "Membendung bermaksud menyekat perkembangan sesuatu yang negatif"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-09.webp"
   },
   {
     "id": "a1-vetted-10",
@@ -409,7 +416,8 @@ const a1Sets = [
         "explanation": "Peningkatan ialah perubahan ke tahap yang lebih tinggi"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-10.webp"
   },
   {
     "id": "a1-vetted-11",
@@ -449,7 +457,8 @@ const a1Sets = [
         "explanation": "Terhadap menunjukkan objek penghargaan"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-11.webp"
   },
   {
     "id": "a1-vetted-12",
@@ -489,7 +498,8 @@ const a1Sets = [
         "explanation": "Pembacaan merujuk proses membaca buku"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-12.webp"
   },
   {
     "id": "a1-vetted-13",
@@ -529,7 +539,8 @@ const a1Sets = [
         "explanation": "Selamat menggambarkan pergerakan yang tidak terdedah kepada bahaya"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-13.webp"
   },
   {
     "id": "a1-vetted-14",
@@ -569,7 +580,8 @@ const a1Sets = [
         "explanation": "Daripada menunjukkan sumber maklumat"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-14.webp"
   },
   {
     "id": "a1-vetted-15",
@@ -609,7 +621,8 @@ const a1Sets = [
         "explanation": "Berkala bermaksud dilakukan pada sela waktu tertentu"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-15.webp"
   },
   {
     "id": "a1-vetted-16",
@@ -649,7 +662,8 @@ const a1Sets = [
         "explanation": "Besar menunjukkan cabaran yang berat"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-16.webp"
   },
   {
     "id": "a1-vetted-17",
@@ -689,7 +703,8 @@ const a1Sets = [
         "explanation": "Apabila menunjukkan waktu melakukan kegiatan"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-17.webp"
   },
   {
     "id": "a1-vetted-18",
@@ -729,7 +744,8 @@ const a1Sets = [
         "explanation": "Pertumbuhan ekonomi menunjukkan perkembangan ekonomi"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-18.webp"
   },
   {
     "id": "a1-vetted-19",
@@ -769,7 +785,8 @@ const a1Sets = [
         "explanation": "Urusan merujuk proses pembelian"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-19.webp"
   },
   {
     "id": "a1-vetted-20",
@@ -809,7 +826,8 @@ const a1Sets = [
         "explanation": "Pelawat ialah orang yang datang dari luar untuk melawat"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-20.webp"
   },
   {
     "id": "a1-vetted-21",
@@ -849,7 +867,8 @@ const a1Sets = [
         "explanation": "Menghalang bermaksud menyekat laluan orang lain"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-21.webp"
   },
   {
     "id": "a1-vetted-22",
@@ -889,7 +908,8 @@ const a1Sets = [
         "explanation": "Jualan murah ialah jualan dengan harga yang dikurangkan"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-22.webp"
   },
   {
     "id": "a1-vetted-23",
@@ -929,7 +949,8 @@ const a1Sets = [
         "explanation": "Menambah bermaksud memasukkan bahan perasa tambahan"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-23.webp"
   },
   {
     "id": "a1-vetted-24",
@@ -969,7 +990,8 @@ const a1Sets = [
         "explanation": "Menyemarakkan bermaksud menggiatkan atau membangkitkan minat"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-24.webp"
   },
   {
     "id": "a1-vetted-25",
@@ -1009,7 +1031,8 @@ const a1Sets = [
         "explanation": "Kerap bermaksud selalu atau berulang kali"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-25.webp"
   },
   {
     "id": "a1-vetted-26",
@@ -1049,6 +1072,7 @@ const a1Sets = [
         "explanation": "Menonjolkan bermaksud menyerlahkan kelebihan"
       }
     ],
-    "source": "Petikan diadaptasi dan disemak"
+    "source": "Petikan diadaptasi dan disemak",
+    "illustration": "assets/latihan-1-26.webp"
   }
 ];
