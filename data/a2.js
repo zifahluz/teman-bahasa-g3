@@ -1346,7 +1346,7 @@ const a2Sets = [
     "component": "A2",
     "title": "Penjimatan Tenaga",
     "theme": "Latihan G3",
-    "passage": "Pelbagai pihak digalakkan mengambil langkah penjimatan tenaga bagi mengurangkan penggunaan elektrik. Langkah ini merupakan sebahagian daripada usaha menjimatkan sumber dan mengurangkan pembaziran. Usaha tersebut merangkumi penetapan {1} pendingin hawa pada paras yang sesuai serta {2} peralatan elektrik yang tidak diperlukan apabila tidak {3}. Organisasi juga boleh melaksanakan langkah yang {4} bagi mengelakkan pembaziran, seperti mengurus {5} operasi pendingin hawa, lampu dan lif dengan lebih teliti. Penggunaan sistem cekap tenaga seperti lampu LED dan sensor pintar turut membantu. Penjimatan tenaga yang dilakukan secara konsisten dapat memberikan manfaat kepada alam sekitar dan mengurangkan kos operasi.",
+    "passage": "Pelbagai pihak digalakkan mengambil langkah penjimatan tenaga bagi mengurangkan penggunaan elektrik. Langkah ini merupakan sebahagian daripada usaha menjimatkan sumber dan mengurangkan pembaziran. Usaha tersebut merangkumi penetapan {1} pendingin hawa pada paras yang sesuai serta {2} peralatan elektrik di pejabat dan ruang bersama sebaik sahaja selesai {3}. Pada masa yang sama, organisasi juga boleh melaksanakan langkah yang {4} bagi mengelakkan pembaziran, seperti mengurus {5} operasi pendingin hawa, lampu dan lif dengan lebih teliti. Penggunaan sistem cekap tenaga seperti lampu LED dan sensor pintar turut membantu. Penjimatan tenaga yang dilakukan secara konsisten dapat memberikan manfaat kepada alam sekitar dan mengurangkan kos operasi.",
     "questions": [
       {
         "original": "ukuran",
@@ -1365,11 +1365,11 @@ const a2Sets = [
         "explanation": "Mematikan peralatan elektrik bermaksud memutuskan bekalan untuk menghentikan operasinya"
       },
       {
-        "original": "berguna",
+        "original": "dihidupkan",
         "answer": "digunakan",
         "wordClass": "Kata kerja",
         "alternatives": [],
-        "explanation": "Digunakan bermaksud sedang dipakai, manakala berguna menunjukkan manfaat"
+        "explanation": "Digunakan bermaksud peralatan dipakai untuk sesuatu tujuan, manakala dihidupkan bermaksud peralatan mula berfungsi. Peralatan elektrik perlu dimatikan selepas selesai digunakan, bukannya sebaik sahaja dihidupkan."
       },
       {
         "original": "tergesa-gesa",
