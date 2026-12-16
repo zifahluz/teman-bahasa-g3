@@ -970,5 +970,85 @@ const a1Sets = [
       }
     ],
     "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a1-vetted-25",
+    "component": "A1",
+    "title": "Snek Tular di Media Sosial",
+    "theme": "Latihan G3",
+    "passage": "Remaja hari ini gemar mencuba makanan ringan yang tular di media sosial. Salah satu contohnya ialah snek pedas berbentuk gulungan yang berwarna merah {1} biru, bergantung pada variannya. Produk yang dibuat daripada tepung jagung ini boleh {2} secara dalam talian atau di kedai. Rasa yang pedas dan masam menyebabkan snek ini menarik {3} ramai remaja sehingga ada yang sukar mengawal keinginan untuk memakannya, seolah-olah mengalami {4}. Pengambilan makanan ringan secara terlalu {5} juga boleh menjejaskan amalan pemakanan seimbang. Harganya pula agak mahal. Oleh itu, setiap individu hendaklah membuat pilihan dengan bijak sebelum membeli makanan ringan.",
+    "words": [
+      "atau",
+      "diperoleh",
+      "diraih",
+      "kerap",
+      "ketagihan",
+      "lazim",
+      "perhatian",
+      "sementara"
+    ],
+    "questions": [
+      {
+        "answer": "atau",
+        "explanation": "Atau menunjukkan pilihan warna mengikut varian"
+      },
+      {
+        "answer": "diperoleh",
+        "explanation": "Diperoleh apabila sesuatu didapatkan melalui pembelian"
+      },
+      {
+        "answer": "perhatian",
+        "explanation": "Menarik perhatian ialah menarik minat seseorang"
+      },
+      {
+        "answer": "ketagihan",
+        "explanation": "Ketagihan menggambarkan keinginan yang sukar dikawal"
+      },
+      {
+        "answer": "kerap",
+        "explanation": "Kerap bermaksud selalu atau berulang kali"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a1-vetted-26",
+    "component": "A1",
+    "title": "Pemilihan Pakaian",
+    "theme": "Latihan G3",
+    "passage": "Setiap individu mempunyai bentuk badan yang berbeza dan unik. Perbezaan bentuk badan biasanya dipengaruhi oleh baka, pemakanan, gaya hidup serta {1} kegiatan fizikal seseorang. Oleh itu, pemilihan pakaian yang sesuai dengan bentuk badan amat {2} supaya seseorang kelihatan kemas, yakin dan selesa ketika memakainya. Pakaian yang {3} dengan teliti dapat meningkatkan penampilan seseorang. Dengan {4} pasti bentuk badan serta memilih potongan, warna dan fabrik yang tepat, seseorang dapat {5} kelebihan diri dan tampil lebih bergaya dalam pelbagai keadaan. Justeru, setiap individu wajar mengambil kira keselesaan dan keperluan sendiri sebelum membuat pilihan pakaian agar sentiasa berasa yakin.",
+    "words": [
+      "disimpan",
+      "dipilih",
+      "mengenal",
+      "menonjolkan",
+      "mustahil",
+      "penting",
+      "urutan",
+      "tahap"
+    ],
+    "questions": [
+      {
+        "answer": "tahap",
+        "explanation": "Tahap menunjukkan darjah kegiatan fizikal"
+      },
+      {
+        "answer": "penting",
+        "explanation": "Penting menerangkan keutamaan pemilihan pakaian yang sesuai"
+      },
+      {
+        "answer": "dipilih",
+        "explanation": "Dipilih dengan teliti ialah proses menentukan pakaian"
+      },
+      {
+        "answer": "mengenal",
+        "explanation": "Mengenal pasti bermaksud menentukan atau mengetahui sesuatu"
+      },
+      {
+        "answer": "menonjolkan",
+        "explanation": "Menonjolkan bermaksud menyerlahkan kelebihan"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
   }
 ];

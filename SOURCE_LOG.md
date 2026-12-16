@@ -22,4 +22,4 @@ Semakan A2 menggunakan padanan ejaan dan bentuk kata terhadap jawapan cadangan y
 
 ## Semakan bank latihan 16 Disember 2026
 
-Latihan 1 dan 2 dikekalkan. Latihan 3–24 diadaptasi daripada 22 set kertas preliminar Bahasa Melayu menengah atas berserta skema jawapan yang tersedia. Setiap latihan telah disunting dari segi tatabahasa, konteks, pendaya, kata yang diuji dan maklum balas. Identiti institusi tidak dinyatakan. Kebenaran adaptasi dan penerbitan disahkan oleh pemilik laman.
+Latihan 1 dan 2 dikekalkan. Latihan 3–26 diadaptasi daripada 24 set kertas preliminar Bahasa Melayu menengah atas berserta skema jawapan yang tersedia. Setiap latihan telah disunting dari segi tatabahasa, konteks, pendaya, kata yang diuji dan maklum balas. Identiti institusi tidak dinyatakan. Kebenaran adaptasi dan penerbitan disahkan oleh pemilik laman.

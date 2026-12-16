@@ -1262,5 +1262,111 @@ const a2Sets = [
       }
     ],
     "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-25",
+    "component": "A2",
+    "title": "Lokar Telefon Bimbit",
+    "theme": "Latihan G3",
+    "passage": "Lokar telefon bimbit diperkenalkan di sekolah bagi membantu pelajar mengurus penggunaan telefon. Lokar ini {1} daripada lokar biasa yang digunakan untuk menyimpan buku dan fail. Lokar tersebut {2} khusus untuk menyimpan telefon pintar selaras dengan garis panduan sekolah. Langkah ini memberikan {3} kepada pelajar untuk berinteraksi secara lebih aktif dengan rakan-rakan dan {4} penggunaan telefon bimbit pada waktu pembelajaran. Inisiatif ini {5} baik oleh ibu bapa yang menyokong usaha tersebut kerana mereka berharap agar anak-anak dapat menumpukan perhatian pada pelajaran. Pengurusan penggunaan telefon secara berhemah juga dapat membantu pelajar memanfaatkan masa bersama rakan secara lebih bermakna.",
+    "questions": [
+      {
+        "original": "berlawanan",
+        "answer": "berbeza",
+        "wordClass": "Kata adjektif",
+        "alternatives": [
+          "berlainan"
+        ],
+        "explanation": "Berlawanan menunjukkan pertentangan, manakala berbeza daripada menunjukkan perbezaan ciri antara dua jenis lokar"
+      },
+      {
+        "original": "dibentuk",
+        "answer": "direka",
+        "wordClass": "Kata kerja",
+        "alternatives": [
+          "dicipta"
+        ],
+        "explanation": "Direka khusus menekankan perancangan fungsi lokar"
+      },
+      {
+        "original": "kebenaran",
+        "answer": "peluang",
+        "wordClass": "Kata nama",
+        "alternatives": [
+          "kesempatan"
+        ],
+        "explanation": "Peluang merujuk kesempatan untuk berinteraksi"
+      },
+      {
+        "original": "merendahkan",
+        "answer": "mengurangkan",
+        "wordClass": "Kata kerja",
+        "alternatives": [
+          "mengehadkan"
+        ],
+        "explanation": "Mengurangkan penggunaan ialah menjadikannya kurang kerap"
+      },
+      {
+        "original": "dijemput",
+        "answer": "diterima",
+        "wordClass": "Kata kerja",
+        "alternatives": [
+          "disambut"
+        ],
+        "explanation": "Diterima baik menggambarkan reaksi positif terhadap inisiatif"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
+  },
+  {
+    "id": "a2-vetted-26",
+    "component": "A2",
+    "title": "Penjimatan Tenaga",
+    "theme": "Latihan G3",
+    "passage": "Pelbagai pihak digalakkan mengambil langkah penjimatan tenaga bagi mengurangkan penggunaan elektrik. Langkah ini merupakan sebahagian daripada usaha menjimatkan sumber dan mengurangkan pembaziran. Usaha tersebut merangkumi penetapan {1} pendingin hawa pada paras yang sesuai serta {2} peralatan elektrik yang tidak diperlukan apabila tidak {3}. Organisasi juga boleh melaksanakan langkah yang {4} bagi mengelakkan pembaziran, seperti mengurus {5} operasi pendingin hawa, lampu dan lif dengan lebih teliti. Penggunaan sistem cekap tenaga seperti lampu LED dan sensor pintar turut membantu. Penjimatan tenaga yang dilakukan secara konsisten dapat memberikan manfaat kepada alam sekitar dan mengurangkan kos operasi.",
+    "questions": [
+      {
+        "original": "ukuran",
+        "answer": "suhu",
+        "wordClass": "Kata nama",
+        "alternatives": [],
+        "explanation": "Suhu mengukur darjah panas atau sejuk, bukan ukuran umum"
+      },
+      {
+        "original": "menghentikan",
+        "answer": "mematikan",
+        "wordClass": "Kata kerja",
+        "alternatives": [
+          "menutup"
+        ],
+        "explanation": "Mematikan peralatan elektrik bermaksud memutuskan bekalan untuk menghentikan operasinya"
+      },
+      {
+        "original": "berguna",
+        "answer": "digunakan",
+        "wordClass": "Kata kerja",
+        "alternatives": [],
+        "explanation": "Digunakan bermaksud sedang dipakai, manakala berguna menunjukkan manfaat"
+      },
+      {
+        "original": "tergesa-gesa",
+        "answer": "segera",
+        "wordClass": "Kata adjektif",
+        "alternatives": [
+          "pantas"
+        ],
+        "explanation": "Tergesa-gesa menggambarkan tindakan terburu-buru; segera merujuk tindakan tanpa kelewatan"
+      },
+      {
+        "original": "jangka",
+        "answer": "tempoh",
+        "wordClass": "Kata nama",
+        "alternatives": [
+          "masa"
+        ],
+        "explanation": "Tempoh operasi merujuk jangka masa peralatan beroperasi"
+      }
+    ],
+    "source": "Petikan diadaptasi dan disemak"
   }
 ];
