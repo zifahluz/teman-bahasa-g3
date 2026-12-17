@@ -3717,16 +3717,16 @@ function mountB1(set, record) {
     form.classList.add('b1-reviewed');
     results.forEach(({q,correct,answerCorrect,evidenceCorrect},i)=>{
       const question=form.querySelector('#b1-q-'+i);
-      question.classList.add(correct?'b1-result-correct':'b1-result-wrong');
+      question.classList.add(correct?'b1-result-correct':answerCorrect?'b1-result-partial':'b1-result-wrong');
       question.querySelectorAll('.b1-choices input').forEach(input=>{
         const label=input.closest('label');
         label.classList.toggle('b1-choice-correct',input.value===q.answer);
         label.classList.toggle('b1-choice-wrong',input.checked&&!answerCorrect);
       });
       const inline=question.querySelector('[data-question-feedback]');
-      inline.innerHTML='<div class="b1-result-heading"><strong class="b1-result-state">'+(correct?'✓ Tepat':'✕ Belum tepat')+'</strong><strong>'+(correct?'2/2':'0/2')+' markah</strong></div>'+
+      inline.innerHTML='<div class="b1-result-heading"><strong class="b1-result-state">'+(correct?'✓ Jawapan dan bukti tepat':answerCorrect?'! Jawapan tepat, bukti belum tepat':'✕ Jawapan tidak tepat')+'</strong><strong>'+(correct?'2/2':'0/2')+' markah</strong></div>'+
         '<div class="b1-result-details"><p><span class="'+(answerCorrect?'b1-state-ok':'b1-state-error')+'">'+(answerCorrect?'✓':'✕')+'</span> Jawapan kamu: <strong>'+escape(answers[i])+'</strong>'+(answerCorrect?'':' · Jawapan tepat: <strong>'+escape(q.answer)+'</strong>')+'</p>'+
-        '<p><span class="'+(evidenceCorrect?'b1-state-ok':'b1-state-error')+'">'+(evidenceCorrect?'✓':'✕')+'</span> Bukti kamu: <strong>'+(evidenceCorrect?'Tepat':'Belum tepat')+'</strong></p></div>'+
+        '<p><span class="'+(evidenceCorrect?'b1-state-ok':answerCorrect?'b1-state-partial':'b1-state-error')+'">'+(evidenceCorrect?'✓':answerCorrect?'!':'✕')+'</span> Bukti kamu: <strong>'+(evidenceCorrect?'Tepat':'Belum tepat')+'</strong></p></div>'+
         '<p class="b1-evidence-heading">Bukti yang diterima'+(q.evidence.length>1?' (sekurang-kurangnya satu)':'')+'</p><ul class="b1-model-evidence">'+q.evidence.map(s=>'<li>'+escape(set.texts[q.text].paragraphs.flat()[s])+'</li>').join('')+'</ul><p class="b1-result-explanation">'+escape(q.explanation)+'</p>';
       inline.hidden=false;
     });

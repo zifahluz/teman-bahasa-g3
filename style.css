@@ -272,3 +272,11 @@ details p { margin-top: .45rem; }
 .b1-inline-feedback .b1-result-explanation { margin:0; color:var(--muted); line-height:1.55; }
 #b1-feedback:not([hidden]) { margin-top:.6rem; }
 @media(max-width:420px) { .b1-review-summary:not([hidden]) { align-items:flex-start; gap:.65rem; } .b1-score strong { font-size:1.65rem; } }
+
+/* B1: correct answer with incorrect evidence is an orange review state */
+.b1-reviewed .b1-result-partial { border-color:#e3ad74; border-left-color:var(--pen-edge); background:#fff7ed; }
+.b1-result-partial .b1-inline-feedback { border-top-color:#f0d8bc; }
+.b1-result-partial .b1-result-heading,.b1-state-partial { color:#92500d; }
+.b1-state-partial { display:inline-block; width:1rem; font-weight:800; }
+.b1-reviewed .b1-result-partial .b1-choices .b1-choice-correct span { background:#fce2c8; color:#7c410b; border-color:#bc7940; }
+.b1-result-heading > strong:last-child { flex-shrink:0; }
