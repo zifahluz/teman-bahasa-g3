@@ -3615,11 +3615,11 @@ function b1Page(set) {
   return '<div class="b1-exercise">' +
     heading(path('b1','latihan'),'Senarai Soalan','Latihan '+numberOf(set)+' · '+escape(set.title),'10 markah')+
     '<section class="panel card b1-instructions"><h2>Arahan</h2><ol><li>Baca kedua-dua teks. Tentukan sama ada setiap pernyataan betul atau salah.</li><li>Tekan pen penyerlah di sebelah soalan, kemudian tekan ayat yang menjadi bukti dalam teks. Sekurang-kurangnya satu ayat bukti yang tepat memadai. Jika kamu memilih lebih daripada satu ayat, pastikan semuanya berkaitan. Tekan sekali lagi untuk membuang serlahan.</li><li>Semak kelima-lima jawapan. Setiap soalan bernilai 2 markah: jawapan dan bukti mesti tepat untuk mendapat markah.</li></ol></section>'+
-    '<form id="b1-exercise">'+set.texts.map((t,ti)=>{
+    '<form id="b1-exercise"><section class="panel card b1-review-summary" id="b1-review-summary" aria-label="Keputusan latihan" hidden></section>'+set.texts.map((t,ti)=>{
       let si=0;
       const paragraphs=t.paragraphs.map(p=>'<p>'+p.map(s=>'<span class="b1-sentence" role="button" tabindex="0" aria-pressed="false" data-text="'+ti+'" data-sentence="'+(si++)+'">'+escape(s)+'</span>').join(' ')+'</p>').join('');
       return '<section class="panel card b1-text-section"><h2>Teks '+(ti+1)+'</h2><div class="b1-layout"><div class="b1-reading"><div class="b1-reading-toolbar"><p data-pen-status="'+ti+'" aria-live="polite">Pilih pen penyerlah di sebelah soalan.</p><button type="button" class="b1-back-question" data-back-question="'+ti+'" hidden>Ke soalan</button></div><div class="b1-passage">'+paragraphs+'</div></div><div class="b1-statements"><h3>Pernyataan</h3>'+
-      set.questions.map((q,i)=>q.text!==ti?'': '<fieldset class="b1-question" id="b1-q-'+i+'" style="--pen:'+b1Palette[i].color+';--pen-edge:'+b1Palette[i].edge+'"><legend>Soalan '+q.number+'</legend><p>'+escape(q.statement)+'</p><div class="b1-choices">'+['Betul','Salah'].map(v=>'<label><input type="radio" name="b1-answer-'+i+'" value="'+v+'"><span>'+v+'</span></label>').join('')+'</div><div class="b1-evidence-tools"><button type="button" class="b1-pen" data-pen="'+i+'" aria-pressed="false" aria-label="Pen penyerlah Soalan '+q.number+' – '+b1Palette[i].name+'"><span class="b1-pen-icon" aria-hidden="true"></span> Serlahkan</button><button type="button" class="b1-clear" data-clear-evidence="'+i+'" aria-label="Padam serlahan Soalan '+q.number+'">Padam</button></div><p class="b1-evidence-count" data-evidence-count="'+i+'" aria-live="polite"></p></fieldset>').join('')+'</div></div></section>';
+      set.questions.map((q,i)=>q.text!==ti?'': '<fieldset class="b1-question" id="b1-q-'+i+'" style="--pen:'+b1Palette[i].color+';--pen-edge:'+b1Palette[i].edge+'"><legend>Soalan '+q.number+'</legend><p>'+escape(q.statement)+'</p><div class="b1-choices">'+['Betul','Salah'].map(v=>'<label><input type="radio" name="b1-answer-'+i+'" value="'+v+'"><span>'+v+'</span></label>').join('')+'</div><div class="b1-evidence-tools"><button type="button" class="b1-pen" data-pen="'+i+'" aria-pressed="false" aria-label="Pen penyerlah Soalan '+q.number+' – '+b1Palette[i].name+'"><span class="b1-pen-icon" aria-hidden="true"></span> Serlahkan</button><button type="button" class="b1-clear" data-clear-evidence="'+i+'" aria-label="Padam serlahan Soalan '+q.number+'">Padam</button></div><p class="b1-evidence-count" data-evidence-count="'+i+'" aria-live="polite"></p><div class="b1-inline-feedback" data-question-feedback="'+i+'" hidden></div></fieldset>').join('')+'</div></div></section>';
     }).join('')+
     '<div class="actions b1-actions"><button type="submit" class="primary" disabled>Semak Jawapan</button><p id="b1-status" role="status">Jawab kelima-lima soalan dan serlahkan bukti bagi setiap soalan.</p></div><section class="panel card" id="b1-feedback" aria-label="Maklum balas" hidden></section></form></div>';
 }
@@ -3711,12 +3711,32 @@ function mountB1(set, record) {
   function showFeedback(moveFocus){
     const results=b1Mark(set,answers,evidence);
     const score=results.filter(r=>r.correct).length*2;
-    feedback.innerHTML='<h2 tabindex="-1">Maklum Balas</h2><p class="result-score">'+score+'/10 markah</p><p>2 markah diberikan jika pilihan Betul atau Salah tepat dan sekurang-kurangnya satu ayat bukti yang diterima diserlahkan, tanpa ayat yang tidak berkaitan.</p><ul class="b1-feedback-list">'+results.map(({q,correct,answerCorrect,evidenceCorrect},i)=>'<li class="'+(correct?'b1-correct':'b1-wrong')+'"><h3>Soalan '+q.number+' · '+(correct?'2/2':'0/2')+' markah</h3><p>Jawapan kamu: <strong>'+escape(answers[i])+'</strong> ('+(answerCorrect?'Tepat':'Tidak tepat')+') · Jawapan: <strong>'+q.answer+'</strong></p><p>Bukti kamu: <strong>'+(evidenceCorrect?'Tepat':'Belum tepat')+'</strong></p><ul>'+q.evidence.map(s=>'<li>'+escape(set.texts[q.text].paragraphs.flat()[s])+'</li>').join('')+'</ul><p>'+escape(q.explanation)+'</p></li>').join('')+'</ul><div class="actions"><button type="button" id="b1-repeat">Cuba Lagi</button>'+button(path('b1','latihan'),'Senarai Soalan →',true)+'</div>';
+    const summary=form.querySelector('#b1-review-summary');
+    summary.innerHTML='<div><h2 tabindex="-1">Keputusan latihan</h2><p>Semak maklum balas di bawah setiap pernyataan. Serlahan kamu dikekalkan dalam teks.</p></div><div class="b1-score"><strong>'+score+'/10</strong><span>markah</span></div>';
+    summary.hidden=false;
+    form.classList.add('b1-reviewed');
+    results.forEach(({q,correct,answerCorrect,evidenceCorrect},i)=>{
+      const question=form.querySelector('#b1-q-'+i);
+      question.classList.add(correct?'b1-result-correct':'b1-result-wrong');
+      question.querySelectorAll('.b1-choices input').forEach(input=>{
+        const label=input.closest('label');
+        label.classList.toggle('b1-choice-correct',input.value===q.answer);
+        label.classList.toggle('b1-choice-wrong',input.checked&&!answerCorrect);
+      });
+      const inline=question.querySelector('[data-question-feedback]');
+      inline.innerHTML='<div class="b1-result-heading"><strong class="b1-result-state">'+(correct?'✓ Tepat':'✕ Belum tepat')+'</strong><strong>'+(correct?'2/2':'0/2')+' markah</strong></div>'+
+        '<div class="b1-result-details"><p><span class="'+(answerCorrect?'b1-state-ok':'b1-state-error')+'">'+(answerCorrect?'✓':'✕')+'</span> Jawapan kamu: <strong>'+escape(answers[i])+'</strong>'+(answerCorrect?'':' · Jawapan tepat: <strong>'+escape(q.answer)+'</strong>')+'</p>'+
+        '<p><span class="'+(evidenceCorrect?'b1-state-ok':'b1-state-error')+'">'+(evidenceCorrect?'✓':'✕')+'</span> Bukti kamu: <strong>'+(evidenceCorrect?'Tepat':'Belum tepat')+'</strong></p></div>'+
+        '<p class="b1-evidence-heading">Bukti yang diterima'+(q.evidence.length>1?' (sekurang-kurangnya satu)':'')+'</p><ul class="b1-model-evidence">'+q.evidence.map(s=>'<li>'+escape(set.texts[q.text].paragraphs.flat()[s])+'</li>').join('')+'</ul><p class="b1-result-explanation">'+escape(q.explanation)+'</p>';
+      inline.hidden=false;
+    });
+    form.querySelector('.b1-actions').hidden=true;
+    feedback.innerHTML='<div class="actions"><button type="button" id="b1-repeat">Cuba Lagi</button>'+button(path('b1','latihan'),'Senarai Soalan →',true)+'</div>';
     feedback.hidden=false;
     feedback.querySelector('#b1-repeat').addEventListener('click',()=>{
       const old=progress[set.id]||{};progress[set.id]={...old,draft:blankAnswers(),draftEvidence:b1EmptyEvidence()};save();render(true);
     });
-    if(moveFocus)feedback.querySelector('h2').focus();
+    if(moveFocus){summary.querySelector('h2').focus();summary.scrollIntoView({block:'start'});}
   }
   form.addEventListener('submit',e=>{
     e.preventDefault();if(locked||!answers.every(Boolean)||!evidence.every(a=>a.length))return;
