@@ -149,7 +149,6 @@ const b1Sets = [
         "statement": "Tindakan Nadia menunjukkan bahawa dia mengambil berat terhadap keadaan keluarganya.",
         "answer": "Betul",
         "evidence": [
-          6,
           7
         ],
         "explanation": "Nadia bekerja sambilan untuk membantu keluarganya."
@@ -337,7 +336,7 @@ const b1Sets = [
       {
         "number": 11,
         "text": 0,
-        "statement": "Pak Rahman peka dan ambil berat tentang sikap Amir semasa bekerja.",
+        "statement": "Pak Rahman peka dan mengambil berat tentang sikap Amir semasa bekerja.",
         "answer": "Betul",
         "evidence": [
           2
@@ -482,7 +481,6 @@ const b1Sets = [
         "statement": "Nek Temah akhirnya sedar warisan lama sudah tidak sesuai dengan kehidupan moden.",
         "answer": "Salah",
         "evidence": [
-          10,
           11
         ],
         "explanation": "Warisan lama tetap dihormati dan disesuaikan dengan kehidupan moden."
@@ -527,7 +525,7 @@ const b1Sets = [
             "Mengapa kau lambat ke sekolah lagi?",
             "Bukankah ini kali kelima kau lambat ke sekolah?",
             "Memang wajarlah kau didenda,” jawab Hadi.",
-            "“Eh kau hendak buat apa dengan pen penanda ini? tanya Hadi.",
+            "“Eh kau hendak buat apa dengan pen penanda ini?” tanya Hadi.",
             "“Aku hendak balas dendam.",
             "Aku nak malukan Khairi.",
             "Mentang-mentanglah dia seorang pengawas, konon lagak nak tegakkan peraturan sekolah."
@@ -653,7 +651,7 @@ const b1Sets = [
           ],
           [
             "Sepanjang hari itu, kedua-dua adik-beradik itu asyik memikirkan hal tersebut.",
-            "Mereka juga turut mencari maklumat lanjut di lelaman Internet dan juga bertanyakan kepada rakan dan guru-guru tentang hal itu."
+            "Mereka juga turut mencari maklumat lanjut di laman Internet dan juga bertanyakan kepada rakan dan guru-guru tentang hal itu."
           ]
         ]
       }
@@ -851,12 +849,12 @@ const b1Sets = [
       {
         "number": 11,
         "text": 0,
-        "statement": "Aktiviti kokurikulum Hazim di sekolah rendah ialah kelab seni lukis.",
+        "statement": "Hobi Hazim sebelum menyertai Kelab Drama ialah melakonkan watak di atas pentas.",
         "answer": "Salah",
         "evidence": [
           1
         ],
-        "explanation": "Melukis ialah hobi Hazim."
+        "explanation": "Hobi Hazim ialah melukis, bukan berlakon."
       },
       {
         "number": 12,
@@ -972,7 +970,6 @@ const b1Sets = [
         "statement": "Keperibadian Irwan yang merendah diri dan peramah membuatkan dia disukai ramai.",
         "answer": "Betul",
         "evidence": [
-          3,
           4
         ],
         "explanation": "Irwan rendah hati dan ramah."
@@ -1084,7 +1081,6 @@ const b1Sets = [
         "statement": "Encik Imran berkecimpung dalam sukan tenis semasa muda.",
         "answer": "Betul",
         "evidence": [
-          0,
           1
         ],
         "explanation": "Pada usia 22 tahun Imran sudah menjadi jurulatih profesional."
@@ -1266,8 +1262,7 @@ const b1Sets = [
         "answer": "Betul",
         "evidence": [
           5,
-          6,
-          8
+          6
         ],
         "explanation": "AI dan navigasi memudahkan urusan membeli songkok."
       },
@@ -1335,7 +1330,7 @@ const b1Sets = [
           [
             "Suatu petang, Lina memberanikan diri menghampiri rumah tersebut.",
             "Dengan hati yang berdebar, dia menolak pintu usang itu.",
-            "Di dalam, suasananya gelap dan berdebu.",
+            "Di dalam rumah itu, suasananya gelap dan berdebu.",
             "Namun, apa yang menarik perhatian Lina ialah sebuah meja lama dengan beberapa keping gambar."
           ],
           [
@@ -1356,7 +1351,7 @@ const b1Sets = [
       {
         "number": 11,
         "text": 0,
-        "statement": "Aini dan Ben berjaya mencapai 1000 pesanan dalam tempoh tiga bulan.",
+        "statement": "Aini dan Ben berjaya mencapai 1,000 pesanan dalam tempoh tiga bulan.",
         "answer": "Betul",
         "evidence": [
           3
@@ -1389,7 +1384,6 @@ const b1Sets = [
         "statement": "Lina seorang yang berani kerana memasuki rumah itu seorang diri.",
         "answer": "Betul",
         "evidence": [
-          4,
           5
         ],
         "explanation": "Lina memberanikan diri untuk menghampiri rumah dan menolak pintunya."
@@ -1450,7 +1444,7 @@ const b1Sets = [
             "Aku mengerling ke arah cermin belakang untuk meninjau keadaan ayah.",
             "Ayah yang kelihatan uzur sedang terbatuk-batuk.",
             "Dadaku sebak.",
-            "Tanpa berfikir panjang, stereng van aku putar semula untuk berpatah balik."
+            "Tanpa berfikir panjang, aku memutar stereng van untuk berpatah balik."
           ]
         ]
       }
@@ -1590,8 +1584,7 @@ const b1Sets = [
         "statement": "Amir akan dibuang kerja jika dia lewat lagi.",
         "answer": "Betul",
         "evidence": [
-          4,
-          5
+          4
         ],
         "explanation": "Amir akan dibuang kerja jika lewat lagi."
       },
@@ -1837,7 +1830,7 @@ const b1Sets = [
           ],
           [
             "Bengkel keretanya masih berdiri tegak dan terus menerima pelanggan dari pelbagai bangsa, tua dan muda.",
-            "Sikapnya yang bertolak-ansur dan sentiasa berbudi bahasa pada pelanggan-pelanggannya, membuatkan nama bengkelnya sentiasa berada di bibir pelanggan-pelanggannya."
+            "Sikapnya yang bertolak ansur dan sentiasa berbudi bahasa kepada pelanggan-pelanggannya, membuatkan nama bengkelnya sentiasa berada di bibir pelanggan-pelanggannya."
           ]
         ]
       }
@@ -1904,7 +1897,7 @@ const b1Sets = [
         "paragraphs": [
           [
             "Dahi Hannah berkerut.",
-            "Hannah bingit melihat perangai orang ramai yang membuang sampah sembarangan.",
+            "Hannah berasa geram melihat perangai orang ramai yang membuang sampah sembarangan.",
             "Di bawah pokok ketapang itu, kelihatan banyak tin kosong yang menimbun.",
             "Plastik-plastik berisi bekas makanan yang dibeli di pasar malam juga bersepah di sana sini.",
             "Lalat sedang bertemasya; bersuka ria menjamah hidangan juadah.",
@@ -1921,8 +1914,8 @@ const b1Sets = [
           [
             "Semua pergi mengekori Hannah.",
             "Tempat yang dimaksudkan itu bersih sedikit.",
-            "Tapi basah.",
-            "Becak.",
+            "Namun, tempat itu basah.",
+            "Tanahnya becak.",
             "Mungkin waktu tengah hari tadi hujan turun.",
             "Tiada teduhan pokok ketapang.",
             "Tiada haruman pokok gaharu.",
@@ -1947,7 +1940,7 @@ const b1Sets = [
             "Dia mengerang kesakitan."
           ],
           [
-            "Seluruh pasukan sekolahnya panik.",
+            "Seluruh pasukan sekolah itu panik.",
             "Sebahagian daripada para penonton juga menjerit-jerit dari pintu gelanggang, melaungkan kata-kata semangat atau cemuhan marah.",
             "Bermacam-macam reaksi yang ditunjukkan oleh mereka.",
             "Di tengah-tengah kekecohan itu, Cikgu Manan merupakan tunggak ketenangan.",
@@ -1968,8 +1961,7 @@ const b1Sets = [
         "statement": "Hannah kecewa dengan tindakan orang ramai yang tidak tahu menjaga persekitaran.",
         "answer": "Betul",
         "evidence": [
-          1,
-          8
+          1
         ],
         "explanation": "Hannah geram melihat sampah dibuang merata-rata."
       },
@@ -1980,7 +1972,6 @@ const b1Sets = [
         "answer": "Salah",
         "evidence": [
           14,
-          15,
           21
         ],
         "explanation": "Kawasan itu masih basah dan becak."
@@ -2030,7 +2021,7 @@ const b1Sets = [
             "Meskipun dia muda, dia tidak menjadikan usia sebagai penghalang untuk memulakan perniagaannya.",
             "Suatu hari, dia cuba menjual kek cawan hasil air tangannya sendiri tetapi tidak mendapat sambutan yang diharapkan.",
             "Ramai pelanggan tidak tertarik dengan rasa dan rupa kek cawannya.",
-            "Aiman berasa kecewa namun dia tetap bertekad untuk mempertingkatkan dirinya.",
+            "Aiman berasa kecewa namun dia tetap bertekad untuk memperbaik dirinya.",
             "Dia mula mencari idea baharu dan belajar teknik membuat kek cawan yang lebih menarik."
           ],
           [
@@ -2082,7 +2073,6 @@ const b1Sets = [
         "statement": "Aiman mula mencari idea baharu dan belajar teknik membuat kek cawan yang lebih menarik apabila kek cawannya mendapat sambutan yang hambar.",
         "answer": "Betul",
         "evidence": [
-          4,
           5
         ],
         "explanation": "Aiman mencari idea dan belajar teknik baharu."
@@ -2163,7 +2153,7 @@ const b1Sets = [
             "Namun, rakan sekerja dan pengurusnya memberikan sokongan yang padu."
           ],
           [
-            "Hafiz mula berlatih setiap hari, berdiri di hadapan cermin dan membayangkan dirinya bercakap di hadapan audiens.",
+            "Hafiz mula berlatih setiap hari, berdiri di hadapan cermin dan membayangkan dirinya bercakap di hadapan khalayak.",
             "Pada hari pembentangan, walaupun tangannya menggigil, dia tetap melangkah ke hadapan dengan penuh keyakinan."
           ],
           [
@@ -2202,13 +2192,13 @@ const b1Sets = [
       {
         "number": 13,
         "text": 0,
-        "statement": "Perubahan sikap Farah selepas mendapat sokongan keluarga memainkan peranan penting dalam proses pemulihannya.",
+        "statement": "Sokongan keluarga Farah mendorongnya menjalani rawatan yang disarankan oleh doktor.",
         "answer": "Betul",
         "evidence": [
           6,
           7
         ],
-        "explanation": "Sokongan keluarga mendorongnya menjalani rawatan."
+        "explanation": "Keluarganya menggalakkan rawatan dan Farah mula menjalani rawatan dengan dorongan mereka."
       },
       {
         "number": 14,
@@ -2293,7 +2283,6 @@ const b1Sets = [
         "statement": "Amir berkeras mahu berjumpa doktor kerana suaranya serak dan tubuhnya semakin lesu.",
         "answer": "Salah",
         "evidence": [
-          4,
           5,
           6
         ],
@@ -2302,12 +2291,12 @@ const b1Sets = [
       {
         "number": 12,
         "text": 0,
-        "statement": "Amir mengambil ubat yang telah tamat tempohnya walaupun menyedarinya.",
+        "statement": "Ibu Amir mendapati bahawa ubat batuk yang diminum Amir masih belum tamat tempoh.",
         "answer": "Salah",
         "evidence": [
           10
         ],
-        "explanation": "Ibunya yang menyedari ubat telah tamat tempoh."
+        "explanation": "Ibu Amir terkejut kerana ubat itu sudah lama tamat tempohnya."
       },
       {
         "number": 13,
@@ -2414,8 +2403,7 @@ const b1Sets = [
         "statement": "Konflik antara Amirul dengan Shahrul berpunca daripada sikap sambil lewa kedua-duanya.",
         "answer": "Salah",
         "evidence": [
-          2,
-          3
+          2
         ],
         "explanation": "Konflik berpunca daripada sikap Amirul yang menangguhkan kerja."
       },
@@ -2453,7 +2441,7 @@ const b1Sets = [
           [
             "Sebagai anak sulung, memang sudah menjadi lumrah untuk Hana menjaga adik-adiknya sejak di bangku sekolah.",
             "Namun, sukar baginya untuk menjaga Asyraf.",
-            "Adik bongsunya itu dilahirkan dengan Sindrom Down.",
+            "Adik bongsunya itu dilahirkan dengan sindrom Down.",
             "Hana cuba untuk menjaga Asyraf dengan penuh kasih sayang tetapi ada kalanya, dia terbeban.",
             "Asyraf perlu dijaga pada setiap masa, sehinggakan Hana perlu mengupah seorang pembantu untuk menjaga makan minum Asyraf.",
             "Dia akan memberontak seperti seorang kanak-kanak.",
@@ -2476,7 +2464,7 @@ const b1Sets = [
         "paragraphs": [
           [
             "Maya bagaikan tidak percaya roti yang dibungkus rapi di hadapannya buatan tangannya sendiri.",
-            "Sejak dibuang kerja, dia terpaksa mempelajari kemahiran baharu yang dapat mendatangkan gaji.",
+            "Sejak dibuang kerja, dia terpaksa mempelajari kemahiran baharu yang dapat menjana pendapatan.",
             "Setelah berbulan mengganggur, akhirnya dia bercadang untuk belajar membuat pelbagai jenis roti."
           ],
           [
@@ -2592,7 +2580,6 @@ const b1Sets = [
         "statement": "Pak Hassan dihantar ke pusat jagaan warga emas kerana dia kesunyian.",
         "answer": "Salah",
         "evidence": [
-          5,
           6
         ],
         "explanation": "Pak Hassan dihantar untuk mendapatkan rawatan rapi."
@@ -2660,7 +2647,7 @@ const b1Sets = [
           ],
           [
             "Suatu hari, jurulatih pasukan memuji disiplin Syafiq kerana dia tidak pernah ponteng latihan tanpa alasan yang munasabah.",
-            "Walaupun pernah mengalami kecederaan ringan pada buku lali, Syafiq tetap hadir untuk memmemberikan semangat kepada rakan-rakan sepasukannya.",
+            "Walaupun pernah mengalami kecederaan ringan pada buku lali, Syafiq tetap hadir untuk memberikan semangat kepada rakan-rakan sepasukannya.",
             "Sikap bertanggungjawabnya menyebabkan dia dihormati oleh jurulatih dan rakan-rakan."
           ],
           [
@@ -2710,8 +2697,7 @@ const b1Sets = [
         "statement": "Ibu Syafiq sentiasa menyokong penglibatannya dalam sukan sejak awal.",
         "answer": "Salah",
         "evidence": [
-          3,
-          4
+          3
         ],
         "explanation": "Ibunya kurang bersetuju pada awalnya."
       },
@@ -2741,8 +2727,7 @@ const b1Sets = [
         "statement": "Pengurus kedai sentiasa membimbing Aina supaya dia dapat meningkatkan prestasinya.",
         "answer": "Betul",
         "evidence": [
-          6,
-          8
+          6
         ],
         "explanation": "Pengurus menegur Aina dengan baik untuk membantu memperbaik dirinya."
       }
@@ -2849,7 +2834,6 @@ const b1Sets = [
         "statement": "Anak Encik Rahman sentiasa berkongsi masalahnya secara terbuka dengan keluarga.",
         "answer": "Salah",
         "evidence": [
-          7,
           8
         ],
         "explanation": "Anak Encik Rahman memendam perasaan."
@@ -2860,7 +2844,6 @@ const b1Sets = [
         "statement": "Encik Rahman sedar bahawa masih ada masa untuk memperbaik hubungannya dengan anaknya.",
         "answer": "Betul",
         "evidence": [
-          11,
           13
         ],
         "explanation": "Encik Rahman sedar bahawa masih belum terlambat untuk berubah."
@@ -2965,8 +2948,7 @@ const b1Sets = [
         "statement": "Jaafar bimbang anak-anaknya tidak dapat meneruskan pengajian jika yuran tidak dilangsaikan.",
         "answer": "Betul",
         "evidence": [
-          11,
-          12
+          11
         ],
         "explanation": "Anak-anak mungkin tidak dibenarkan meneruskan pengajian."
       }
@@ -3027,8 +3009,7 @@ const b1Sets = [
         "statement": "Amir termenung kerana berasa kecewa akan keputusan EAE yang diterima olehnya.",
         "answer": "Betul",
         "evidence": [
-          1,
-          2
+          1
         ],
         "explanation": "Amir kecewa kerana permohonan kemasukan awalnya gagal."
       },
@@ -3048,8 +3029,7 @@ const b1Sets = [
         "statement": "Sikap positif Hakim menggalakkan Amir untuk terus berusaha.",
         "answer": "Betul",
         "evidence": [
-          8,
-          10
+          8
         ],
         "explanation": "Kata-kata Hakim menyuntik semangat baharu."
       },
@@ -3301,7 +3281,7 @@ const b1Sets = [
             "Dalam kelasnya yang terdiri daripada 35 orang pelajar menengah empat, terdapat sepuluh orang pelajar yang mengalami masalah pembelajaran dan memerlukan perhatian khas.",
             "\"Saya faham perasaan awak, Nurul,\" jawab Puan Aminah sambil tersenyum simpati.",
             "\"Tetapi ingatlah, setiap pelajar mempunyai potensi yang tersendiri.",
-            "Tugas kita adalah mencari kaedah yang sesuai untuk membantu mereka.\"",
+            "Tugas kita ialah mencari kaedah yang sesuai untuk membantu mereka.\"",
             "Antara pelajar yang memerlukan perhatian khas ialah Ahmad yang mengalami disleksia dan Siti yang mempunyai masalah pendengaran."
           ],
           [
@@ -3323,7 +3303,6 @@ const b1Sets = [
         "statement": "Farid menghadapi dilema dalam projek jambatan kerana pembinaannya memberikan kesan terhadap alam sekitar.",
         "answer": "Betul",
         "evidence": [
-          2,
           4,
           6
         ],
@@ -3352,7 +3331,7 @@ const b1Sets = [
       {
         "number": 14,
         "text": 1,
-        "statement": "Menurut Puan Aminah, tugas guru adalah mencari jalan untuk membantu setiap pelajar kerana masing-masing ada kebolehan tersendiri.",
+        "statement": "Menurut Puan Aminah, tugas guru ialah mencari jalan untuk membantu setiap pelajar kerana masing-masing ada kebolehan tersendiri.",
         "answer": "Betul",
         "evidence": [
           4,
@@ -3444,8 +3423,7 @@ const b1Sets = [
         "answer": "Betul",
         "evidence": [
           9,
-          11,
-          12
+          11
         ],
         "explanation": "Isa mahu kolam yang mempunyai air berombak dan sungai mengalir."
       },
@@ -3456,7 +3434,6 @@ const b1Sets = [
         "answer": "Betul",
         "evidence": [
           3,
-          4,
           5
         ],
         "explanation": "Anis sudah biasa dengan kapal itu."
