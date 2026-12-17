@@ -116,5 +116,31 @@ const revisionNotes = {
         "Nadia baru bercadang untuk mengajak rakannya pada bulan hadapan. Petikan tidak menyatakan bahawa Nadia sudah mengajak rakannya."
       ]
     ]
+  },
+  b2: {
+    overview: 'Dalam komponen ini, kamu membaca dua teks dan menjawab lima soalan aneka pilihan (Soalan 16–20). Pilih jawapan yang paling sesuai berdasarkan maklumat dalam teks.',
+    verdicts: [
+      ['Teks 1: Petikan', 'Baca petikan untuk mengenal pasti isi utama, maklumat tersurat, maklumat tersirat dan makna perkataan berdasarkan konteks.'],
+      ['Teks 2: Infografik', 'Teliti tajuk, gambar, label, jadual, angka dan maklumat penting. Hubungkan maklumat ini dengan kehendak soalan.']
+    ],
+    steps: [
+      ['Baca teks secara menyeluruh.', 'Kenal pasti tajuk, tujuan, sasaran pembaca dan idea utama.'],
+      ['Kenal pasti kehendak soalan.', 'Perhatikan kata tanya dan kata kunci seperti sebab, tujuan, kesan, makna dan kecuali.'],
+      ['Cari bukti dalam teks.', 'Rujuk bahagian yang berkaitan dan baca ayat sebelum serta selepasnya supaya konteks jelas.'],
+      ['Bandingkan keempat-empat pilihan.', 'Singkirkan pilihan yang bercanggah dengan teks, kurang lengkap atau tidak menjawab kehendak soalan.'],
+      ['Semak jawapan.', 'Pilih jawapan yang paling tepat, bukan sekadar pilihan yang mengandungi perkataan yang sama dengan teks.']
+    ],
+    checks: [
+      ['Maklumat tersurat', 'Kenal pasti fakta yang dinyatakan secara langsung.'],
+      ['Maklumat tersirat', 'Buat kesimpulan yang munasabah berdasarkan bukti dalam teks.'],
+      ['Makna perkataan', 'Gantikan perkataan yang diuji dengan pilihan jawapan dan semak sama ada maksud ayat kekal sama.'],
+      ['Tujuan dan sasaran', 'Bezakan tujuan sesuatu iklan atau infografik daripada golongan yang ingin disasarkan.'],
+      ['Syarat, tarikh dan jumlah', 'Baca butiran dengan teliti. Bezakan tarikh tutup pendaftaran dengan tarikh acara, serta syarat wajib dengan maklumat tambahan.']
+    ],
+    examples: [
+      ['“Perpustakaan menyediakan ruang perbincangan agar pelajar dapat menyiapkan projek bersama-sama.” Apakah tujuan ruang tersebut? (A) Mengadakan pertandingan (B) Memudahkan kerja berkumpulan (C) Menyimpan buku (D) Mengurangkan bilangan pelajar', 'Jawapan: B – Memudahkan kerja berkumpulan', 'Frasa “menyiapkan projek bersama-sama” menunjukkan bahawa ruang tersebut disediakan untuk kerja berkumpulan.'],
+      ['“Usaha itu mendapat sambutan hangat daripada penduduk.” Apakah maksud hangat dalam konteks ini? (A) Panas (B) Baharu (C) Meriah (D) Perlahan', 'Jawapan: C – Meriah', 'Dalam ayat ini, “hangat” menggambarkan sambutan yang meriah, bukan suhu.'],
+      ['Maklumat poster: Bengkel fotografi berlangsung pada 19 Jun. Pendaftaran ditutup pada 30 Mei. Bilakah tarikh terakhir untuk mendaftar? (A) 19 Jun (B) 30 Jun (C) 19 Mei (D) 30 Mei', 'Jawapan: D – 30 Mei', 'Tarikh tutup pendaftaran berbeza daripada tarikh bengkel. Rujuk maklumat yang memenuhi kehendak soalan.']
+    ]
   }
 };

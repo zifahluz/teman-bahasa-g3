@@ -192,7 +192,7 @@ details p { margin-top: .45rem; }
 .b1 { --accent: #805011; --soft: #fbeacd; }
 .home-grid .component-card img { height: auto; aspect-ratio: 2.05; object-fit: cover; object-position: center 50%; }
 @media (min-width: 1000px) {
-  .home-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .home-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .home-grid .card-content { padding: 21px; }
   .home-grid .card-content h2 { font-size: 1.4rem; }
 }
@@ -280,3 +280,6 @@ details p { margin-top: .45rem; }
 .b1-state-partial { display:inline-block; width:1rem; font-weight:800; }
 .b1-reviewed .b1-result-partial .b1-choices .b1-choice-correct span { background:#fce2c8; color:#7c410b; border-color:#bc7940; }
 .b1-result-heading > strong:last-child { flex-shrink:0; }
+
+.component-card.b2 { border-color:#d6c7e8; background:#f4effb; }
+.b2 { --accent:#655075; --soft:#eae0f7; }

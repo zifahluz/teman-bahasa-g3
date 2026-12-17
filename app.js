@@ -13,6 +13,12 @@ const components = {
     title: 'B1: Betul atau Salah',
     description: 'Tentukan sama ada pernyataan yang diberikan betul atau salah berdasarkan petikan.',
     sets: b1Sets
+  },
+  b2: {
+    title: 'B2: Kefahaman Objektif',
+    description: 'Baca petikan dan infografik, kemudian pilih jawapan yang paling sesuai.',
+    sets: [],
+    pending: true
   }
 };
 const app = document.querySelector('main');
