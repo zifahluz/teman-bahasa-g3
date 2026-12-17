@@ -17,8 +17,7 @@ const components = {
   b2: {
     title: 'B2: Kefahaman Objektif',
     description: 'Baca petikan dan infografik, kemudian pilih jawapan yang paling sesuai.',
-    sets: [],
-    pending: true
+    sets: b2Sets
   }
 };
 const app = document.querySelector('main');
@@ -437,13 +436,14 @@ function render(moveFocus = false) {
   else if (component.pending && page === 'latihan') content = heading(path(id), component.title, 'Senarai Soalan', component.title) +
     '<section class="panel card"><p>Bahan latihan akan ditambah.</p></section>';
   else if (page === 'nota') content = notesPage(id, component);
-  else if (set) content = id === 'b1' ? b1Page(set) : exercisePage(id, set, answers);
+  else if (set) content = id === 'b1' ? b1Page(set) : id === 'b2' ? b2Page(set) : exercisePage(id, set, answers);
   else if (page === 'latihan') content = bankPage(id, component);
   else content = componentPage(id, component);
 
   app.innerHTML = content + '<div id="save-notice" role="status"></div>';
   showSaveNotice();
   if (set && id === 'b1') mountB1(set, record);
+  else if (set && id === 'b2') mountB2(set, record);
   else if (set) mountExercise(id, set, answers);
   else if (page === 'latihan' && component && !component.pending) mountBank(id, component);
 
