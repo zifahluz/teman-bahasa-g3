@@ -8,6 +8,12 @@ const components = {
     title: 'A2: Menyunting Teks',
     description: 'Gantikan perkataan yang kurang tepat dengan perkataan yang sesuai mengikut konteks.',
     sets: a2Sets
+  },
+  b1: {
+    title: 'B1: Betul atau Salah',
+    description: 'Tentukan sama ada pernyataan yang diberikan betul atau salah berdasarkan petikan.',
+    sets: [],
+    pending: true
   }
 };
 const app = document.querySelector('main');
@@ -63,7 +69,7 @@ function home() {
     <h1 tabindex="-1">Apakah yang ingin kamu pelajari hari ini?</h1>
     <p>Kuasai kemahiran bahasa melalui nota ringkas dan latihan interaktif.</p>
   </div>
-  <div class="grid">
+  <div class="grid home-grid">
   ${Object.entries(components).map(([id, component]) => `
     <article class="card component-card ${id}">
       <img src="assets/${id}-hero.webp" width="768" height="512" alt="">
@@ -420,6 +426,8 @@ function render(moveFocus = false) {
   app.className = `frame ${component ? id : ''}`;
   document.querySelector('.home-link').toggleAttribute('hidden', !component);
   if (!component) content = home();
+  else if (component.pending) content = heading(path('utama'), 'Laman Utama', component.title, component.description) +
+    '<section class="panel card"><p>Bahan latihan akan ditambah.</p></section>';
   else if (page === 'nota') content = notesPage(id, component);
   else if (set) content = exercisePage(id, set, answers);
   else if (page === 'latihan') content = bankPage(id, component);
@@ -428,7 +436,7 @@ function render(moveFocus = false) {
   app.innerHTML = content + '<div id="save-notice" role="status"></div>';
   showSaveNotice();
   if (set) mountExercise(id, set, answers);
-  else if (page === 'latihan' && component) mountBank(id, component);
+  else if (page === 'latihan' && component && !component.pending) mountBank(id, component);
 
   const title = app.querySelector('h1');
   document.title = component ? `${title.textContent} · Teman Bahasa G3` : 'Teman Bahasa G3';

@@ -186,3 +186,13 @@ details p { margin-top: .45rem; }
 .set-card .state { justify-self: end; }
 @media (max-width: 970px) { .set-grid { grid-template-columns: minmax(0,1fr); } }
 @media (max-width: 480px) { .set-card { grid-template-columns: 58px minmax(0,1fr) 1.35rem; min-height: 78px; gap: 10px; } .set-card img { width: 58px; height: 58px; } .set-card h2 { font-size: .96rem; } }
+
+/* Home category cards: A1, A2 and B1. */
+.component-card.b1 { border-color: #e8d2aa; background: #fff5e5; }
+.b1 { --accent: #805011; --soft: #fbeacd; }
+.home-grid .component-card img { height: auto; aspect-ratio: 2.05; object-fit: cover; object-position: center 50%; }
+@media (min-width: 1000px) {
+  .home-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .home-grid .card-content { padding: 21px; }
+  .home-grid .card-content h2 { font-size: 1.4rem; }
+}
