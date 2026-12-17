@@ -101,6 +101,7 @@ function notesPage(id, component) {
   const notes = revisionNotes[id];
   return `<div class="detail notes">
     ${heading(path(id), component.title, 'Nota Bahasa', component.title)}
+    ${notes.overview ? `<section class="panel card"><h2>Apakah yang diuji?</h2><p>${notes.overview}</p><dl class="types">${notes.verdicts.map(([label, description]) => `<div><dt>${label}</dt><dd>${description}</dd></div>`).join('')}</dl></section>` : ''}
     <section class="panel card notes-steps">
       <h2>Langkah menjawab</h2>
       <ol class="steps">${notes.steps.map(([step, hint]) => `<li><strong>${step}</strong><span>${hint}</span></li>`).join('')}</ol>
@@ -108,8 +109,10 @@ function notesPage(id, component) {
     ${notes.types ? `<section class="panel card"><h2>Golongan kata</h2>
       <dl class="types">${notes.types.map(([label, description]) => `<div><dt>${label}</dt><dd>${description}</dd></div>`).join('')}</dl>
     </section>` : ''}
+    ${notes.checks ? `<section class="panel card"><h2>Perkara yang perlu diberi perhatian</h2><dl class="types">${notes.checks.map(([label, description]) => `<div><dt>${label}</dt><dd>${description}</dd></div>`).join('')}</dl></section>` : ''}
     <section class="panel card examples">
       <h2>Contoh Berpandu</h2>
+      ${notes.examplePassage ? `<h3>Petikan contoh</h3><p>${notes.examplePassage}</p><p class="muted">Baca setiap pernyataan, tentukan jawapan kamu, kemudian klik pernyataan untuk melihat jawapan dan penerangannya.</p>` : ''}
       ${notes.examples.map(([prompt, choices, explanation]) => `
         <details><summary>${prompt}</summary><p><strong>${choices}</strong></p><p>${explanation}</p></details>`).join('')}
     </section>
@@ -426,7 +429,7 @@ function render(moveFocus = false) {
   app.className = `frame ${component ? id : ''}`;
   document.querySelector('.home-link').toggleAttribute('hidden', !component);
   if (!component) content = home();
-  else if (component.pending) content = heading(path('utama'), 'Laman Utama', component.title, component.description) +
+  else if (component.pending && page === 'latihan') content = heading(path(id), component.title, 'Senarai Soalan', component.title) +
     '<section class="panel card"><p>Bahan latihan akan ditambah.</p></section>';
   else if (page === 'nota') content = notesPage(id, component);
   else if (set) content = exercisePage(id, set, answers);
