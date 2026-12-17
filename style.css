@@ -196,3 +196,52 @@ details p { margin-top: .45rem; }
   .home-grid .card-content { padding: 21px; }
   .home-grid .card-content h2 { font-size: 1.4rem; }
 }
+
+/* B1: choose a verdict and highlight full evidence sentences. */
+.set-card.no-thumb { grid-template-columns: minmax(0,1fr) 1.35rem; padding-left:16px; }
+.b1-exercise { max-width:1080px; margin:auto; }
+.b1-instructions ol { margin:.35rem 0 0; padding-left:1.45rem; }
+.b1-instructions li { margin:.3rem 0; }
+.b1-layout { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:clamp(16px,3vw,28px); align-items:start; }
+.b1-reading { min-width:0; position:sticky; top:16px; }
+.b1-reading-toolbar { display:flex; align-items:center; justify-content:space-between; gap:.5rem; margin-bottom:1rem; }
+.b1-reading-toolbar p { margin:0; background:#fbf4e8; color:#503b23; border-radius:7px; padding:.5em .7em; font-size:.87rem; }
+.b1-back-question { font-size:.8rem; min-height:36px; padding:.35rem .6rem; flex-shrink:0; }
+.b1-back-question[hidden] { display:none; }
+.b1-passage { font-size:1.05rem; line-height:2; text-align:justify; color:var(--ink); }
+.b1-passage p { margin-bottom:1rem; }
+.b1-sentence { border-radius:3px; box-decoration-break:clone; -webkit-box-decoration-break:clone; }
+.b1-sentence.b1-selectable { cursor:crosshair; }
+.b1-sentence.b1-selectable:hover { outline:1px dashed #ae8050; outline-offset:1px; background-color:var(--soft); }
+.b1-sentence.highlighted { padding:.12em 0; }
+.b1-sentence:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.b1-statements { min-width:0; }
+.b1-statements h3 { margin-bottom:.5rem; font-size:1rem; }
+.b1-question { min-width:0; border:1px solid #dfd8ca; border-left:4px solid var(--pen-edge); border-radius:10px; margin:0 0 .9rem; padding:.75rem .85rem .85rem; }
+.b1-question legend { padding:0 .4rem; font-weight:750; color:var(--ink); }
+.b1-question p { margin:0 0 .65rem; }
+.b1-choices { display:flex; gap:.5rem; margin-bottom:.7rem; }
+.b1-choices label { flex:1; min-width:0; position:relative; }
+.b1-choices input { position:absolute; width:1px; height:1px; min-height:0; opacity:0; }
+.b1-choices span { display:block; border:1px solid #ab9f8d; border-radius:7px; padding:.4rem .6rem; text-align:center; cursor:pointer; font-weight:650; }
+.b1-choices input:checked+span { background:var(--accent); color:white; border-color:var(--accent); }
+.b1-choices input:focus-visible+span { outline:3px solid #ab5b13; outline-offset:2px; }
+.b1-choices input:disabled+span { cursor:default; }
+.b1-evidence-tools { display:flex; gap:.5rem; flex-wrap:wrap; align-items:center; }
+.b1-pen { background:var(--pen); color:#302c29; border:1px solid var(--pen-edge); gap:7px; padding:.45rem .7rem; min-height:40px; font-size:.9rem; }
+.b1-pen[aria-pressed="true"] { box-shadow:0 0 0 2px var(--pen-edge); font-weight:800; }
+.b1-pen-icon { display:inline-block; position:relative; width:15px; height:7px; border:1.5px solid currentColor; border-radius:1px; transform:rotate(-42deg); background:var(--pen); }
+.b1-pen-icon:after { content:""; position:absolute; right:-5px; top:0; border-left:4px solid currentColor; border-top:2.5px solid transparent; border-bottom:2.5px solid transparent; }
+.b1-clear { min-height:40px; padding:.45rem .7rem; font-size:.85rem; }
+.b1-clear:disabled,.b1-pen:disabled { opacity:.55; cursor:default; }
+.b1-evidence-count { color:var(--muted); font-size:.85rem; margin:.5rem 0 0!important; }
+.b1-actions { margin-bottom:1rem; }
+.b1-actions button:disabled { opacity:.55; cursor:not-allowed; }
+.b1-actions p { margin:0; }
+.b1-feedback-list { list-style:none; margin:0; padding:0; }
+.b1-feedback-list>li { border:1px solid var(--line); border-left:4px solid; padding:.8rem 1rem; border-radius:8px; margin:.6rem 0; }
+.b1-feedback-list .b1-correct { border-left-color:#318564; background:#f2faf4; }
+.b1-feedback-list .b1-wrong { border-left-color:#b04444; background:#fff8f7; }
+.b1-feedback-list h3 { font-size:1rem; margin-bottom:.4em; }
+.b1-feedback-list ul { margin:.35rem 0 .6rem; padding-left:1.4rem; }
+@media(max-width:760px) { .b1-layout { grid-template-columns:1fr; } .b1-reading { position:static; } .b1-passage { text-align:left; } }

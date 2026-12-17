@@ -12,8 +12,7 @@ const components = {
   b1: {
     title: 'B1: Betul atau Salah',
     description: 'Tentukan sama ada pernyataan yang diberikan betul atau salah berdasarkan petikan.',
-    sets: [],
-    pending: true
+    sets: b1Sets
   }
 };
 const app = document.querySelector('main');
@@ -122,7 +121,7 @@ function notesPage(id, component) {
 
 function statusFor(set) {
   const record = progress[set.id];
-  if (record?.draft?.some(answer => normalise(answer))) return 'started';
+  if (record?.draft?.some(answer => normalise(answer)) || record?.draftEvidence?.some(list => list.length)) return 'started';
   return record?.latest ? 'done' : 'new';
 }
 
@@ -151,7 +150,7 @@ function mountBank(id, component) {
     document.querySelector('#set-list').innerHTML = shown.map(set => {
       const state = statusFor(set);
       const [label, symbol] = statuses[state];
-      return `<a class="card set-card" href="${path(id, 'latihan', set.id)}">
+      return `<a class="card set-card${set.illustration ? '' : ' no-thumb'}" href="${path(id, 'latihan', set.id)}">
         ${set.illustration ? `<img src="${set.illustration}" width="68" height="68" loading="lazy" alt="">` : ""}
         <div class="set-card-copy"><small>Latihan ${numberOf(set)}</small><h2>${escape(set.title)}</h2></div>
         <span class="state ${state}" role="img" aria-label="${label}" title="${label}">${symbol}</span>
@@ -432,13 +431,14 @@ function render(moveFocus = false) {
   else if (component.pending && page === 'latihan') content = heading(path(id), component.title, 'Senarai Soalan', component.title) +
     '<section class="panel card"><p>Bahan latihan akan ditambah.</p></section>';
   else if (page === 'nota') content = notesPage(id, component);
-  else if (set) content = exercisePage(id, set, answers);
+  else if (set) content = id === 'b1' ? b1Page(set) : exercisePage(id, set, answers);
   else if (page === 'latihan') content = bankPage(id, component);
   else content = componentPage(id, component);
 
   app.innerHTML = content + '<div id="save-notice" role="status"></div>';
   showSaveNotice();
-  if (set) mountExercise(id, set, answers);
+  if (set && id === 'b1') mountB1(set, record);
+  else if (set) mountExercise(id, set, answers);
   else if (page === 'latihan' && component && !component.pending) mountBank(id, component);
 
   const title = app.querySelector('h1');

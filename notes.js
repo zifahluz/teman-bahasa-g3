@@ -63,7 +63,7 @@ const revisionNotes = {
       ],
       [
         "Tentukan Betul atau Salah.",
-        "Semak semula pilihan kamu dengan merujuk bukti dalam petikan. Jangan bergantung pada tekaan atau pengetahuan sendiri."
+        "Gunakan pen penyerlah mengikut warna soalan untuk memilih ayat bukti yang tepat. Semak semula pilihan kamu sebelum menghantar jawapan."
       ]
     ],
     "checks": [
