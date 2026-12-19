@@ -340,7 +340,9 @@ details p { margin-top: .45rem; }
 #print-worksheet:disabled { opacity:.65; cursor:wait; }
 #print-status { font-size:.85rem; color:var(--muted); }
 .worksheet { display:none; }
-@page { size:A4 portrait; margin:13mm 16mm; }
+/* Zero page margins suppress the browser's automatic date, URL and page headers/footers.
+   Printable sheets carry their own paper-safe internal margins. */
+@page { size:A4 portrait; margin:0; }
 @media print {
   html:has(body.printable-exercise), body.printable-exercise { background:#fff!important; color:#000!important; }
   body.printable-exercise > :not(main),
@@ -348,8 +350,14 @@ details p { margin-top: .45rem; }
   body.printable-exercise > main { display:block!important; width:auto; max-width:none; padding:0; margin:0; min-height:0; }
   .worksheet { display:block; color:#000; background:#fff; font:11pt/1.5 Arial,Helvetica,sans-serif; overflow-wrap:break-word; }
   .worksheet h1, .worksheet h2, .worksheet h3 { letter-spacing:normal; color:#000; }
-  .worksheet-header { border-bottom:1px solid #000; padding-bottom:3mm; margin-bottom:4mm; break-inside:avoid; }
-  .worksheet-brand { font-size:9pt; font-weight:normal; }
+  .worksheet-sheet { box-sizing:border-box; padding:12mm 16mm; }
+  .worksheet-sheet + .worksheet-sheet { break-before:page; page-break-before:always; }
+  .worksheet-heading { margin-bottom:5mm; break-inside:avoid; }
+  .worksheet-reading-page > h2 { margin:0 0 4mm; }
+  .worksheet-image-group { display:flex; flex-direction:column; align-items:center; gap:2mm; break-inside:avoid; }
+  .worksheet-reading-page .worksheet-figure { margin:0; }
+  .worksheet-reading-page .worksheet-figure img { max-height:none; max-width:100%; }
+  .worksheet-question-page .worksheet-mcq { margin-bottom:6mm; }
   .worksheet-component { font-size:12pt; font-weight:bold; margin:2mm 0 1mm; }
   .worksheet-component span { float:right; font-size:10pt; }
   .worksheet h1 { font-size:15pt; line-height:1.25; margin:0 0 3mm; }
