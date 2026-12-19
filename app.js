@@ -18,6 +18,11 @@ const components = {
     title: 'B2: Kefahaman Objektif',
     description: 'Baca petikan dan infografik, kemudian pilih jawapan yang paling sesuai.',
     sets: b2Sets
+  },
+  c: {
+    title: 'C: Kefahaman Teks',
+    description: 'Jawab soalan kefahaman subjektif dan nilai jawapan melalui skema berpandu.',
+    sets: cSets
   }
 };
 const app = document.querySelector('main');
@@ -75,10 +80,10 @@ function home() {
   </div>
   <div class="grid home-grid">
   ${Object.entries(components).map(([id, component]) => `
-    <article class="card component-card ${id}">
-      <img src="assets/${id}-hero.webp" width="768" height="512" alt="">
+    <article class="card component-card ${id}${id==='c'?' c-prototype-card':''}">
+      ${id==='c'?'':`<img src="assets/${id}-hero.webp" width="768" height="512" alt="">`}
       <div class="card-content">
-        <h2>${component.title}</h2>
+        <h2>${component.title}${id==='c'?' <small class="c-prototype-label">Prototaip</small>':''}</h2>
         <p>${component.description}</p>
         <a class="button primary" href="${path(id)}" aria-label="Pilih ${component.title}">Pilih Komponen →</a>
       </div>
@@ -437,7 +442,7 @@ function render(moveFocus = false) {
   else if (component.pending && page === 'latihan') content = heading(path(id), component.title, 'Senarai Soalan', component.title) +
     '<section class="panel card"><p>Bahan latihan akan ditambah.</p></section>';
   else if (page === 'nota') content = notesPage(id, component);
-  else if (set) content = id === 'b1' ? b1Page(set) : id === 'b2' ? b2Page(set) : exercisePage(id, set, answers);
+  else if (set) content = id === 'b1' ? b1Page(set) : id === 'b2' ? b2Page(set) : id === 'c' ? cPage(set) : exercisePage(id, set, answers);
   else if (page === 'latihan') content = bankPage(id, component);
   else content = componentPage(id, component);
 
@@ -445,6 +450,7 @@ function render(moveFocus = false) {
   showSaveNotice();
   if (set && id === 'b1') mountB1(set, record);
   else if (set && id === 'b2') mountB2(set, record);
+  else if (set && id === 'c') mountC(set, record);
   else if (set) mountExercise(id, set, answers);
   else if (page === 'latihan' && component && !component.pending) mountBank(id, component);
 

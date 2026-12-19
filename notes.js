@@ -144,3 +144,11 @@ const revisionNotes = {
     ]
   }
 };
+
+revisionNotes.c = {
+ overview:'Bahagian C menguji pemahaman isi, inferens, bukti, penerangan dan kosa kata berdasarkan petikan.',
+ verdicts:[['Soalan 21–26','Gunakan ayat sendiri dan sokong jawapan dengan maklumat daripada petikan.'],['Soalan 27–28','Cari perkataan tepat dalam petikan.'],['Soalan 29–30','Terangkan maksud perkataan atau frasa mengikut konteks.']],
+ steps:[['Baca petikan dan soalan','Kenal pasti watak, peristiwa dan perubahan dalam cerita.'],['Kenal pasti kata tugas','Mengapakah meminta sebab; berikan bukti meminta peristiwa atau butiran yang tepat.'],['Tulis jawapan lengkap','Nyatakan isi dan jelaskan kaitannya dengan soalan, tanpa menyalin seluruh perenggan.'],['Semak dengan skema','Bandingkan setiap isi dengan jawapan kamu. Tandakan hanya isi yang benar-benar sepadan.']],
+ checks:[['Bukti dan penerangan','Bukti ialah peristiwa daripada petikan; penerangan menunjukkan kaitannya dengan pernyataan.'],['Perubahan tanggapan','Nyatakan tanggapan awal dan akhir serta sebab atau bukti bagi setiap tanggapan.']],
+ examples:[['Ari mengubah fikirannya selepas mengetahui sebab rakannya tidak hadir. Bagaimanakah menjawab soalan perubahan tanggapan?','Nyatakan tanggapan awal, sebabnya, tanggapan akhir dan bukti perubahan.','Bandingkan kedua-dua tanggapan. Jangan hanya menceritakan peristiwa tanpa menjelaskan perubahan.']]
+};

@@ -1,5 +1,6 @@
 // Print worksheets are generated from the exercise data, never from answers or feedback.
 function worksheetPage(id, set) {
+  if (id === 'c') return cWorksheet(set);
   const e = escape;
   const heading = '<div class="worksheet-heading">' +
     '<div class="worksheet-component">'+e(components[id].title)+' <span>10 markah</span></div>' +
