@@ -80,10 +80,10 @@ function home() {
   </div>
   <div class="grid home-grid">
   ${Object.entries(components).map(([id, component]) => `
-    <article class="card component-card ${id}${id==='c'?' c-prototype-card':''}">
-      ${id==='c'?'':`<img src="assets/${id}-hero.webp" width="768" height="512" alt="">`}
+    <article class="card component-card ${id}">
+      <img src="assets/${id}-hero.webp" width="768" height="512" alt="">
       <div class="card-content">
-        <h2>${component.title}${id==='c'?' <small class="c-prototype-label">Prototaip</small>':''}</h2>
+        <h2>${component.title}</h2>
         <p>${component.description}</p>
         <a class="button primary" href="${path(id)}" aria-label="Pilih ${component.title}">Pilih Komponen →</a>
       </div>
@@ -469,4 +469,5 @@ document.querySelector('.skip').addEventListener('click', event => {
 });
 window.addEventListener('hashchange', () => render(true));
 render();
+
 

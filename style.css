@@ -464,3 +464,16 @@ details p { margin-top: .45rem; }
 #c-partial-mark { min-height:44px; width:100%; border:1px solid #b5c9d0; border-radius:8px; padding:.5rem; }
 #c-partial-box { margin-bottom:1rem; }
 #c-clear-highlight[hidden], #c-submit[hidden], #c-partial-box[hidden] { display:none!important; }
+
+
+/* Complete C component, matching the other learning cards. */
+.component-card.c { background:#f3edf9; border-color:#d7c8e7; }
+.c { --accent:#66428a; --soft:#eee3f6; }
+.c-source { color:var(--muted); font-size:.78rem; font-style:italic; text-align:left!important; }
+@media (min-width:1000px) {
+ .home-grid { grid-template-columns:repeat(6,minmax(0,1fr)); }
+ .home-grid .component-card { grid-column:span 2; }
+ .home-grid .component-card:nth-child(4) { grid-column:2/span 2; }
+ .home-grid .component-card:nth-child(5) { grid-column:4/span 2; }
+}
+@media print { .c-source { color:#333; } }
