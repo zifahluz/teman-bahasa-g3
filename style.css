@@ -332,3 +332,50 @@ details p { margin-top: .45rem; }
 .b2-score strong { display:block; font-size:clamp(1.7rem,4vw,2.5rem); }
 .b2-score span { font-size:.9rem; }
 @media(max-width:760px) { .b2-layout { grid-template-columns:1fr; } .b2-reading { position:static; } .b2-passage p { text-align:left; } }
+
+
+/* A clean, answer-free worksheet for teachers, independent of interactive progress. */
+.print-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.65rem; margin-top:.9rem; }
+#print-worksheet { gap:.55rem; }
+#print-worksheet:disabled { opacity:.65; cursor:wait; }
+#print-status { font-size:.85rem; color:var(--muted); }
+.worksheet { display:none; }
+@page { size:A4 portrait; margin:13mm 16mm; }
+@media print {
+  html:has(body.printable-exercise), body.printable-exercise { background:#fff!important; color:#000!important; }
+  body.printable-exercise > :not(main),
+  body.printable-exercise > main > :not(.worksheet) { display:none!important; }
+  body.printable-exercise > main { display:block!important; width:auto; max-width:none; padding:0; margin:0; min-height:0; }
+  .worksheet { display:block; color:#000; background:#fff; font:11pt/1.5 Arial,Helvetica,sans-serif; overflow-wrap:break-word; }
+  .worksheet h1, .worksheet h2, .worksheet h3 { letter-spacing:normal; color:#000; }
+  .worksheet-header { border-bottom:1px solid #000; padding-bottom:3mm; margin-bottom:4mm; break-inside:avoid; }
+  .worksheet-brand { font-size:9pt; font-weight:normal; }
+  .worksheet-component { font-size:12pt; font-weight:bold; margin:2mm 0 1mm; }
+  .worksheet-component span { float:right; font-size:10pt; }
+  .worksheet h1 { font-size:15pt; line-height:1.25; margin:0 0 3mm; }
+  .worksheet-details { display:flex; flex-wrap:wrap; gap:2mm 5mm; font-size:10pt; }
+  .worksheet-instruction { margin:0 0 4mm; }
+  .worksheet h2 { font-size:12pt; margin:3mm 0; break-after:avoid; }
+  .worksheet h3 { font-size:11pt; margin:3mm 0 2mm; break-after:avoid; }
+  .worksheet-passage p { margin:0 0 3mm; text-align:justify; widows:3; orphans:3; }
+  .worksheet-wordbank { display:grid; grid-template-columns:repeat(4,1fr); gap:2mm 3mm; border:1px solid #000; padding:3mm; margin-bottom:5mm; break-inside:avoid; }
+  .worksheet-blank { display:inline-flex; align-items:baseline; gap:1mm; white-space:nowrap; }
+  .worksheet-blank span { width:30mm; border-bottom:1px solid #000; }
+  .worksheet-tested { font-weight:bold; white-space:normal; }
+  .worksheet-answer-lines { display:grid; gap:6mm; margin-top:7mm; break-inside:avoid; }
+  .worksheet-answer-lines div { display:flex; align-items:baseline; gap:3mm; }
+  .worksheet-answer-lines span { width:100mm; border-bottom:1px solid black; }
+  .worksheet-text + .worksheet-text { break-before:page; }
+  .worksheet-verdict { border-collapse:collapse; width:100%; margin:4mm 0 0; font-size:11pt; }
+  .worksheet-verdict th,.worksheet-verdict td { border:1px solid #000; padding:2.5mm; vertical-align:middle; }
+  .worksheet-verdict th { text-align:center; }
+  .worksheet-verdict td:first-child { width:10mm; text-align:center; }
+  .worksheet-verdict .worksheet-tick { width:16mm; }
+  .worksheet-verdict tr { break-inside:avoid; }
+  .worksheet-figure { margin:0 0 3mm; break-inside:avoid; }
+  .worksheet-figure img { display:block; margin:0 auto; width:auto; height:auto; max-width:100%; max-height:205mm; object-fit:contain; }
+  .worksheet-mcq { margin:0 0 3mm; break-inside:avoid; }
+  .worksheet-mcq p { margin:0 0 1mm; }
+  .worksheet-mcq ol { margin:0; padding-left:12mm; }
+  .worksheet-mcq li { padding-left:1mm; margin:.6mm 0; }
+}

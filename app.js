@@ -431,6 +431,7 @@ function render(moveFocus = false) {
   let content;
 
   app.className = `frame ${component ? id : ''}`;
+  document.body.classList.toggle('printable-exercise', !!set && page !== 'nota');
   document.querySelector('.home-link').toggleAttribute('hidden', !component);
   if (!component) content = home();
   else if (component.pending && page === 'latihan') content = heading(path(id), component.title, 'Senarai Soalan', component.title) +
@@ -447,6 +448,8 @@ function render(moveFocus = false) {
   else if (set) mountExercise(id, set, answers);
   else if (page === 'latihan' && component && !component.pending) mountBank(id, component);
 
+  if (set && page !== 'nota') mountWorksheet(id, set);
+
   const title = app.querySelector('h1');
   document.title = component ? `${title.textContent} · Teman Bahasa G3` : 'Teman Bahasa G3';
   if (moveFocus) {
@@ -460,3 +463,4 @@ document.querySelector('.skip').addEventListener('click', event => {
 });
 window.addEventListener('hashchange', () => render(true));
 render();
+
