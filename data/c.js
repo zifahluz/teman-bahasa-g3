@@ -1,6 +1,7 @@
 const cSets = [
   {
     "id": "c-01",
+    "illustration": "assets/latihan-c-01.webp",
     "component": "C",
     "title": "Bintik Biru pada Peta",
     "paragraphs": [
@@ -171,6 +172,7 @@ const cSets = [
   },
   {
     "id": "c-02",
+    "illustration": "assets/latihan-c-02.webp",
     "component": "C",
     "title": "Pengorbanan Haikal",
     "paragraphs": [
@@ -295,6 +297,7 @@ const cSets = [
   },
   {
     "id": "c-03",
+    "illustration": "assets/latihan-c-03.webp",
     "component": "C",
     "title": "Kesedaran Pak Mat",
     "paragraphs": [
@@ -416,6 +419,7 @@ const cSets = [
   },
   {
     "id": "c-04",
+    "illustration": "assets/latihan-c-04.webp",
     "component": "C",
     "title": "Nenek Devi",
     "paragraphs": [
@@ -542,6 +546,7 @@ const cSets = [
   },
   {
     "id": "c-05",
+    "illustration": "assets/latihan-c-05.webp",
     "component": "C",
     "title": "Warisan Nasi Lemak",
     "paragraphs": [
@@ -662,6 +667,7 @@ const cSets = [
   },
   {
     "id": "c-06",
+    "illustration": "assets/latihan-c-06.webp",
     "component": "C",
     "title": "Kepulangan Abang",
     "paragraphs": [
@@ -785,6 +791,7 @@ const cSets = [
   },
   {
     "id": "c-07",
+    "illustration": "assets/latihan-c-07.webp",
     "component": "C",
     "title": "Jasa Nenek Jariyah",
     "paragraphs": [
@@ -909,6 +916,7 @@ const cSets = [
   },
   {
     "id": "c-08",
+    "illustration": "assets/latihan-c-08.webp",
     "component": "C",
     "title": "Impian dan Tanggungjawab Aiman",
     "paragraphs": [
@@ -1034,6 +1042,7 @@ const cSets = [
   },
   {
     "id": "c-09",
+    "illustration": "assets/latihan-c-09.webp",
     "component": "C",
     "title": "Tanggungjawab terhadap Kejiranan",
     "paragraphs": [
@@ -1156,6 +1165,7 @@ const cSets = [
   },
   {
     "id": "c-10",
+    "illustration": "assets/latihan-c-10.webp",
     "component": "C",
     "title": "Pertolongan di Mesin ATM",
     "paragraphs": [
@@ -1280,6 +1290,7 @@ const cSets = [
   },
   {
     "id": "c-11",
+    "illustration": "assets/latihan-c-11.webp",
     "component": "C",
     "title": "Perjuangan Seorang Perenang",
     "paragraphs": [
@@ -1407,6 +1418,7 @@ const cSets = [
   },
   {
     "id": "c-12",
+    "illustration": "assets/latihan-c-12.webp",
     "component": "C",
     "title": "Erti Persahabatan Sejati",
     "paragraphs": [
@@ -1539,6 +1551,7 @@ const cSets = [
   },
   {
     "id": "c-13",
+    "illustration": "assets/latihan-c-13.webp",
     "component": "C",
     "title": "Semangat Puan Som",
     "paragraphs": [
@@ -1662,6 +1675,7 @@ const cSets = [
   },
   {
     "id": "c-14",
+    "illustration": "assets/latihan-c-14.webp",
     "component": "C",
     "title": "Kasih kepada Mak Mah",
     "paragraphs": [
@@ -1784,6 +1798,7 @@ const cSets = [
   },
   {
     "id": "c-15",
+    "illustration": "assets/latihan-c-15.webp",
     "component": "C",
     "title": "Ketabahan Maisarah",
     "paragraphs": [
@@ -1904,6 +1919,7 @@ const cSets = [
   },
   {
     "id": "c-16",
+    "illustration": "assets/latihan-c-16.webp",
     "component": "C",
     "title": "Azam Zahra",
     "paragraphs": [
@@ -2024,6 +2040,7 @@ const cSets = [
   },
   {
     "id": "c-17",
+    "illustration": "assets/latihan-c-17.webp",
     "component": "C",
     "title": "Kenangan di Kebun Mak Jah",
     "paragraphs": [
@@ -2149,6 +2166,7 @@ const cSets = [
   },
   {
     "id": "c-18",
+    "illustration": "assets/latihan-c-18.webp",
     "component": "C",
     "title": "Tok Rahman dan Kecerdasan Buatan",
     "paragraphs": [
@@ -2273,6 +2291,7 @@ const cSets = [
   },
   {
     "id": "c-19",
+    "illustration": "assets/latihan-c-19.webp",
     "component": "C",
     "title": "Pengorbanan Azman",
     "paragraphs": [
@@ -2394,6 +2413,7 @@ const cSets = [
   },
   {
     "id": "c-20",
+    "illustration": "assets/latihan-c-20.webp",
     "component": "C",
     "title": "Jamu dan Janji Palsu",
     "paragraphs": [
@@ -2515,6 +2535,7 @@ const cSets = [
   },
   {
     "id": "c-21",
+    "illustration": "assets/latihan-c-21.webp",
     "component": "C",
     "title": "Pengajaran buat Daniel",
     "paragraphs": [
@@ -2636,6 +2657,7 @@ const cSets = [
   },
   {
     "id": "c-22",
+    "illustration": "assets/latihan-c-22.webp",
     "component": "C",
     "title": "Kebun Sekolah Farhan",
     "paragraphs": [
@@ -2758,6 +2780,7 @@ const cSets = [
   },
   {
     "id": "c-23",
+    "illustration": "assets/latihan-c-23.webp",
     "component": "C",
     "title": "Makanan Lakuran",
     "paragraphs": [
@@ -2883,6 +2906,7 @@ const cSets = [
   },
   {
     "id": "c-24",
+    "illustration": "assets/latihan-c-24.webp",
     "component": "C",
     "title": "Ceongsam Merah Nenek Suri",
     "paragraphs": [
@@ -3007,6 +3031,7 @@ const cSets = [
   },
   {
     "id": "c-25",
+    "illustration": "assets/latihan-c-25.webp",
     "component": "C",
     "title": "Sajak yang Tular",
     "paragraphs": [
@@ -3136,6 +3161,7 @@ const cSets = [
   },
   {
     "id": "c-26",
+    "illustration": "assets/latihan-c-26.webp",
     "component": "C",
     "title": "Janji Suraya dan Jean",
     "paragraphs": [
@@ -3260,6 +3286,7 @@ const cSets = [
   },
   {
     "id": "c-27",
+    "illustration": "assets/latihan-c-27.webp",
     "component": "C",
     "title": "VisiMuda",
     "paragraphs": [
@@ -3384,6 +3411,7 @@ const cSets = [
   },
   {
     "id": "c-28",
+    "illustration": "assets/latihan-c-28.webp",
     "component": "C",
     "title": "Mengubah Nasib Sufian",
     "paragraphs": [
@@ -3509,6 +3537,7 @@ const cSets = [
   },
   {
     "id": "c-29",
+    "illustration": "assets/latihan-c-29.webp",
     "component": "C",
     "title": "Pusat Inovasi Masyarakat",
     "paragraphs": [
@@ -3633,6 +3662,7 @@ const cSets = [
   },
   {
     "id": "c-30",
+    "illustration": "assets/latihan-c-30.webp",
     "component": "C",
     "title": "Impian Fadil",
     "paragraphs": [
@@ -3760,6 +3790,7 @@ const cSets = [
   },
   {
     "id": "c-31",
+    "illustration": "assets/latihan-c-31.webp",
     "component": "C",
     "title": "Tokoh Singapura",
     "paragraphs": [
@@ -3885,6 +3916,7 @@ const cSets = [
   },
   {
     "id": "c-32",
+    "illustration": "assets/latihan-c-32.webp",
     "component": "C",
     "title": "Muzik dan Kecerdasan Buatan",
     "paragraphs": [
@@ -4012,6 +4044,7 @@ const cSets = [
   },
   {
     "id": "c-33",
+    "illustration": "assets/latihan-c-33.webp",
     "component": "C",
     "title": "Kasih Kakak kepada Zul",
     "paragraphs": [
@@ -4141,6 +4174,7 @@ const cSets = [
   },
   {
     "id": "c-34",
+    "illustration": "assets/latihan-c-34.webp",
     "component": "C",
     "title": "Istana Tina",
     "paragraphs": [
@@ -4272,6 +4306,7 @@ const cSets = [
   },
   {
     "id": "c-35",
+    "illustration": "assets/latihan-c-35.webp",
     "component": "C",
     "title": "Peluang Kedua Amran",
     "paragraphs": [
@@ -4397,6 +4432,7 @@ const cSets = [
   },
   {
     "id": "c-36",
+    "illustration": "assets/latihan-c-36.webp",
     "component": "C",
     "title": "Keluarga Azman",
     "paragraphs": [
@@ -4520,6 +4556,7 @@ const cSets = [
   },
   {
     "id": "c-37",
+    "illustration": "assets/latihan-c-37.webp",
     "component": "C",
     "title": "Cinta Bahasa Melayu",
     "paragraphs": [
