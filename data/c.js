@@ -121,7 +121,7 @@ const cSets = [
         "number": 27,
         "marks": 2,
         "prompt": "turun dengan halus dan tidak lebat (tentang hujan)",
-        "instruction": "Cari perkataan dalam petikan yang mempunyai maksud yang sama dengan frasa berikut.",
+        "instruction": "Pilih perkataan terus daripada petikan yang mempunyai maksud yang sama dengan frasa berikut.",
         "fields": [
           "Perkataan"
         ],
@@ -132,7 +132,7 @@ const cSets = [
         "number": 28,
         "marks": 2,
         "prompt": "alat untuk melihat benda yang jauh dengan lebih jelas",
-        "instruction": "Cari perkataan dalam petikan yang mempunyai maksud yang sama dengan frasa berikut.",
+        "instruction": "Pilih perkataan terus daripada petikan yang mempunyai maksud yang sama dengan frasa berikut.",
         "fields": [
           "Perkataan"
         ],
@@ -175,37 +175,73 @@ const cFieldCount = set => set.questions.reduce((sum,q)=>sum+q.fields.length,0);
 const cOffset = (set,i) => set.questions.slice(0,i).reduce((sum,q)=>sum+q.fields.length,0);
 const cAnswered = (set,answers,i) => set.questions[i].fields.every((_,f)=>Boolean((answers[cOffset(set,i)+f]||'').trim()));
 const cAutoMark = (q,answer) => normalise(answer||'')===normalise(q.exact) ? q.marks : 0;
+// Legacy rubric score is retained only to migrate previous prototype attempts.
 const cManualMark = (q,checks) => q.rubric.reduce((sum,_,n)=>sum+(checks[n]&&(!q.bonusRequires||n!==q.rubric.length-1||q.bonusRequires.every(k=>checks[k]))?1:0),0);
-function cPassage(set,interactive=false) {
+const cRatingMark = (q,rating,partial) => rating==='full'?q.marks:rating==='partial'?Math.max(0,Math.min(q.marks-1,Number(partial)||0)):0;
+function cPassage(set,interactive=false,wordMode=false) {
   return set.paragraphs.map((p,i)=>{
+    if(wordMode){
+      let html='',last=0,n=0;
+      for(const m of p.matchAll(/[\p{L}\p{N}]+(?:[-’'][\p{L}\p{N}]+)*/gu)){
+        html+=escape(p.slice(last,m.index));
+        const token=i+'-'+n++;
+        const bold=m[0]==='mendongak'||m[0]==='mengezum'||(m[0]==='keluar'&&p.slice(Math.max(0,m.index-9),m.index)==='mengezum ');
+        html+='<button type="button" class="c-word'+(bold?' c-word-bold':'')+'" data-c-token="'+token+'" data-c-word="'+escape(m[0])+'" tabindex="-1" aria-pressed="false">'+escape(m[0])+'</button>';
+        last=m.index+m[0].length;
+      }
+      return '<p class="c-word-paragraph">'+html+escape(p.slice(last))+'</p>';
+    }
     const body=escape(p).replace(/\b(mendongak|mengezum keluar)\b/g,'<strong>$1</strong>');
     return interactive ? '<p class="c-paragraph" data-c-paragraph="'+i+'" tabindex="0" role="button" aria-pressed="false" title="Klik untuk menyerlahkan perenggan">'+body+'</p>' : '<p>'+body+'</p>';
   }).join('');
 }
 function cPage(set) {
   return '<div class="c-exercise">'+heading(path('c','latihan'),'Senarai Soalan','Latihan '+numberOf(set)+' · '+escape(set.title),'30 markah · Prototaip')+
-  '<section class="panel card c-intro"><h2>Arahan</h2><p>Baca petikan dengan teliti dan jawab semua soalan menggunakan ayat sendiri. Untuk soalan 27 dan 28, taip perkataan daripada petikan. Selepas menghantar jawapan, bandingkan jawapan kamu dengan skema dan nilai setiap isi secara jujur.</p></section>'+
+  '<section class="panel card c-intro"><h2>Arahan</h2><p>Baca petikan dengan teliti dan jawab semua soalan menggunakan ayat sendiri. Untuk soalan 27 dan 28, pilih perkataan terus daripada petikan. Selepas menghantar jawapan, bandingkan jawapan kamu dengan skema dan pilih penilaian yang sesuai.</p></section>'+
   '<section id="c-summary" class="panel card c-summary" aria-live="polite"></section>'+
-  '<div class="c-layout"><section class="panel card c-reading" id="c-reading"><div class="c-reading-head"><h2>Petikan</h2><button type="button" id="c-clear-highlight">Padam serlahan</button></div><p class="c-hint">Klik perenggan untuk menyerlahkannya. Serlahan hanya untuk rujukan kamu.</p><div class="c-passage">'+cPassage(set,true)+'</div></section>'+
+  '<div class="c-layout"><section class="panel card c-reading" id="c-reading"><div class="c-reading-head"><h2>Petikan</h2><button type="button" id="c-clear-highlight">Padam serlahan</button></div><p class="c-hint" id="c-reading-hint">Klik perenggan untuk menyerlahkannya. Serlahan hanya untuk rujukan kamu.</p><div class="c-passage">'+cPassage(set,true)+'</div></section>'+
   '<section class="panel card c-questions" id="c-questions"><nav class="c-nav" aria-label="Pilih soalan" id="c-nav"></nav><div id="c-question"></div><div class="c-controls"><button type="button" id="c-prev">← Sebelum</button><button type="button" id="c-next">Seterusnya →</button><button type="button" id="c-back-text" class="c-back-text">Lihat petikan</button></div><div class="c-submit"><button class="primary" type="button" id="c-submit">Hantar Jawapan</button><p id="c-submit-status" class="c-hint" role="status"></p></div></section></div></div>';
 }
 function mountC(set,record) {
   const saved=record||{};
   let answers=(saved.draft||saved.latest?.answers||Array(cFieldCount(set)).fill('')).slice();
   let stage=saved.latest&&!saved.draft?'done':saved.cSubmitted?'review':'answer';
-  let checks=set.questions.map((q,i)=>(saved.cChecks?.[i]||Array(q.rubric?.length||0).fill(false)).slice());
   let reviewed=set.questions.map((q,i)=>q.exact?stage!=='answer':Boolean(saved.cReviewed?.[i]));
+  let ratings=set.questions.map((q,i)=>{
+    if(q.exact)return '';
+    if(saved.cRatings)return saved.cRatings[i]||'';
+    if(!reviewed[i])return '';
+    const old=cManualMark(q,saved.cChecks?.[i]||[]);
+    return old===q.marks?'full':old===0?'wrong':'partial';
+  });
+  let partials=set.questions.map((q,i)=>saved.cPartials?.[i]??(!q.exact&&ratings[i]==='partial'?cManualMark(q,saved.cChecks?.[i]||[]):0));
+  let chosen=(saved.cChosen||Array(set.questions.length).fill('')).slice();
+  let wordMode=false;
   let highlights=new Set(saved.cHighlights||[]);
   let active=Math.max(0,Math.min(set.questions.length-1,saved.cActive||0));
   const $=s=>app.querySelector(s), panel=$('#c-question'), nav=$('#c-nav'), submit=$('#c-submit');
-  const scoreFor=i=>{const q=set.questions[i];return q.exact?cAutoMark(q,answers[cOffset(set,i)]):cManualMark(q,checks[i]);};
+  const scoreFor=i=>{const q=set.questions[i];return q.exact?cAutoMark(q,answers[cOffset(set,i)]):cRatingMark(q,ratings[i],partials[i]);};
   const total=()=>set.questions.reduce((sum,_,i)=>sum+scoreFor(i),0);
   function persist(){
     const old=progress[set.id]||{};
-    const next={...old,cSubmitted:stage!=='answer',cChecks:checks.map(x=>x.slice()),cReviewed:reviewed.slice(),cHighlights:[...highlights],cActive:active};
+    const next={...old,cSubmitted:stage!=='answer',cRatings:ratings.slice(),cPartials:partials.slice(),cChosen:chosen.slice(),cReviewed:reviewed.slice(),cHighlights:[...highlights],cActive:active};
     if(stage==='done'){delete next.draft;next.latest={answers:answers.slice(),score:total()};next.best=Math.max(old.best||0,total());}
     else next.draft=answers.slice();
     progress[set.id]=next;save();
+  }
+  function paintWords(){
+    const words=[...app.querySelectorAll('[data-c-token]')];
+    if(!words.length)return;
+    let selected=words.find(w=>w.dataset.cToken===chosen[active]);
+    if(!selected&&answers[cOffset(set,active)])selected=words.find(w=>normalise(w.dataset.cWord)===normalise(answers[cOffset(set,active)]));
+    words.forEach(w=>{const on=w===selected;w.classList.toggle('c-word-selected',on);w.setAttribute('aria-pressed',String(on));w.tabIndex=(w===(selected||words[0]))?0:-1;});
+  }
+  function paintReading(){
+    const mode=stage==='answer'&&!!set.questions[active].exact;
+    if(mode!==wordMode){wordMode=mode;$('#c-reading .c-passage').innerHTML=cPassage(set,true,mode);}
+    $('#c-clear-highlight').hidden=mode;
+    $('#c-reading-hint').textContent=mode?'Pilih satu perkataan dalam petikan untuk Soalan '+set.questions[active].number+'. Perkataan itu akan dimasukkan sebagai jawapan.':'Klik perenggan untuk menyerlahkannya. Serlahan hanya untuk rujukan kamu.';
+    if(mode)paintWords();else paintHighlights();
   }
   function paintHighlights(){app.querySelectorAll('[data-c-paragraph]').forEach(p=>{const on=highlights.has(Number(p.dataset.cParagraph));p.classList.toggle('c-highlight',on);p.setAttribute('aria-pressed',String(on));});}
   function paintStatus(){
@@ -221,7 +257,7 @@ function mountC(set,record) {
     }else if(stage==='review'){
       summary.innerHTML='<div><strong>Semakan: '+evaluated+' daripada 10 soalan</strong><div class="c-progress" role="progressbar" aria-label="Soalan disemak" aria-valuenow="'+evaluated+'" aria-valuemax="10"><span style="width:'+evaluated*10+'%"></span></div></div><span class="c-hint">Nilai isi yang sepadan, bukan perkataan yang sama.</span>';
       submit.hidden=false;submit.textContent='Selesaikan Penilaian';submit.disabled=evaluated!==10;
-      $('#c-submit-status').textContent=evaluated===10?'Semua soalan telah disemak.':'Sahkan penilaian bagi setiap soalan subjektif.';
+      $('#c-submit-status').textContent=evaluated===10?'Semua soalan telah disemak.':'Pilih penilaian bagi setiap soalan subjektif.';
     }else{
       summary.innerHTML='<div><strong class="c-total">'+total()+'/30 markah</strong><p class="c-hint">Skor penilaian kendiri: '+(total()-scoreFor(6)-scoreFor(7))+'/26 · Semakan automatik: '+(scoreFor(6)+scoreFor(7))+'/4. Skor kendiri bukan penilaian rasmi guru.</p></div><button type="button" id="c-retry">Cuba Lagi</button>';
       submit.hidden=true;$('#c-submit-status').textContent='Penilaian selesai.';
@@ -229,6 +265,7 @@ function mountC(set,record) {
     }
   }
   function answerEditor(q,offset) {
+    if(q.exact)return '<label class="c-answer-label" for="c-word-response">Perkataan pilihan kamu</label><div class="c-word-response-row"><input id="c-word-response" class="c-word-response" type="text" readonly value="'+escape(answers[offset]||'')+'" placeholder="Pilih perkataan daripada petikan"><button type="button" id="c-clear-word"'+(answers[offset]?'':' disabled')+'>Padam</button></div><p class="c-hint">Klik perkataan dalam petikan untuk memilih atau menggantikan jawapan.</p><p id="c-word-status" class="c-hint" role="status"></p>';
     const field=(label,i)=>'<label class="c-answer-label" for="c-answer-'+i+'">'+escape(label)+'</label><textarea id="c-answer-'+i+'" data-c-field="'+(offset+i)+'" rows="'+(q.fields.length===1?(q.number>=27?2:5):3)+'" maxlength="1800" placeholder="'+(q.number>=27?'Taip jawapan kamu…':'Tulis jawapan kamu…')+'">'+escape(answers[offset+i]||'')+'</textarea>';
     if(q.number===25)return '<div class="c-table" role="group" aria-label="Bukti dan penerangan"><div><h4>Bukti pertama</h4>'+field('Bukti pertama',0)+field('Penerangan pertama',1)+'</div><div><h4>Bukti kedua</h4>'+field('Bukti kedua',2)+field('Penerangan kedua',3)+'</div></div>';
     return q.fields.map(field).join('');
@@ -244,10 +281,13 @@ function mountC(set,record) {
         const mark=scoreFor(active);
         content+='<div class="c-auto '+(mark?'correct':'wrong')+'"><strong>'+(mark?'✓ Betul':'Jawapan belum tepat')+' · '+mark+'/'+q.marks+' markah</strong><p>Semakan automatik berdasarkan perkataan tepat dalam petikan.</p></div>';
       }else{
-        content+='<fieldset class="c-rubric"><legend>Penilaian kendiri</legend><p class="c-hint">Tandakan isi yang benar-benar terdapat dalam jawapan kamu. Parafrasa yang tepat diterima. Setiap isi bernilai 1 markah.</p>'+q.rubric.map((item,n)=>'<label class="c-criterion"><input type="checkbox" data-c-check="'+n+'" '+(checks[active][n]?'checked ':'')+((stage==='done'||q.bonusRequires&&n===q.rubric.length-1&&!q.bonusRequires.every(k=>checks[active][k]))?'disabled':'')+'><span>'+escape(item)+'</span></label>').join('')+'</fieldset><div class="c-mark-row"><strong id="c-current-mark">'+scoreFor(active)+'/'+q.marks+' markah</strong>'+(stage==='review'?'<button type="button" class="primary" id="c-confirm">'+(reviewed[active]?'✓ Disahkan':'Sahkan Markah')+'</button>':'')+'</div>';
+        const choices=[['full','Betul sepenuhnya'],['partial','Kurang lengkap'],['wrong','Salah sepenuhnya']];
+        content+='<fieldset class="c-rubric c-simple-rating"><legend>Jawapan saya:</legend>'+choices.map(([value,label])=>'<label class="c-rating c-rating-'+value+'"><input type="radio" name="c-rating" data-c-rating="'+value+'" '+(ratings[active]===value?'checked ':'')+(stage==='done'?'disabled':'')+'><span>'+label+'</span></label>').join('')+'</fieldset>'+
+          '<div id="c-partial-box" '+(ratings[active]==='partial'&&q.marks>2?'':'hidden')+'><label class="c-answer-label" for="c-partial-mark">Markah yang sesuai (sebahagian)</label><select id="c-partial-mark" '+(stage==='done'?'disabled':'')+'><option value="">Pilih markah</option>'+Array.from({length:q.marks-1},(_,n)=>'<option value="'+(n+1)+'"'+(partials[active]===n+1?' selected':'')+'>'+(n+1)+' daripada '+q.marks+' markah</option>').join('')+'</select></div>'+
+          '<div class="c-mark-row"><strong id="c-current-mark">'+(reviewed[active]?scoreFor(active)+'/'+q.marks+' markah':'Belum dinilai')+'</strong></div>';
       }
     }
-    panel.innerHTML=content;paintStatus();
+    panel.innerHTML=content;paintReading();paintStatus();
     if(focus)panel.querySelector('h2').focus({preventScroll:true});
   }
   function go(i){if(i<0||i>=set.questions.length)return;active=i;showQuestion(true);if(progress[set.id])persist();}
@@ -255,11 +295,48 @@ function mountC(set,record) {
   $('#c-prev').addEventListener('click',()=>go(active-1));$('#c-next').addEventListener('click',()=>go(active+1));
   $('#c-back-text').addEventListener('click',()=>$('#c-reading').scrollIntoView({behavior:'smooth',block:'start'}));
   panel.addEventListener('input',e=>{if(stage!=='answer'||!e.target.matches('[data-c-field]'))return;answers[Number(e.target.dataset.cField)]=e.target.value;persist();paintStatus();});
-  panel.addEventListener('change',e=>{if(stage!=='review'||!e.target.matches('[data-c-check]'))return;const q=set.questions[active],n=Number(e.target.dataset.cCheck);checks[active][n]=e.target.checked;if(q.bonusRequires&&!q.bonusRequires.every(k=>checks[active][k]))checks[active][q.rubric.length-1]=false;reviewed[active]=false;persist();const bonus=panel.querySelector('[data-c-check="'+(q.rubric.length-1)+'"]');if(q.bonusRequires){bonus.checked=checks[active][q.rubric.length-1];bonus.disabled=!q.bonusRequires.every(k=>checks[active][k]);}$('#c-current-mark').textContent=scoreFor(active)+'/'+q.marks+' markah';$('#c-confirm').textContent='Sahkan Markah';paintStatus();});
-  panel.addEventListener('click',e=>{if(stage==='review'&&e.target.closest('#c-confirm')){reviewed[active]=true;persist();$('#c-confirm').textContent='✓ Disahkan';paintStatus();}});
+  panel.addEventListener('change',e=>{
+    if(stage!=='review'||set.questions[active].exact)return;
+    const q=set.questions[active];
+    if(e.target.matches('[data-c-rating]')){
+      ratings[active]=e.target.dataset.cRating;
+      partials[active]=ratings[active]==='partial'&&q.marks===2?1:0;
+      reviewed[active]=ratings[active]!=='partial'||q.marks===2;
+      $('#c-partial-box').hidden=ratings[active]!=='partial'||q.marks===2;
+      $('#c-partial-mark').value=partials[active]||'';
+    }else if(e.target.matches('#c-partial-mark')&&ratings[active]==='partial'){
+      partials[active]=Number(e.target.value)||0;
+      reviewed[active]=partials[active]>0&&partials[active]<q.marks;
+    }else return;
+    $('#c-current-mark').textContent=reviewed[active]?scoreFor(active)+'/'+q.marks+' markah':'Pilih markah';
+    persist();paintStatus();
+  });
+  function pickWord(word){
+    if(!wordMode)return;
+    const offset=cOffset(set,active);
+    answers[offset]=word.dataset.cWord;chosen[active]=word.dataset.cToken;
+    $('#c-word-response').value=answers[offset];$('#c-clear-word').disabled=false;
+    $('#c-word-status').textContent='Perkataan dipilih: '+answers[offset]+'.';
+    paintWords();persist();paintStatus();
+    if(window.matchMedia('(max-width:760px)').matches)$('#c-questions').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  panel.addEventListener('click',e=>{
+    if(wordMode&&e.target.closest('#c-clear-word')){
+      answers[cOffset(set,active)]='';chosen[active]='';
+      $('#c-word-response').value='';$('#c-clear-word').disabled=true;$('#c-word-status').textContent='Pilihan dipadam.';
+      paintWords();persist();paintStatus();
+    }
+  });
   function toggle(p){const i=Number(p.dataset.cParagraph);highlights.has(i)?highlights.delete(i):highlights.add(i);paintHighlights();persist();}
-  $('#c-reading').addEventListener('click',e=>{const p=e.target.closest('[data-c-paragraph]');if(p)toggle(p);});
-  $('#c-reading').addEventListener('keydown',e=>{if(e.target.matches('[data-c-paragraph]')&&['Enter',' '].includes(e.key)){e.preventDefault();toggle(e.target);}});
+  $('#c-reading').addEventListener('click',e=>{const word=e.target.closest('[data-c-token]');if(word){pickWord(word);return;}const p=e.target.closest('[data-c-paragraph]');if(p&&!wordMode)toggle(p);});
+  $('#c-reading').addEventListener('keydown',e=>{
+    if(wordMode&&e.target.matches('[data-c-token]')&&['ArrowLeft','ArrowRight','ArrowUp','ArrowDown','Home','End'].includes(e.key)){
+      e.preventDefault();const words=[...app.querySelectorAll('[data-c-token]')],i=words.indexOf(e.target);
+      const next=e.key==='Home'?0:e.key==='End'?words.length-1:Math.max(0,Math.min(words.length-1,i+(['ArrowLeft','ArrowUp'].includes(e.key)?-1:1)));
+      e.target.tabIndex=-1;words[next].tabIndex=0;words[next].focus();return;
+    }
+    if(!wordMode&&e.target.matches('[data-c-paragraph]')&&['Enter',' '].includes(e.key)){e.preventDefault();toggle(e.target);}
+  });
   $('#c-clear-highlight').addEventListener('click',()=>{highlights.clear();paintHighlights();persist();});
   submit.addEventListener('click',()=>{
     if(stage==='answer'&&set.questions.every((_,i)=>cAnswered(set,answers,i))){stage='review';reviewed=set.questions.map(q=>!!q.exact);active=0;persist();showQuestion(true);$('#c-summary').scrollIntoView({block:'start',behavior:'smooth'});}

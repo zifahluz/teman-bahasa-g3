@@ -444,3 +444,23 @@ details p { margin-top: .45rem; }
  .c-print-lines>div { height:8mm; border-bottom:1px solid #777; }
  .c-print-table td { height:25mm; width:50%; text-align:left!important; }
 }
+
+/* Direct word extraction for C27–28 and simplified self-assessment */
+.c-word-paragraph { line-height:1.95!important; }
+.c-word { display:inline; font:inherit; color:inherit; min-height:0; min-width:0; padding:1px 2px; margin:0 -2px; background:transparent; border:0; border-radius:3px; box-shadow:none; white-space:nowrap; cursor:pointer; }
+.c-word-bold { font-weight:bold; }
+.c-word:hover { background:#e4eef5; box-shadow:none; }
+.c-word:focus-visible { outline:2px solid #3e778e; outline-offset:2px; }
+.c-word.c-word-selected { background:#cce5f0; box-shadow:0 0 0 1px #5489a1; color:#123f53; }
+.c-word-response-row { display:flex; gap:.6rem; align-items:center; }
+.c-word-response { width:100%; min-width:0; min-height:44px; padding:.65rem .75rem; font:inherit; background:#f6fafb; border:1px solid #abc4ce; border-radius:8px; color:var(--ink); }
+.c-word-response-row button:disabled { opacity:.5; cursor:not-allowed; }
+.c-simple-rating { padding:.75rem; display:grid; gap:.55rem; }
+.c-rating { display:flex; gap:.75rem; align-items:center; border:1px solid #c8d6da; border-radius:8px; padding:.65rem .8rem; cursor:pointer; font-weight:650; }
+.c-rating input { flex:none; width:18px; height:18px; min-height:0; accent-color:var(--accent); }
+.c-rating-full:has(input:checked) { background:#e5f4e9; border-color:#80b798; color:#1b613d; }
+.c-rating-partial:has(input:checked) { background:#fff0d9; border-color:#d4aa68; color:#80541c; }
+.c-rating-wrong:has(input:checked) { background:#fce6e5; border-color:#dba4a0; color:#8e3330; }
+#c-partial-mark { min-height:44px; width:100%; border:1px solid #b5c9d0; border-radius:8px; padding:.5rem; }
+#c-partial-box { margin-bottom:1rem; }
+#c-clear-highlight[hidden], #c-submit[hidden], #c-partial-box[hidden] { display:none!important; }
