@@ -81,7 +81,7 @@ function home() {
   <div class="grid home-grid">
   ${Object.entries(components).map(([id, component]) => `
     <article class="card component-card ${id}">
-      <img src="assets/${id}-hero.webp" width="768" height="512" alt="">
+      <img src="assets/${id}-hero.webp${id === 'c' ? '?v=rose-20261220' : ''}" width="768" height="512" alt="">
       <div class="card-content">
         <h2>${component.title}</h2>
         <p>${component.description}</p>
